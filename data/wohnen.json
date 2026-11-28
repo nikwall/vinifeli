@@ -4820,16 +4820,16 @@
    "provisionsfrei": false,
    "neubau": false,
    "kapitalanlage": false,
-   "balkon": null,
+   "balkon": true,
    "terrasse": null,
-   "garten": null,
+   "garten": true,
    "ausschluss": null,
    "ort": "Würzburg",
    "plz": "97080",
    "stadtteil_text": "Oberdürrbach",
    "strasse": null,
    "erstmals": "2026-11-09",
-   "zuletzt": "2026-11-09",
+   "zuletzt": "2026-11-28",
    "lat": 49.82262,
    "lon": 9.90864,
    "lage": "stadtteil",
@@ -82905,6 +82905,498 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:173127593": {
+   "id": "immoscout24:173127593",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173127593",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1600.0,
+   "flaeche": 90.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Niendorf",
+   "strasse": null,
+   "erstmals": "2026-11-28",
+   "zuletzt": "2026-11-28",
+   "lat": 53.62796,
+   "lon": 9.95735,
+   "lage": "stadtteil",
+   "stadtteil": "Niendorf",
+   "bahn": {
+    "name": "Joachim-Mähl-Straße",
+    "linien": [
+     "U2"
+    ],
+    "min": 8
+   },
+   "schule": {
+    "name": "Schule Burgunderweg",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173127722": {
+   "id": "immoscout24:173127722",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173127722",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1275.0,
+   "flaeche": 102.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Dürrbachtal",
+   "strasse": null,
+   "erstmals": "2026-11-28",
+   "zuletzt": "2026-11-28",
+   "lat": 49.82262,
+   "lon": 9.90864,
+   "lage": "stadtteil",
+   "stadtteil": "Dürrbachtal",
+   "bahn": {
+    "name": "Würzburg-Zell",
+    "linien": [
+     "Bahn"
+    ],
+    "min": 43
+   },
+   "schule": {
+    "name": "Grundschule Dürrbachgrund",
+    "min": 25,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173129156": {
+   "id": "immoscout24:173129156",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173129156",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1190.0,
+   "flaeche": 114.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": null,
+   "stadtteil_text": "Altstadt",
+   "strasse": "Auf dem Meere 41A",
+   "erstmals": "2026-11-28",
+   "zuletzt": "2026-11-28",
+   "lat": 53.24981,
+   "lon": 10.40416,
+   "lage": "adresse",
+   "stadtteil": "Altstadt",
+   "bahn": {
+    "name": "Am Graalwall",
+    "linien": [
+     "5019",
+     "5062",
+     "5202",
+     "5251"
+    ],
+    "min": 3,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "St.-Ursula-Grundschule",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173129412": {
+   "id": "immoscout24:173129412",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173129412",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 699000.0,
+   "flaeche": 130.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Neugraben-Fischbek",
+   "strasse": null,
+   "erstmals": "2026-11-28",
+   "zuletzt": "2026-11-28",
+   "lat": 53.47396,
+   "lon": 9.84265,
+   "lage": "stadtteil",
+   "stadtteil": "Neugraben-Fischbek",
+   "bahn": {
+    "name": "Neugraben",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Grundschule Alte Weiden",
+    "min": 4,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173128605": {
+   "id": "immoscout24:173128605",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173128605",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 798.0,
+   "flaeche": 90.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Ohlsdorf",
+   "strasse": null,
+   "erstmals": "2026-11-28",
+   "zuletzt": "2026-11-28",
+   "lat": 53.62154,
+   "lon": 10.03776,
+   "lage": "stadtteil",
+   "stadtteil": "Ohlsdorf",
+   "bahn": {
+    "name": "Ohlsdorf",
+    "linien": [
+     "S1",
+     "S5",
+     "U1"
+    ],
+    "min": 7
+   },
+   "schule": {
+    "name": "Zukunftsschule Alsterpalais (Grundschule)",
+    "min": 12,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immowelt:18453060-d976-4a23-89e7-34339ab80155": {
+   "id": "immowelt:18453060-d976-4a23-89e7-34339ab80155",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/18453060-d976-4a23-89e7-34339ab80155",
+   "typ": "kauf",
+   "art": null,
+   "preis": 695000.0,
+   "flaeche": 166.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22149",
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-11-28",
+   "zuletzt": "2026-11-28",
+   "lat": 53.59018,
+   "lon": 10.16636,
+   "lage": "plz",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Farmsen",
+    "linien": [
+     "U1"
+    ],
+    "min": 60
+   },
+   "schule": {
+    "name": "Grund- und Stadtteilschule Altrahlstedt",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173130603": {
+   "id": "immoscout24:173130603",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173130603",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1500.0,
+   "flaeche": 94.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Finkenwerder",
+   "strasse": null,
+   "erstmals": "2026-11-28",
+   "zuletzt": "2026-11-28",
+   "lat": 53.53088,
+   "lon": 9.85852,
+   "lage": "stadtteil",
+   "stadtteil": "Finkenwerder",
+   "bahn": {
+    "name": "Klein Flottbek (Botanischer Garten)",
+    "linien": [
+     "S1"
+    ],
+    "min": 50
+   },
+   "schule": {
+    "name": "Westerschule Finkenwerder",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173130863": {
+   "id": "immoscout24:173130863",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173130863",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 798.0,
+   "flaeche": 200.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Bergstedt",
+   "strasse": null,
+   "erstmals": "2026-11-28",
+   "zuletzt": "2026-11-28",
+   "lat": 53.67343,
+   "lon": 10.12688,
+   "lage": "stadtteil",
+   "stadtteil": "Bergstedt",
+   "bahn": {
+    "name": "Hoisbüttel",
+    "linien": [
+     "U1"
+    ],
+    "min": 24
+   },
+   "schule": {
+    "name": "Schule Bergstedt",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173130922": {
+   "id": "immoscout24:173130922",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173130922",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 865000.0,
+   "flaeche": 95.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Hohenfelde",
+   "strasse": "Barcastraße 18",
+   "erstmals": "2026-11-28",
+   "zuletzt": "2026-11-28",
+   "lat": 53.56248,
+   "lon": 10.01795,
+   "lage": "adresse",
+   "stadtteil": "Hohenfelde",
+   "bahn": {
+    "name": "Uhlandstraße",
+    "linien": [
+     "U3"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Heinrich-Wolgast-Schule",
+    "min": 13,
+    "traeger": "staatlich"
+   },
+   "laerm": 70,
+   "aktiv": true
+  },
+  "immoscout24:173131546": {
+   "id": "immoscout24:173131546",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173131546",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 798.0,
+   "flaeche": 139.0,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-11-28",
+   "zuletzt": "2026-11-28",
+   "lat": 53.60388,
+   "lon": 10.15815,
+   "lage": "stadtteil",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Oldenfelde",
+    "linien": [
+     "U1"
+    ],
+    "min": 40
+   },
+   "schule": {
+    "name": "Grundschule Neurahlstedt",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173131394": {
+   "id": "immoscout24:173131394",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173131394",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 997.0,
+   "flaeche": 95.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-11-28",
+   "zuletzt": "2026-11-28",
+   "lat": 53.60388,
+   "lon": 10.15815,
+   "lage": "stadtteil",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Oldenfelde",
+    "linien": [
+     "U1"
+    ],
+    "min": 40
+   },
+   "schule": {
+    "name": "Grundschule Neurahlstedt",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -84747,6 +85239,14 @@
   "Am Felde 33,  Hamburg": [
    53.5497209,
    9.9326255
+  ],
+  "Auf dem Meere 41A,  Lüneburg": [
+   53.249807,
+   10.4041637
+  ],
+  "Barcastraße 18,  Hamburg": [
+   53.5624846,
+   10.0179506
   ]
  },
  "verworfen": {
@@ -86391,7 +86891,7 @@
    "url": "https://www.immowelt.de/expose/0fd4b7b5-e33a-4ee5-a87a-bc1243cf32ac"
   }
  },
- "aktualisiert": "2026-11-28T14:07+00:00",
+ "aktualisiert": "2026-11-28T21:45+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -89898,9 +90398,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 39,
+     "aktiv": 40,
      "qm": 9129.03,
-     "neu": 0,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -89908,17 +90408,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 447,
-     "qm": 16.46,
-     "neu": 17,
+     "aktiv": 453,
+     "qm": 16.3,
+     "neu": 23,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 956,
-     "qm": 5254.52,
-     "neu": 34,
+     "aktiv": 959,
+     "qm": 5256.41,
+     "neu": 37,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -89962,9 +90462,9 @@
    },
    "w_alle": {
     "miete": {
-     "aktiv": 104,
+     "aktiv": 105,
      "qm": 12.63,
-     "neu": 1,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -89980,9 +90480,9 @@
    },
    "l_kern": {
     "miete": {
-     "aktiv": 27,
+     "aktiv": 28,
      "qm": 11.87,
-     "neu": 0,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -90016,9 +90516,9 @@
    },
    "l_alle": {
     "miete": {
-     "aktiv": 65,
+     "aktiv": 66,
      "qm": 11.87,
-     "neu": 0,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -96479,7 +96979,62 @@
    "2026-11-28",
    1,
    2
+  ],
+  "35ea79520aecde55": [
+   "2026-11-28",
+   1,
+   2
+  ],
+  "e179a6fe445acb49": [
+   "2026-11-28",
+   1,
+   2
+  ],
+  "825c838c2c6bc299": [
+   "2026-11-28",
+   1,
+   2
+  ],
+  "10515f3d0e86d9d4": [
+   "2026-11-28",
+   1,
+   2
+  ],
+  "6406e0b82e92a3c8": [
+   "2026-11-28",
+   1,
+   2
+  ],
+  "1b40da17951aafca": [
+   "2026-11-28",
+   1,
+   2
+  ],
+  "1a5d31b44a5af830": [
+   "2026-11-28",
+   2,
+   2
+  ],
+  "f246232026d40211": [
+   "2026-11-28",
+   1,
+   2
+  ],
+  "122c1cd8e0aeba48": [
+   "2026-11-28",
+   1,
+   2
+  ],
+  "56a0f079a6e5a6e6": [
+   "2026-11-28",
+   0,
+   2
+  ],
+  "dc6c34815b485a2d": [
+   "2026-11-28",
+   2,
+   2
   ]
  },
- "letzte_mail": "2026-11-28T14:06+00:00"
+ "letzte_mail": "2026-11-28T21:44+00:00"
 }
