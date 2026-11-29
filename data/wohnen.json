@@ -35500,7 +35500,7 @@
    "stadtteil_text": "Blankenese",
    "strasse": null,
    "erstmals": "2026-11-13",
-   "zuletzt": "2026-11-13",
+   "zuletzt": "2026-11-29",
    "lat": 53.5575,
    "lon": 9.80306,
    "lage": "stadtteil",
@@ -41187,7 +41187,7 @@
    "stadtteil_text": "Lokstedt",
    "strasse": "Mutzenbecherweg 17",
    "erstmals": "2026-11-15",
-   "zuletzt": "2026-11-15",
+   "zuletzt": "2026-11-29",
    "lat": 53.60245,
    "lon": 9.94889,
    "lage": "adresse",
@@ -83397,6 +83397,106 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:173132147": {
+   "id": "immoscout24:173132147",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173132147",
+   "typ": "miete",
+   "art": "Haus",
+   "preis": 1930.0,
+   "flaeche": 145.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Bergedorf (Ortsteil)",
+   "strasse": null,
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "aktiv": true
+  },
+  "immoscout24:173115315": {
+   "id": "immoscout24:173115315",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173115315",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1429.0,
+   "flaeche": 85.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Blankenese",
+   "strasse": null,
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 53.5575,
+   "lon": 9.80306,
+   "lage": "stadtteil",
+   "stadtteil": "Blankenese",
+   "bahn": {
+    "name": "Blankenese",
+    "linien": [
+     "S1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Bugenhagen-Schule im Hessepark (Grundschule)",
+    "min": 10,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173038775": {
+   "id": "immoscout24:173038775",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173038775",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 780000.0,
+   "flaeche": 231.0,
+   "zimmer": 8.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Bergedorf (Ortsteil)",
+   "strasse": null,
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "aktiv": true
   }
  },
  "geocache": {
@@ -86891,7 +86991,7 @@
    "url": "https://www.immowelt.de/expose/0fd4b7b5-e33a-4ee5-a87a-bc1243cf32ac"
   }
  },
- "aktualisiert": "2026-11-28T21:45+00:00",
+ "aktualisiert": "2026-11-29T03:06+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -90527,6 +90627,188 @@
      "aktiv": 134,
      "qm": 4194.92,
      "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   }
+  },
+  "2026-11-29": {
+   "scheideweg": {
+    "miete": {
+     "aktiv": 12,
+     "qm": 18.03,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 20,
+     "qm": 9203.07,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "eimsbuettel": {
+    "miete": {
+     "aktiv": 42,
+     "qm": 17.99,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 52,
+     "qm": 7593.13,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "alster": {
+    "miete": {
+     "aktiv": 38,
+     "qm": 20.89,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 40,
+     "qm": 9129.03,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "hamburg": {
+    "miete": {
+     "aktiv": 455,
+     "qm": 16.3,
+     "neu": 2,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 960,
+     "qm": 5254.52,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_kern": {
+    "miete": {
+     "aktiv": 41,
+     "qm": 12.92,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 52,
+     "qm": 4682.29,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_familie": {
+    "miete": {
+     "aktiv": 35,
+     "qm": 12.92,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 69,
+     "qm": 4047.62,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_alle": {
+    "miete": {
+     "aktiv": 105,
+     "qm": 12.63,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 149,
+     "qm": 3780.81,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_kern": {
+    "miete": {
+     "aktiv": 28,
+     "qm": 11.87,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 48,
+     "qm": 5125.48,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_gruen": {
+    "miete": {
+     "aktiv": 15,
+     "qm": 12.43,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 34,
+     "qm": 4536.4,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_alle": {
+    "miete": {
+     "aktiv": 66,
+     "qm": 11.87,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 134,
+     "qm": 4194.92,
+     "neu": 0,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -97034,7 +97316,22 @@
    "2026-11-28",
    2,
    2
+  ],
+  "24aa04fa1e9594f3": [
+   "2026-11-29",
+   1,
+   2
+  ],
+  "0b1154c9d8d03a55": [
+   "2026-11-29",
+   2,
+   2
+  ],
+  "a3134685f954a025": [
+   "2026-11-29",
+   2,
+   2
   ]
  },
- "letzte_mail": "2026-11-28T21:44+00:00"
+ "letzte_mail": "2026-11-29T03:06+00:00"
 }
