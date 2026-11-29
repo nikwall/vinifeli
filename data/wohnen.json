@@ -43634,7 +43634,7 @@
    "stadtteil_text": "Wellingsbüttel",
    "strasse": null,
    "erstmals": "2026-11-16",
-   "zuletzt": "2026-11-16",
+   "zuletzt": "2026-11-29",
    "lat": 53.6431,
    "lon": 10.0897,
    "lage": "stadtteil",
@@ -84782,6 +84782,984 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:173142148": {
+   "id": "immoscout24:173142148",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173142148",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 325000.0,
+   "flaeche": 80.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": true,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Sasel",
+   "strasse": null,
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 53.6522,
+   "lon": 10.1169,
+   "lage": "stadtteil",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 25
+   },
+   "schule": {
+    "name": "Schule Redder",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173142750": {
+   "id": "immoscout24:173142750",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173142750",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2000.0,
+   "flaeche": 122.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Eilbek",
+   "strasse": null,
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 53.56681,
+   "lon": 10.0467,
+   "lage": "stadtteil",
+   "stadtteil": "Eilbek",
+   "bahn": {
+    "name": "Ritterstraße",
+    "linien": [
+     "U1"
+    ],
+    "min": 1
+   },
+   "schule": {
+    "name": "Schule Hasselbrook",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173141813": {
+   "id": "immoscout24:173141813",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173141813",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1450.0,
+   "flaeche": 112.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Wandsbek (Ortsteil)",
+   "strasse": "Pillauer Straße 93",
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 53.59447,
+   "lon": 10.08667,
+   "lage": "adresse",
+   "stadtteil": "Wandsbek",
+   "bahn": {
+    "name": "Wandsbek-Gartenstadt",
+    "linien": [
+     "U1",
+     "U3"
+    ],
+    "min": 13
+   },
+   "schule": {
+    "name": "Schule An der Gartenstadt",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "laerm": 65,
+   "aktiv": true
+  },
+  "immoscout24:173141879": {
+   "id": "immoscout24:173141879",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173141879",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1068.52,
+   "flaeche": 108.15,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Moorburg",
+   "strasse": "Moorburger Elbdeich 406",
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 53.49958,
+   "lon": 9.89488,
+   "lage": "adresse",
+   "stadtteil": "Moorburg",
+   "bahn": {
+    "name": "Neuwiedenthal",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 52
+   },
+   "schule": {
+    "name": "Grundschule An der Haake",
+    "min": 43,
+    "traeger": "staatlich"
+   },
+   "laerm": 65,
+   "aktiv": true
+  },
+  "immoscout24:173141448": {
+   "id": "immoscout24:173141448",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173141448",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1330.0,
+   "flaeche": 92.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Eidelstedt",
+   "strasse": null,
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 53.605,
+   "lon": 9.91611,
+   "lage": "stadtteil",
+   "stadtteil": "Eidelstedt",
+   "bahn": {
+    "name": "Eidelstedt Zentrum",
+    "linien": [
+     "A1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Schule Wegenkamp",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173142503": {
+   "id": "immoscout24:173142503",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173142503",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2090.0,
+   "flaeche": 116.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Altstadt",
+   "strasse": "Peterplatz 3A",
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 49.78967,
+   "lon": 9.93237,
+   "lage": "adresse",
+   "stadtteil": "Altstadt",
+   "bahn": {
+    "name": "Neubaustraße",
+    "linien": [
+     "Straba"
+    ],
+    "min": 4
+   },
+   "schule": {
+    "name": "Grundschule Stadtmitte",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:132475811": {
+   "id": "immoscout24:132475811",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/132475811",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1500.0,
+   "flaeche": 87.1,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Billstedt",
+   "strasse": "Schiffbeker Höhe 19",
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 53.54716,
+   "lon": 10.11142,
+   "lage": "adresse",
+   "stadtteil": "Billstedt",
+   "bahn": {
+    "name": "Billstedt",
+    "linien": [
+     "U2",
+     "U4"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Brüder-Grimm-Schule",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "laerm": 0,
+   "aktiv": true
+  },
+  "immoscout24:173144933": {
+   "id": "immoscout24:173144933",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173144933",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 672000.0,
+   "flaeche": 92.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Barmbek-Süd",
+   "strasse": null,
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 53.57989,
+   "lon": 10.04325,
+   "lage": "stadtteil",
+   "stadtteil": "Barmbek-Süd",
+   "bahn": {
+    "name": "Dehnhaide",
+    "linien": [
+     "U3"
+    ],
+    "min": 3
+   },
+   "schule": {
+    "name": "Adolph-Schönfelder-Schule",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:141110742": {
+   "id": "immoscout24:141110742",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/141110742",
+   "typ": "miete",
+   "art": "Maisonette",
+   "preis": 1380.0,
+   "flaeche": 115.48,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Sanderau",
+   "strasse": null,
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 49.77852,
+   "lon": 9.94121,
+   "lage": "stadtteil",
+   "stadtteil": "Sanderau",
+   "bahn": {
+    "name": "Fechenbachstraße",
+    "linien": [
+     "Straba"
+    ],
+    "min": 5
+   },
+   "schule": {
+    "name": "Steinbachtal-Burkarder-Grundschule",
+    "min": 17,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:162050909": {
+   "id": "immoscout24:162050909",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/162050909",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1225.0,
+   "flaeche": 80.0,
+   "zimmer": 3.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Eimsbüttel (Ortsteil)",
+   "strasse": null,
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "aktiv": true
+  },
+  "immoscout24:173145111": {
+   "id": "immoscout24:173145111",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173145111",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1457.72,
+   "flaeche": 94.0,
+   "zimmer": 3.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Eidelstedt",
+   "strasse": null,
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 53.605,
+   "lon": 9.91611,
+   "lage": "stadtteil",
+   "stadtteil": "Eidelstedt",
+   "bahn": {
+    "name": "Eidelstedt Zentrum",
+    "linien": [
+     "A1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Schule Wegenkamp",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:139075068": {
+   "id": "immoscout24:139075068",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/139075068",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2150.0,
+   "flaeche": 106.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Winterhude",
+   "strasse": "Alter Güterbahnhof 11",
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 53.59434,
+   "lon": 10.03388,
+   "lage": "adresse",
+   "stadtteil": "Winterhude",
+   "bahn": {
+    "name": "Alte Wöhr (Stadtpark)",
+    "linien": [
+     "S1",
+     "S5"
+    ],
+    "min": 6
+   },
+   "schule": {
+    "name": "Schule Genslerstraße",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "laerm": 60,
+   "aktiv": true
+  },
+  "immoscout24:165739718": {
+   "id": "immoscout24:165739718",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/165739718",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1900.0,
+   "flaeche": 95.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Othmarschen",
+   "strasse": null,
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 53.55506,
+   "lon": 9.88786,
+   "lage": "stadtteil",
+   "stadtteil": "Othmarschen",
+   "bahn": {
+    "name": "Othmarschen",
+    "linien": [
+     "S1"
+    ],
+    "min": 8
+   },
+   "schule": {
+    "name": "Schule Klein Flottbeker Weg",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173145683": {
+   "id": "immoscout24:173145683",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173145683",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1130.0,
+   "flaeche": 82.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Bahrenfeld",
+   "strasse": null,
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 53.56907,
+   "lon": 9.90558,
+   "lage": "stadtteil",
+   "stadtteil": "Bahrenfeld",
+   "bahn": {
+    "name": "Bahrenfeld",
+    "linien": [
+     "S1"
+    ],
+    "min": 17
+   },
+   "schule": {
+    "name": "Schule Mendelssohnstraße",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173145950": {
+   "id": "immoscout24:173145950",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173145950",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 410000.0,
+   "flaeche": 113.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Harburg (Ortsteil)",
+   "strasse": null,
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "aktiv": true
+  },
+  "immowelt:e8c125d9-c415-4d08-8764-2d3d13bbcd81": {
+   "id": "immowelt:e8c125d9-c415-4d08-8764-2d3d13bbcd81",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/e8c125d9-c415-4d08-8764-2d3d13bbcd81",
+   "typ": "kauf",
+   "art": null,
+   "preis": 249000.0,
+   "flaeche": 103.36,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": true,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": "21339",
+   "stadtteil_text": "Weststadt",
+   "strasse": null,
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 53.25334,
+   "lon": 10.38023,
+   "lage": "stadtteil",
+   "stadtteil": "Weststadt",
+   "bahn": {
+    "name": "Volgershall (Uni)",
+    "linien": [
+     "5013",
+     "5200",
+     "5202",
+     "5251"
+    ],
+    "min": 8,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "Grundschule Kreideberg",
+    "min": 27,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173147774": {
+   "id": "immoscout24:173147774",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173147774",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 899000.0,
+   "flaeche": 112.5,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Lemsahl-Mellingstedt",
+   "strasse": null,
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 53.6811,
+   "lon": 10.0867,
+   "lage": "stadtteil",
+   "stadtteil": "Lemsahl-Mellingstedt",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 53
+   },
+   "schule": {
+    "name": "Schule Lemsahl-Mellingstedt",
+    "min": 18,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173139763": {
+   "id": "immoscout24:173139763",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173139763",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2400.0,
+   "flaeche": 85.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Uhlenhorst",
+   "strasse": "Schenkendorfstraße 28",
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 53.5768,
+   "lon": 10.01872,
+   "lage": "adresse",
+   "stadtteil": "Uhlenhorst",
+   "bahn": {
+    "name": "Mundsburg",
+    "linien": [
+     "U3"
+    ],
+    "min": 16
+   },
+   "schule": {
+    "name": "Schule auf der Uhlenhorst",
+    "min": 2,
+    "traeger": "staatlich"
+   },
+   "laerm": 70,
+   "aktiv": true
+  },
+  "immoscout24:173147708": {
+   "id": "immoscout24:173147708",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173147708",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 731.0,
+   "flaeche": 81.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Schnelsen",
+   "strasse": null,
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 53.6374,
+   "lon": 9.91883,
+   "lage": "stadtteil",
+   "stadtteil": "Schnelsen",
+   "bahn": {
+    "name": "Schnelsen",
+    "linien": [
+     "A1"
+    ],
+    "min": 14
+   },
+   "schule": {
+    "name": "Schule Frohmestraße",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173147477": {
+   "id": "immoscout24:173147477",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173147477",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 665.0,
+   "flaeche": 83.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Winterhude",
+   "strasse": null,
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 53.59639,
+   "lon": 10.00383,
+   "lage": "stadtteil",
+   "stadtteil": "Winterhude",
+   "bahn": {
+    "name": "Hudtwalckerstraße",
+    "linien": [
+     "U1"
+    ],
+    "min": 9
+   },
+   "schule": {
+    "name": "Schule Alsterdorfer Straße",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173146789": {
+   "id": "immoscout24:173146789",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173146789",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 997.0,
+   "flaeche": 100.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Wandsbek (Ortsteil)",
+   "strasse": null,
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "aktiv": true
+  },
+  "immoscout24:173146170": {
+   "id": "immoscout24:173146170",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173146170",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1240.0,
+   "flaeche": 97.5,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Grombühl",
+   "strasse": "Wagnerstrasse 3",
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 49.80159,
+   "lon": 9.94523,
+   "lage": "adresse",
+   "stadtteil": "Grombühl",
+   "bahn": {
+    "name": "Wagnerplatz",
+    "linien": [
+     "Straba"
+    ],
+    "min": 1
+   },
+   "schule": {
+    "name": "Josef-Grundschule",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173147984": {
+   "id": "immoscout24:173147984",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173147984",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1305.0,
+   "flaeche": 97.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": null,
+   "stadtteil_text": "Kaltenmoor",
+   "strasse": "Blümchensaal 6a",
+   "erstmals": "2026-11-29",
+   "zuletzt": "2026-11-29",
+   "lat": 53.24336,
+   "lon": 10.42249,
+   "lage": "adresse",
+   "stadtteil": "Kaltenmoor",
+   "bahn": {
+    "name": "Blümchensaal",
+    "linien": [
+     "5011"
+    ],
+    "min": 1,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "St.-Ursula-Grundschule",
+    "min": 19,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -86644,6 +87622,38 @@
   "Twietenknick 10b,  Hamburg": [
    53.6737244,
    10.119697
+  ],
+  "Pillauer Straße 93,  Hamburg": [
+   53.5944674,
+   10.0866737
+  ],
+  "Moorburger Elbdeich 406,  Hamburg": [
+   53.4995789,
+   9.8948758
+  ],
+  "Peterplatz 3A,  Würzburg": [
+   49.7896704,
+   9.9323674
+  ],
+  "Schiffbeker Höhe 19,  Hamburg": [
+   53.5471608,
+   10.1114173
+  ],
+  "Alter Güterbahnhof 11,  Hamburg": [
+   53.5943358,
+   10.03388
+  ],
+  "Schenkendorfstraße 28,  Hamburg": [
+   53.5767964,
+   10.0187228
+  ],
+  "Wagnerstrasse 3,  Würzburg": [
+   49.8015899,
+   9.9452331
+  ],
+  "Blümchensaal 6a,  Lüneburg": [
+   53.2433586,
+   10.4224899
   ]
  },
  "verworfen": {
@@ -88296,9 +89306,14 @@
    "grund": "Katalog-Neubau",
    "tag": "2026-11-29",
    "url": "https://www.immowelt.de/expose/1323b0f8-5f1d-4157-8e46-7064cee405f8"
+  },
+  "immoscout24:173143821": {
+   "grund": "außerhalb der Suchgebiete",
+   "tag": "2026-11-29",
+   "url": "https://www.immobilienscout24.de/expose/173143821"
   }
  },
- "aktualisiert": "2026-11-29T14:08+00:00",
+ "aktualisiert": "2026-11-29T21:57+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -91979,9 +92994,9 @@
    },
    "alster": {
     "miete": {
-     "aktiv": 39,
-     "qm": 20.98,
-     "neu": 1,
+     "aktiv": 42,
+     "qm": 20.89,
+     "neu": 4,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -91997,17 +93012,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 461,
-     "qm": 16.3,
-     "neu": 8,
+     "aktiv": 475,
+     "qm": 16.25,
+     "neu": 22,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 980,
+     "aktiv": 984,
      "qm": 5254.52,
-     "neu": 21,
+     "neu": 25,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -92015,9 +93030,9 @@
    },
    "w_kern": {
     "miete": {
-     "aktiv": 41,
-     "qm": 12.92,
-     "neu": 0,
+     "aktiv": 44,
+     "qm": 12.85,
+     "neu": 3,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -92033,9 +93048,9 @@
    },
    "w_familie": {
     "miete": {
-     "aktiv": 36,
+     "aktiv": 37,
      "qm": 12.92,
-     "neu": 1,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -92051,9 +93066,9 @@
    },
    "w_alle": {
     "miete": {
-     "aktiv": 106,
-     "qm": 12.56,
-     "neu": 1,
+     "aktiv": 109,
+     "qm": 12.63,
+     "neu": 4,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -92105,17 +93120,17 @@
    },
    "l_alle": {
     "miete": {
-     "aktiv": 66,
+     "aktiv": 67,
      "qm": 11.87,
-     "neu": 0,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 135,
-     "qm": 4194.92,
-     "neu": 1,
+     "aktiv": 136,
+     "qm": 4176.16,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -98808,7 +99823,87 @@
    "2026-11-29",
    1,
    2
+  ],
+  "ff638f6c8a24c9cd": [
+   "2026-11-29",
+   1,
+   2
+  ],
+  "2d17e3e39f48de5c": [
+   "2026-11-29",
+   5,
+   2
+  ],
+  "284f5338b668b7c7": [
+   "2026-11-29",
+   1,
+   2
+  ],
+  "0264400140fb1864": [
+   "2026-11-29",
+   1,
+   2
+  ],
+  "1b5b3ad5a570d196": [
+   "2026-11-29",
+   1,
+   2
+  ],
+  "4ae7682c43076089": [
+   "2026-11-29",
+   1,
+   2
+  ],
+  "d027e2928c0f04d3": [
+   "2026-11-29",
+   1,
+   2
+  ],
+  "2964e859c9c45324": [
+   "2026-11-29",
+   5,
+   2
+  ],
+  "86a2818a321cd392": [
+   "2026-11-29",
+   1,
+   2
+  ],
+  "7c3c817e4f4a86f2": [
+   "2026-11-29",
+   1,
+   2
+  ],
+  "60c7e1d6e3b77632": [
+   "2026-11-29",
+   0,
+   2
+  ],
+  "f5eca1d2b68f5e51": [
+   "2026-11-29",
+   0,
+   2
+  ],
+  "fcf8ee449f104abc": [
+   "2026-11-29",
+   1,
+   2
+  ],
+  "dfa0edbd158e1e00": [
+   "2026-11-29",
+   4,
+   2
+  ],
+  "6887f3e912472842": [
+   "2026-11-29",
+   1,
+   2
+  ],
+  "965835c1a29975a3": [
+   "2026-11-29",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-11-29T14:08+00:00"
+ "letzte_mail": "2026-11-29T21:55+00:00"
 }
