@@ -85760,6 +85760,142 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:173148474": {
+   "id": "immoscout24:173148474",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173148474",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 864.0,
+   "flaeche": 111.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Steilshoop",
+   "strasse": null,
+   "erstmals": "2026-11-30",
+   "zuletzt": "2026-11-30",
+   "lat": 53.61068,
+   "lon": 10.05873,
+   "lage": "stadtteil",
+   "stadtteil": "Steilshoop",
+   "bahn": {
+    "name": "Rübenkamp (City Nord)",
+    "linien": [
+     "S1",
+     "S5"
+    ],
+    "min": 29
+   },
+   "schule": {
+    "name": "Schule Appelhoff",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173149761": {
+   "id": "immoscout24:173149761",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173149761",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 731.0,
+   "flaeche": 90.0,
+   "zimmer": 3.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Billstedt",
+   "strasse": null,
+   "erstmals": "2026-11-30",
+   "zuletzt": "2026-11-30",
+   "lat": 53.5489,
+   "lon": 10.12262,
+   "lage": "stadtteil",
+   "stadtteil": "Billstedt",
+   "bahn": {
+    "name": "Merkenstraße",
+    "linien": [
+     "U2"
+    ],
+    "min": 19
+   },
+   "schule": {
+    "name": "Grundschule Archenholzstraße",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173146516": {
+   "id": "immoscout24:173146516",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173146516",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 870.0,
+   "flaeche": 90.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": null,
+   "stadtteil_text": "Neu-Hagen",
+   "strasse": "Bachstraße 56",
+   "erstmals": "2026-11-30",
+   "zuletzt": "2026-11-30",
+   "lat": 53.24708,
+   "lon": 10.44052,
+   "lage": "adresse",
+   "stadtteil": "Neu Hagen",
+   "bahn": {
+    "name": "Bachstraße",
+    "linien": [
+     "5002",
+     "5061",
+     "5071"
+    ],
+    "min": 1,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "Grundschule Lüne",
+    "min": 33,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -87654,6 +87790,10 @@
   "Blümchensaal 6a,  Lüneburg": [
    53.2433586,
    10.4224899
+  ],
+  "Bachstraße 56,  Lüneburg": [
+   53.247083,
+   10.4405163
   ]
  },
  "verworfen": {
@@ -89313,7 +89453,7 @@
    "url": "https://www.immobilienscout24.de/expose/173143821"
   }
  },
- "aktualisiert": "2026-11-29T21:57+00:00",
+ "aktualisiert": "2026-11-30T03:24+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -93131,6 +93271,188 @@
      "aktiv": 136,
      "qm": 4176.16,
      "neu": 2,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   }
+  },
+  "2026-11-30": {
+   "scheideweg": {
+    "miete": {
+     "aktiv": 13,
+     "qm": 16.06,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 20,
+     "qm": 9203.07,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "eimsbuettel": {
+    "miete": {
+     "aktiv": 44,
+     "qm": 17.99,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 52,
+     "qm": 7593.13,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "alster": {
+    "miete": {
+     "aktiv": 42,
+     "qm": 20.89,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 40,
+     "qm": 9129.03,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "hamburg": {
+    "miete": {
+     "aktiv": 477,
+     "qm": 16.25,
+     "neu": 2,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 984,
+     "qm": 5254.52,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_kern": {
+    "miete": {
+     "aktiv": 44,
+     "qm": 12.85,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 53,
+     "qm": 4681.25,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_familie": {
+    "miete": {
+     "aktiv": 37,
+     "qm": 12.92,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 69,
+     "qm": 4047.62,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_alle": {
+    "miete": {
+     "aktiv": 109,
+     "qm": 12.63,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 150,
+     "qm": 3784.34,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_kern": {
+    "miete": {
+     "aktiv": 28,
+     "qm": 11.87,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 48,
+     "qm": 5125.48,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_gruen": {
+    "miete": {
+     "aktiv": 15,
+     "qm": 12.43,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 34,
+     "qm": 4536.4,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_alle": {
+    "miete": {
+     "aktiv": 68,
+     "qm": 11.87,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 136,
+     "qm": 4176.16,
+     "neu": 0,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -99903,7 +100225,22 @@
    "2026-11-29",
    1,
    2
+  ],
+  "08dbe4f072d7a3bf": [
+   "2026-11-30",
+   1,
+   2
+  ],
+  "452bd53a7490113f": [
+   "2026-11-30",
+   1,
+   2
+  ],
+  "158bbc359bc69a05": [
+   "2026-11-30",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-11-29T21:55+00:00"
+ "letzte_mail": "2026-11-30T03:23+00:00"
 }
