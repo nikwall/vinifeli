@@ -58823,7 +58823,7 @@
    "stadtteil_text": "Niendorf",
    "strasse": null,
    "erstmals": "2026-11-20",
-   "zuletzt": "2026-11-20",
+   "zuletzt": "2026-12-06",
    "lat": 53.62796,
    "lon": 9.95735,
    "lage": "stadtteil",
@@ -92660,7 +92660,7 @@
    "url": "https://www.immobilienscout24.de/expose/173229883",
    "typ": "kauf",
    "art": "Wohnung",
-   "preis": 550000.0,
+   "preis": 495000.0,
    "flaeche": 80.61,
    "zimmer": 3.0,
    "etage": null,
@@ -92679,7 +92679,7 @@
    "stadtteil_text": "Barmbek-Nord",
    "strasse": "Steilhooper Straße 153",
    "erstmals": "2026-12-03",
-   "zuletzt": "2026-12-03",
+   "zuletzt": "2026-12-06",
    "lat": 53.59889,
    "lon": 10.0481,
    "lage": "stadtteil",
@@ -92696,7 +92696,13 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": true,
+   "preis_verlauf": [
+    [
+     "2026-12-06",
+     550000.0
+    ]
+   ]
   },
   "immoscout24:173233518": {
    "id": "immoscout24:173233518",
@@ -93636,7 +93642,7 @@
    "stadtteil_text": "Othmarschen",
    "strasse": null,
    "erstmals": "2026-12-03",
-   "zuletzt": "2026-12-03",
+   "zuletzt": "2026-12-06",
    "lat": 53.55506,
    "lon": 9.88786,
    "lage": "stadtteil",
@@ -103550,6 +103556,54 @@
    },
    "laerm": 0,
    "aktiv": true
+  },
+  "immoscout24:173341407": {
+   "id": "immoscout24:173341407",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173341407",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 575000.0,
+   "flaeche": 116.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": true,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": null,
+   "stadtteil_text": "Oedeme",
+   "strasse": null,
+   "erstmals": "2026-12-06",
+   "zuletzt": "2026-12-06",
+   "lat": 53.23001,
+   "lon": 10.37035,
+   "lage": "stadtteil",
+   "stadtteil": "Oedeme",
+   "bahn": {
+    "name": "Rehrweg",
+    "linien": [
+     "5017",
+     "5062",
+     "5073",
+     "5203"
+    ],
+    "min": 7,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "Grundschule Hasenburger Berg",
+    "min": 32,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -107764,7 +107818,7 @@
    "url": "https://www.immowelt.de/expose/26j7ahgs2b14"
   }
  },
- "aktualisiert": "2026-12-05T22:01+00:00",
+ "aktualisiert": "2026-12-06T03:12+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -112674,6 +112728,188 @@
      "aktiv": 153,
      "qm": 4157.41,
      "neu": 2,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   }
+  },
+  "2026-12-06": {
+   "scheideweg": {
+    "miete": {
+     "aktiv": 17,
+     "qm": 17.46,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 24,
+     "qm": 8964.69,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "eimsbuettel": {
+    "miete": {
+     "aktiv": 58,
+     "qm": 16.94,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 66,
+     "qm": 7794.09,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "alster": {
+    "miete": {
+     "aktiv": 52,
+     "qm": 19.62,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 47,
+     "qm": 8932.58,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "hamburg": {
+    "miete": {
+     "aktiv": 595,
+     "qm": 16.01,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 1218,
+     "qm": 5186.58,
+     "neu": 0,
+     "weg": 0,
+     "runter": 1,
+     "hoch": 0
+    }
+   },
+   "w_kern": {
+    "miete": {
+     "aktiv": 50,
+     "qm": 12.92,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 59,
+     "qm": 4677.08,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_familie": {
+    "miete": {
+     "aktiv": 40,
+     "qm": 12.92,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 77,
+     "qm": 3751.88,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_alle": {
+    "miete": {
+     "aktiv": 120,
+     "qm": 12.68,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 167,
+     "qm": 3780.81,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_kern": {
+    "miete": {
+     "aktiv": 28,
+     "qm": 11.87,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 53,
+     "qm": 5149.25,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_gruen": {
+    "miete": {
+     "aktiv": 15,
+     "qm": 12.43,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 40,
+     "qm": 4881.15,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_alle": {
+    "miete": {
+     "aktiv": 70,
+     "qm": 11.87,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 154,
+     "qm": 4176.16,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -121336,7 +121572,17 @@
    "2026-12-05",
    1,
    2
+  ],
+  "b991889da33f3e8d": [
+   "2026-12-06",
+   1,
+   2
+  ],
+  "cd3d0bdc9f1b5b1d": [
+   "2026-12-06",
+   3,
+   2
   ]
  },
- "letzte_mail": "2026-12-05T22:00+00:00"
+ "letzte_mail": "2026-12-06T03:12+00:00"
 }
