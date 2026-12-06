@@ -27991,7 +27991,7 @@
    "stadtteil_text": "St. Georg",
    "strasse": null,
    "erstmals": "2026-11-11",
-   "zuletzt": "2026-11-11",
+   "zuletzt": "2026-12-06",
    "lat": 53.55017,
    "lon": 10.00132,
    "lage": "plz",
@@ -28300,7 +28300,7 @@
    "stadtteil_text": "Duvenstedt",
    "strasse": null,
    "erstmals": "2026-11-12",
-   "zuletzt": "2026-11-12",
+   "zuletzt": "2026-12-06",
    "lat": 53.70391,
    "lon": 10.12512,
    "lage": "plz",
@@ -104774,6 +104774,125 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:173346744": {
+   "id": "immoscout24:173346744",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173346744",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 849000.0,
+   "flaeche": 114.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Ohlsdorf",
+   "strasse": null,
+   "erstmals": "2026-12-06",
+   "zuletzt": "2026-12-06",
+   "lat": 53.62154,
+   "lon": 10.03776,
+   "lage": "stadtteil",
+   "stadtteil": "Ohlsdorf",
+   "bahn": {
+    "name": "Ohlsdorf",
+    "linien": [
+     "S1",
+     "S5",
+     "U1"
+    ],
+    "min": 7
+   },
+   "schule": {
+    "name": "Zukunftsschule Alsterpalais (Grundschule)",
+    "min": 12,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173353985": {
+   "id": "immoscout24:173353985",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173353985",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 864.0,
+   "flaeche": 91.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Wandsbek (Ortsteil)",
+   "strasse": null,
+   "erstmals": "2026-12-06",
+   "zuletzt": "2026-12-06",
+   "aktiv": true
+  },
+  "immoscout24:173354996": {
+   "id": "immoscout24:173354996",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173354996",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 790000.0,
+   "flaeche": 100.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Sankt Georg",
+   "strasse": null,
+   "erstmals": "2026-12-06",
+   "zuletzt": "2026-12-06",
+   "lat": 53.55693,
+   "lon": 10.01033,
+   "lage": "stadtteil",
+   "stadtteil": "Sankt Georg",
+   "bahn": {
+    "name": "Hauptbahnhof Nord",
+    "linien": [
+     "U2",
+     "U4"
+    ],
+    "min": 7
+   },
+   "schule": {
+    "name": "Heinrich-Wolgast-Schule",
+    "min": 1,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -109035,7 +109154,7 @@
    "url": "https://www.immowelt.de/expose/feb24f03-7bd7-4d62-9aaa-edeb851ceb1c"
   }
  },
- "aktualisiert": "2026-12-06T14:28+00:00",
+ "aktualisiert": "2026-12-06T22:02+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -114008,17 +114127,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 600,
-     "qm": 16.01,
-     "neu": 5,
+     "aktiv": 601,
+     "qm": 16.0,
+     "neu": 6,
      "weg": 0,
      "runter": 0,
      "hoch": 1
     },
     "kauf": {
-     "aktiv": 1235,
-     "qm": 5177.78,
-     "neu": 17,
+     "aktiv": 1237,
+     "qm": 5186.54,
+     "neu": 19,
      "weg": 0,
      "runter": 1,
      "hoch": 0
@@ -122989,7 +123108,42 @@
    "2026-12-06",
    0,
    2
+  ],
+  "8a77e7fe30e32380": [
+   "2026-12-06",
+   1,
+   2
+  ],
+  "cc63cf2778db4c7d": [
+   "2026-12-06",
+   1,
+   2
+  ],
+  "acb1772fd1b5680b": [
+   "2026-12-06",
+   1,
+   2
+  ],
+  "6ffcbb8292ca052c": [
+   "2026-12-06",
+   1,
+   2
+  ],
+  "d1333e3166bd114c": [
+   "2026-12-06",
+   0,
+   2
+  ],
+  "96ba61960a153414": [
+   "2026-12-06",
+   0,
+   2
+  ],
+  "a3978616caf705c8": [
+   "2026-12-06",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-06T14:28+00:00"
+ "letzte_mail": "2026-12-06T22:02+00:00"
 }
