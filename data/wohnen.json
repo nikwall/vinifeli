@@ -104893,6 +104893,95 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:173358353": {
+   "id": "immoscout24:173358353",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173358353",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 350000.0,
+   "flaeche": 98.45,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": null,
+   "stadtteil_text": "Oedeme",
+   "strasse": "Oedemer Weg 72",
+   "erstmals": "2026-12-07",
+   "zuletzt": "2026-12-07",
+   "lat": 53.23429,
+   "lon": 10.38946,
+   "lage": "adresse",
+   "stadtteil": "Oedeme",
+   "bahn": {
+    "name": "Auf dem Knieberg",
+    "linien": [
+     "5003"
+    ],
+    "min": 3,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "Grundschule Hasenburger Berg",
+    "min": 11,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173358735": {
+   "id": "immoscout24:173358735",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173358735",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 997.0,
+   "flaeche": 89.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Farmsen-Berne",
+   "strasse": null,
+   "erstmals": "2026-12-07",
+   "zuletzt": "2026-12-07",
+   "lat": 53.61244,
+   "lon": 10.11577,
+   "lage": "stadtteil",
+   "stadtteil": "Farmsen-Berne",
+   "bahn": {
+    "name": "Farmsen",
+    "linien": [
+     "U1"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "August-Hermann-Francke-Schule Farmsen",
+    "min": 5,
+    "traeger": "frei"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -107090,6 +107179,10 @@
   "Hainholzweg 125b,  Hamburg": [
    53.449697,
    9.9282572
+  ],
+  "Oedemer Weg 72,  Lüneburg": [
+   53.2342911,
+   10.3894618
   ]
  },
  "verworfen": {
@@ -109152,9 +109245,14 @@
    "grund": "Tauschwohnung",
    "tag": "2026-12-06",
    "url": "https://www.immowelt.de/expose/feb24f03-7bd7-4d62-9aaa-edeb851ceb1c"
+  },
+  "immoscout24:173358659": {
+   "grund": "außerhalb der Suchgebiete",
+   "tag": "2026-12-07",
+   "url": "https://www.immobilienscout24.de/expose/173358659"
   }
  },
- "aktualisiert": "2026-12-06T22:02+00:00",
+ "aktualisiert": "2026-12-07T03:22+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -114246,6 +114344,188 @@
      "aktiv": 156,
      "qm": 4176.16,
      "neu": 3,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   }
+  },
+  "2026-12-07": {
+   "scheideweg": {
+    "miete": {
+     "aktiv": 17,
+     "qm": 17.46,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 25,
+     "qm": 8883.93,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "eimsbuettel": {
+    "miete": {
+     "aktiv": 58,
+     "qm": 16.94,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 67,
+     "qm": 7713.18,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "alster": {
+    "miete": {
+     "aktiv": 52,
+     "qm": 19.62,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 47,
+     "qm": 8932.58,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "hamburg": {
+    "miete": {
+     "aktiv": 602,
+     "qm": 16.0,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 1237,
+     "qm": 5186.54,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_kern": {
+    "miete": {
+     "aktiv": 50,
+     "qm": 12.92,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 59,
+     "qm": 4677.08,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_familie": {
+    "miete": {
+     "aktiv": 40,
+     "qm": 12.92,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 77,
+     "qm": 3751.88,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_alle": {
+    "miete": {
+     "aktiv": 120,
+     "qm": 12.68,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 168,
+     "qm": 3779.86,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_kern": {
+    "miete": {
+     "aktiv": 28,
+     "qm": 11.87,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 53,
+     "qm": 5149.25,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_gruen": {
+    "miete": {
+     "aktiv": 15,
+     "qm": 12.43,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 42,
+     "qm": 4881.15,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_alle": {
+    "miete": {
+     "aktiv": 70,
+     "qm": 11.87,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 157,
+     "qm": 4157.41,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -123143,7 +123423,22 @@
    "2026-12-06",
    1,
    2
+  ],
+  "e28fa1b662dca241": [
+   "2026-12-07",
+   1,
+   2
+  ],
+  "bc17b016836b93ae": [
+   "2026-12-07",
+   1,
+   2
+  ],
+  "277e92780ccdbd8a": [
+   "2026-12-07",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-06T22:02+00:00"
+ "letzte_mail": "2026-12-07T03:22+00:00"
 }
