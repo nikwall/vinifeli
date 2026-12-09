@@ -36491,7 +36491,7 @@
    "stadtteil_text": "Lurup",
    "strasse": null,
    "erstmals": "2026-11-14",
-   "zuletzt": "2026-11-14",
+   "zuletzt": "2026-12-09",
    "lat": 53.58416,
    "lon": 9.85466,
    "lage": "plz",
@@ -110751,6 +110751,677 @@
     "traeger": "frei"
    },
    "aktiv": true
+  },
+  "immoscout24:173414626": {
+   "id": "immoscout24:173414626",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173414626",
+   "typ": "miete",
+   "art": "Haus",
+   "preis": 1680.0,
+   "flaeche": 140.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Dürrbachtal",
+   "strasse": null,
+   "erstmals": "2026-12-09",
+   "zuletzt": "2026-12-09",
+   "lat": 49.82262,
+   "lon": 9.90864,
+   "lage": "stadtteil",
+   "stadtteil": "Dürrbachtal",
+   "bahn": {
+    "name": "Würzburg-Zell",
+    "linien": [
+     "Bahn"
+    ],
+    "min": 43
+   },
+   "schule": {
+    "name": "Grundschule Dürrbachgrund",
+    "min": 25,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173414605": {
+   "id": "immoscout24:173414605",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173414605",
+   "typ": "miete",
+   "art": "Haus",
+   "preis": 1880.0,
+   "flaeche": 169.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Grombühl",
+   "strasse": null,
+   "erstmals": "2026-12-09",
+   "zuletzt": "2026-12-09",
+   "lat": 49.80625,
+   "lon": 9.95366,
+   "lage": "stadtteil",
+   "stadtteil": "Grombühl",
+   "bahn": {
+    "name": "Pestalozzistraße",
+    "linien": [
+     "Straba"
+    ],
+    "min": 7
+   },
+   "schule": {
+    "name": "Private Katholische Volksschule Vinzentinum",
+    "min": 8,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173414592": {
+   "id": "immoscout24:173414592",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173414592",
+   "typ": "miete",
+   "art": "Haus",
+   "preis": 1880.0,
+   "flaeche": 125.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Heidingsfeld",
+   "strasse": null,
+   "erstmals": "2026-12-09",
+   "zuletzt": "2026-12-09",
+   "lat": 49.75215,
+   "lon": 9.95898,
+   "lage": "stadtteil",
+   "stadtteil": "Heidingsfeld",
+   "bahn": {
+    "name": "Berner Straße",
+    "linien": [
+     "Straba"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Grundschule Würzburg-Heuchelhof",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173415739": {
+   "id": "immoscout24:173415739",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173415739",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 775000.0,
+   "flaeche": 147.4,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-09",
+   "zuletzt": "2026-12-09",
+   "lat": 53.60388,
+   "lon": 10.15815,
+   "lage": "stadtteil",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Oldenfelde",
+    "linien": [
+     "U1"
+    ],
+    "min": 40
+   },
+   "schule": {
+    "name": "Grundschule Neurahlstedt",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173415184": {
+   "id": "immoscout24:173415184",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173415184",
+   "typ": "kauf",
+   "art": "Reihenhaus",
+   "preis": 449900.0,
+   "flaeche": 99.99,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-09",
+   "zuletzt": "2026-12-09",
+   "lat": 53.60388,
+   "lon": 10.15815,
+   "lage": "stadtteil",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Oldenfelde",
+    "linien": [
+     "U1"
+    ],
+    "min": 40
+   },
+   "schule": {
+    "name": "Grundschule Neurahlstedt",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173415389": {
+   "id": "immoscout24:173415389",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173415389",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 259000.0,
+   "flaeche": 87.5,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": null,
+   "stadtteil_text": "Weststadt",
+   "strasse": "William-Watt-Straße -",
+   "erstmals": "2026-12-09",
+   "zuletzt": "2026-12-09",
+   "lat": 53.24622,
+   "lon": 10.38051,
+   "lage": "strasse",
+   "stadtteil": "Weststadt",
+   "bahn": {
+    "name": "Alec-Moore-Straße",
+    "linien": [
+     "5013"
+    ],
+    "min": 2,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "St.-Ursula-Grundschule",
+    "min": 26,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173416726": {
+   "id": "immoscout24:173416726",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173416726",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 399000.0,
+   "flaeche": 112.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": null,
+   "stadtteil_text": "Kreideberg",
+   "strasse": null,
+   "erstmals": "2026-12-09",
+   "zuletzt": "2026-12-09",
+   "lat": 53.25905,
+   "lon": 10.39449,
+   "lage": "stadtteil",
+   "stadtteil": "Kreideberg",
+   "bahn": {
+    "name": "Thorner Straße (West)",
+    "linien": [
+     "5008",
+     "5063"
+    ],
+    "min": 1,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "Grundschule Kreideberg",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173415930": {
+   "id": "immoscout24:173415930",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173415930",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1830.0,
+   "flaeche": 97.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Ohlsdorf",
+   "strasse": null,
+   "erstmals": "2026-12-09",
+   "zuletzt": "2026-12-09",
+   "lat": 53.62154,
+   "lon": 10.03776,
+   "lage": "stadtteil",
+   "stadtteil": "Ohlsdorf",
+   "bahn": {
+    "name": "Ohlsdorf",
+    "linien": [
+     "S1",
+     "S5",
+     "U1"
+    ],
+    "min": 7
+   },
+   "schule": {
+    "name": "Zukunftsschule Alsterpalais (Grundschule)",
+    "min": 12,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173410788": {
+   "id": "immoscout24:173410788",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173410788",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1798.0,
+   "flaeche": 124.49,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Heidingsfeld",
+   "strasse": null,
+   "erstmals": "2026-12-09",
+   "zuletzt": "2026-12-09",
+   "lat": 49.75215,
+   "lon": 9.95898,
+   "lage": "stadtteil",
+   "stadtteil": "Heidingsfeld",
+   "bahn": {
+    "name": "Berner Straße",
+    "linien": [
+     "Straba"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Grundschule Würzburg-Heuchelhof",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173412909": {
+   "id": "immoscout24:173412909",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173412909",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 990.0,
+   "flaeche": 91.66,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": null,
+   "stadtteil_text": "Kreideberg",
+   "strasse": "Stöteroggestraße 70",
+   "erstmals": "2026-12-09",
+   "zuletzt": "2026-12-09",
+   "lat": 53.26066,
+   "lon": 10.40368,
+   "lage": "adresse",
+   "stadtteil": "Kreideberg",
+   "bahn": {
+    "name": "Salzwedeler Straße",
+    "linien": [
+     "5008"
+    ],
+    "min": 1,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "Grundschule Kreideberg",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173417802": {
+   "id": "immoscout24:173417802",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173417802",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 665.0,
+   "flaeche": 110.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Hummelsbüttel",
+   "strasse": null,
+   "erstmals": "2026-12-09",
+   "zuletzt": "2026-12-09",
+   "lat": 53.63974,
+   "lon": 10.03953,
+   "lage": "stadtteil",
+   "stadtteil": "Hummelsbüttel",
+   "bahn": {
+    "name": "Fuhlsbüttel",
+    "linien": [
+     "U1"
+    ],
+    "min": 19
+   },
+   "schule": {
+    "name": "Schule Grützmühlenweg",
+    "min": 11,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173419606": {
+   "id": "immoscout24:173419606",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173419606",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1250.0,
+   "flaeche": 95.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Heidingsfeld",
+   "strasse": "Steigerfurtweg 33b",
+   "erstmals": "2026-12-09",
+   "zuletzt": "2026-12-09",
+   "lat": 49.75992,
+   "lon": 9.94859,
+   "lage": "adresse",
+   "stadtteil": "Heidingsfeld",
+   "bahn": {
+    "name": "Würzburg-Heidingsfeld Ost",
+    "linien": [
+     "Bahn"
+    ],
+    "min": 6
+   },
+   "schule": {
+    "name": "Walther-Volksschule",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173413578": {
+   "id": "immoscout24:173413578",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173413578",
+   "typ": "miete",
+   "art": "Maisonette",
+   "preis": 1250.0,
+   "flaeche": 126.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": null,
+   "stadtteil_text": "Oedeme",
+   "strasse": "Am blauen Camp 11a",
+   "erstmals": "2026-12-09",
+   "zuletzt": "2026-12-09",
+   "lat": 53.2373,
+   "lon": 10.38612,
+   "lage": "adresse",
+   "stadtteil": "Oedeme",
+   "bahn": {
+    "name": "Meinekenhop",
+    "linien": [
+     "5003",
+     "5062"
+    ],
+    "min": 2,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "Grundschule Hasenburger Berg",
+    "min": 16,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:101789448": {
+   "id": "immoscout24:101789448",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/101789448",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1360.53,
+   "flaeche": 103.62,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Rahlstedt",
+   "strasse": "Rahlstedter Str. 70",
+   "erstmals": "2026-12-09",
+   "zuletzt": "2026-12-09",
+   "lat": 53.59556,
+   "lon": 10.15124,
+   "lage": "adresse",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Farmsen",
+    "linien": [
+     "U1"
+    ],
+    "min": 42
+   },
+   "schule": {
+    "name": "Grund- und Stadtteilschule Altrahlstedt",
+    "min": 2,
+    "traeger": "staatlich"
+   },
+   "laerm": 70,
+   "aktiv": true
+  },
+  "immoscout24:173419561": {
+   "id": "immoscout24:173419561",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173419561",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 850000.0,
+   "flaeche": 196.54,
+   "zimmer": 8.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Lurup",
+   "strasse": null,
+   "erstmals": "2026-12-09",
+   "zuletzt": "2026-12-09",
+   "lat": 53.59295,
+   "lon": 9.87456,
+   "lage": "stadtteil",
+   "stadtteil": "Lurup",
+   "bahn": {
+    "name": "Elbgaustraße",
+    "linien": [
+     "S2",
+     "S3",
+     "S5"
+    ],
+    "min": 27
+   },
+   "schule": {
+    "name": "Grundschule Luruper Hauptstraße",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -113040,6 +113711,26 @@
   "Graf-Schenk-von-Stauffenberg-Straße 34,  Lüneburg": [
    53.2388336,
    10.439832
+  ],
+  "William-Watt-Straße -,  Lüneburg": [
+   53.2462217,
+   10.3805118
+  ],
+  "Stöteroggestraße 70,  Lüneburg": [
+   53.2606551,
+   10.4036803
+  ],
+  "Steigerfurtweg 33b,  Würzburg": [
+   49.759924,
+   9.9485881
+  ],
+  "Am blauen Camp 11a,  Lüneburg": [
+   53.2372975,
+   10.3861221
+  ],
+  "Rahlstedter Str. 70,  Hamburg": [
+   53.5955624,
+   10.1512436
   ]
  },
  "verworfen": {
@@ -115247,9 +115938,39 @@
    "grund": "Katalog-Neubau",
    "tag": "2026-12-08",
    "url": "https://www.immobilienscout24.de/expose/173413663"
+  },
+  "immoscout24:173414629": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-09",
+   "url": "https://www.immobilienscout24.de/expose/173414629"
+  },
+  "immoscout24:173414607": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-09",
+   "url": "https://www.immobilienscout24.de/expose/173414607"
+  },
+  "immoscout24:173414593": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-09",
+   "url": "https://www.immobilienscout24.de/expose/173414593"
+  },
+  "immowelt:e7fccc39-7d89-4f46-baad-c2d22cc332d2": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-09",
+   "url": "https://www.immowelt.de/expose/e7fccc39-7d89-4f46-baad-c2d22cc332d2"
+  },
+  "immoscout24:173414901": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-09",
+   "url": "https://www.immobilienscout24.de/expose/173414901"
+  },
+  "immoscout24:173418473": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-09",
+   "url": "https://www.immobilienscout24.de/expose/173418473"
   }
  },
- "aktualisiert": "2026-12-08T18:10+00:00",
+ "aktualisiert": "2026-12-09T04:00+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -120705,6 +121426,188 @@
      "aktiv": 161,
      "qm": 4157.41,
      "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   }
+  },
+  "2026-12-09": {
+   "scheideweg": {
+    "miete": {
+     "aktiv": 18,
+     "qm": 18.12,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 28,
+     "qm": 9052.14,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "eimsbuettel": {
+    "miete": {
+     "aktiv": 60,
+     "qm": 17.24,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 76,
+     "qm": 7794.09,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "alster": {
+    "miete": {
+     "aktiv": 54,
+     "qm": 20.08,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 52,
+     "qm": 8995.7,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "hamburg": {
+    "miete": {
+     "aktiv": 652,
+     "qm": 16.01,
+     "neu": 3,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 1305,
+     "qm": 5220.93,
+     "neu": 3,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_kern": {
+    "miete": {
+     "aktiv": 52,
+     "qm": 12.92,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 60,
+     "qm": 4679.17,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_familie": {
+    "miete": {
+     "aktiv": 43,
+     "qm": 12.92,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 81,
+     "qm": 3785.71,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_alle": {
+    "miete": {
+     "aktiv": 130,
+     "qm": 12.75,
+     "neu": 5,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 173,
+     "qm": 3780.81,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_kern": {
+    "miete": {
+     "aktiv": 30,
+     "qm": 11.82,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 55,
+     "qm": 5101.71,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_gruen": {
+    "miete": {
+     "aktiv": 18,
+     "qm": 11.84,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 42,
+     "qm": 4881.15,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_alle": {
+    "miete": {
+     "aktiv": 76,
+     "qm": 11.75,
+     "neu": 2,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 163,
+     "qm": 4157.41,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -130267,7 +131170,92 @@
    "2026-12-08",
    1,
    2
+  ],
+  "0e93d5f4515c15e5": [
+   "2026-12-09",
+   3,
+   2
+  ],
+  "04dd42b1544bf800": [
+   "2026-12-09",
+   3,
+   2
+  ],
+  "eb0b90216ada7938": [
+   "2026-12-09",
+   1,
+   2
+  ],
+  "a02a06df3a243769": [
+   "2026-12-09",
+   3,
+   2
+  ],
+  "ee967ded35487222": [
+   "2026-12-09",
+   0,
+   2
+  ],
+  "a8f96434288afe49": [
+   "2026-12-09",
+   1,
+   2
+  ],
+  "0fda1f9ed7ec8d0d": [
+   "2026-12-09",
+   1,
+   2
+  ],
+  "a17fcfedc074a46b": [
+   "2026-12-09",
+   1,
+   2
+  ],
+  "3c96311fa747c5b3": [
+   "2026-12-09",
+   1,
+   2
+  ],
+  "32fad582c54dd798": [
+   "2026-12-09",
+   1,
+   2
+  ],
+  "80942fcc16bf6663": [
+   "2026-12-09",
+   1,
+   2
+  ],
+  "1cae98cb8bafbdda": [
+   "2026-12-09",
+   1,
+   2
+  ],
+  "f15cb323b2eedfc9": [
+   "2026-12-09",
+   1,
+   2
+  ],
+  "bb9d9e3d8a6b4693": [
+   "2026-12-09",
+   1,
+   2
+  ],
+  "e5fd09cb4b80e297": [
+   "2026-12-09",
+   1,
+   2
+  ],
+  "763a2cef444d1b96": [
+   "2026-12-09",
+   1,
+   2
+  ],
+  "0225f5ab5963c019": [
+   "2026-12-09",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-08T18:09+00:00"
+ "letzte_mail": "2026-12-09T03:59+00:00"
 }
