@@ -127760,6 +127760,498 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400098107": {
+   "id": "immoscout24:400098107",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400098107",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 880000.0,
+   "flaeche": 126.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Farmsen-Berne",
+   "strasse": null,
+   "erstmals": "2026-12-17",
+   "zuletzt": "2026-12-17",
+   "lat": 53.61244,
+   "lon": 10.11577,
+   "lage": "stadtteil",
+   "stadtteil": "Farmsen-Berne",
+   "bahn": {
+    "name": "Farmsen",
+    "linien": [
+     "U1"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "August-Hermann-Francke-Schule Farmsen",
+    "min": 5,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400092623": {
+   "id": "immoscout24:400092623",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400092623",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 313000.0,
+   "flaeche": 107.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Kirchwerder",
+   "strasse": null,
+   "erstmals": "2026-12-17",
+   "zuletzt": "2026-12-17",
+   "lat": 53.42068,
+   "lon": 10.19991,
+   "lage": "stadtteil",
+   "stadtteil": "Kirchwerder",
+   "bahn": {
+    "name": "Nettelnburg",
+    "linien": [
+     "S2",
+     "S7"
+    ],
+    "min": 123
+   },
+   "schule": {
+    "name": "Stadtteilschule Kirchwerder",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400101109": {
+   "id": "immoscout24:400101109",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400101109",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 850.0,
+   "flaeche": 95.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Steinbachtal",
+   "strasse": "Anne-Frank-Straße 16",
+   "erstmals": "2026-12-17",
+   "zuletzt": "2026-12-17",
+   "lat": 49.77325,
+   "lon": 9.91935,
+   "lage": "adresse",
+   "stadtteil": "Steinbachtal",
+   "bahn": {
+    "name": "Steinbachtal",
+    "linien": [
+     "Straba"
+    ],
+    "min": 11
+   },
+   "schule": {
+    "name": "Steinbachtal-Burkarder-Grundschule",
+    "min": 11,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400097383": {
+   "id": "immoscout24:400097383",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400097383",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2100.0,
+   "flaeche": 120.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Sanderau",
+   "strasse": "Arndtstrasse 37",
+   "erstmals": "2026-12-17",
+   "zuletzt": "2026-12-17",
+   "lat": 49.7807,
+   "lon": 9.9396,
+   "lage": "adresse",
+   "stadtteil": "Sanderau",
+   "bahn": {
+    "name": "Arndtstraße",
+    "linien": [
+     "Straba"
+    ],
+    "min": 4
+   },
+   "schule": {
+    "name": "Steinbachtal-Burkarder-Grundschule",
+    "min": 18,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400091745": {
+   "id": "immoscout24:400091745",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400091745",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2390.0,
+   "flaeche": 138.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Sanderau",
+   "strasse": "Arndtstrasse 37",
+   "erstmals": "2026-12-17",
+   "zuletzt": "2026-12-17",
+   "lat": 49.7807,
+   "lon": 9.9396,
+   "lage": "adresse",
+   "stadtteil": "Sanderau",
+   "bahn": {
+    "name": "Arndtstraße",
+    "linien": [
+     "Straba"
+    ],
+    "min": 4
+   },
+   "schule": {
+    "name": "Steinbachtal-Burkarder-Grundschule",
+    "min": 18,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400099200": {
+   "id": "immoscout24:400099200",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400099200",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2150.0,
+   "flaeche": 105.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Nienstedten",
+   "strasse": "Hermann-Renner-Straße 2e",
+   "erstmals": "2026-12-17",
+   "zuletzt": "2026-12-17",
+   "lat": 53.55409,
+   "lon": 9.84629,
+   "lage": "adresse",
+   "stadtteil": "Nienstedten",
+   "bahn": {
+    "name": "Hochkamp",
+    "linien": [
+     "S1"
+    ],
+    "min": 15
+   },
+   "schule": {
+    "name": "Schule Schulkamp",
+    "min": 2,
+    "traeger": "staatlich"
+   },
+   "laerm": 0,
+   "aktiv": true
+  },
+  "immoscout24:400098314": {
+   "id": "immoscout24:400098314",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400098314",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1306.0,
+   "flaeche": 85.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Lohbrügge",
+   "strasse": "Am Hirtenland 25",
+   "erstmals": "2026-12-17",
+   "zuletzt": "2026-12-17",
+   "lat": 53.51304,
+   "lon": 10.19171,
+   "lage": "adresse",
+   "stadtteil": "Lohbrügge",
+   "bahn": {
+    "name": "Bergedorf",
+    "linien": [
+     "RE1",
+     "S2",
+     "S7"
+    ],
+    "min": 45
+   },
+   "schule": {
+    "name": "Grundschule Mendelstraße",
+    "min": 12,
+    "traeger": "staatlich"
+   },
+   "laerm": 0,
+   "aktiv": true
+  },
+  "immoscout24:400102825": {
+   "id": "immoscout24:400102825",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400102825",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 831.0,
+   "flaeche": 87.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Jenfeld",
+   "strasse": null,
+   "erstmals": "2026-12-17",
+   "zuletzt": "2026-12-17",
+   "lat": 53.57584,
+   "lon": 10.13374,
+   "lage": "stadtteil",
+   "stadtteil": "Jenfeld",
+   "bahn": {
+    "name": "Trabrennbahn",
+    "linien": [
+     "U1"
+    ],
+    "min": 53
+   },
+   "schule": {
+    "name": "Schule Jenfelder Straße",
+    "min": 1,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:50c439a3-9160-40a0-ade1-2e8f6ab8357a": {
+   "id": "immowelt:50c439a3-9160-40a0-ade1-2e8f6ab8357a",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/50c439a3-9160-40a0-ade1-2e8f6ab8357a",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 894900.0,
+   "flaeche": 186.38,
+   "zimmer": 8.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22547",
+   "stadtteil_text": "Lurup",
+   "strasse": null,
+   "erstmals": "2026-12-17",
+   "zuletzt": "2026-12-17",
+   "lat": 53.59865,
+   "lon": 9.87769,
+   "lage": "plz",
+   "stadtteil": "Lurup",
+   "bahn": {
+    "name": "Elbgaustraße",
+    "linien": [
+     "S2",
+     "S3",
+     "S5"
+    ],
+    "min": 19
+   },
+   "schule": {
+    "name": "Fridtjof-Nansen-Schule",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400107462": {
+   "id": "immoscout24:400107462",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400107462",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2500.0,
+   "flaeche": 104.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Groß Borstel",
+   "strasse": null,
+   "erstmals": "2026-12-17",
+   "zuletzt": "2026-12-17",
+   "lat": 53.6086,
+   "lon": 9.98694,
+   "lage": "stadtteil",
+   "stadtteil": "Groß Borstel",
+   "bahn": {
+    "name": "Lattenkamp (Sporthalle)",
+    "linien": [
+     "U1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Moderne Schule Hamburg (Grundschule)",
+    "min": 10,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400114343": {
+   "id": "immoscout24:400114343",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400114343",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 964.0,
+   "flaeche": 80.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Lohbrügge",
+   "strasse": null,
+   "erstmals": "2026-12-17",
+   "zuletzt": "2026-12-17",
+   "lat": 53.50769,
+   "lon": 10.17542,
+   "lage": "stadtteil",
+   "stadtteil": "Lohbrügge",
+   "bahn": {
+    "name": "Allermöhe",
+    "linien": [
+     "S2",
+     "S7"
+    ],
+    "min": 36
+   },
+   "schule": {
+    "name": "Grundschule Heidhorst",
+    "min": 17,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -130314,6 +130806,18 @@
   "An der Kleiderkasse 5,  Hamburg": [
    53.5600562,
    9.9385118
+  ],
+  "Arndtstrasse 37,  Würzburg": [
+   49.7806973,
+   9.9396003
+  ],
+  "Hermann-Renner-Straße 2e,  Hamburg": [
+   53.5540931,
+   9.8462935
+  ],
+  "Am Hirtenland 25,  Hamburg": [
+   53.5130352,
+   10.1917136
   ]
  },
  "verworfen": {
@@ -132851,9 +133355,39 @@
    "grund": "außerhalb der Suchgebiete",
    "tag": "2026-12-16",
    "url": "https://www.immobilienscout24.de/expose/171871090"
+  },
+  "immoscout24:400109922": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-17",
+   "url": "https://www.immobilienscout24.de/expose/400109922"
+  },
+  "immowelt:2f2f641a-3d3d-44d6-957b-eec3e922a0ac": {
+   "grund": "außerhalb der Suchgebiete",
+   "tag": "2026-12-17",
+   "url": "https://www.immowelt.de/expose/2f2f641a-3d3d-44d6-957b-eec3e922a0ac"
+  },
+  "immoscout24:400110575": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-17",
+   "url": "https://www.immobilienscout24.de/expose/400110575"
+  },
+  "immoscout24:400110573": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-17",
+   "url": "https://www.immobilienscout24.de/expose/400110573"
+  },
+  "immoscout24:400111023": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-17",
+   "url": "https://www.immobilienscout24.de/expose/400111023"
+  },
+  "immoscout24:400110084": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-17",
+   "url": "https://www.immobilienscout24.de/expose/400110084"
   }
  },
- "aktualisiert": "2026-12-16T15:57+00:00",
+ "aktualisiert": "2026-12-16T23:05+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -139770,209 +140304,191 @@
      "hoch": 0
     }
    }
+  },
+  "2026-12-17": {
+   "scheideweg": {
+    "miete": {
+     "aktiv": 18,
+     "qm": 18.12,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 29,
+     "qm": 9045.45,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "eimsbuettel": {
+    "miete": {
+     "aktiv": 64,
+     "qm": 17.24,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 81,
+     "qm": 7875.0,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "alster": {
+    "miete": {
+     "aktiv": 59,
+     "qm": 19.25,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 57,
+     "qm": 8932.58,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "hamburg": {
+    "miete": {
+     "aktiv": 768,
+     "qm": 16.01,
+     "neu": 5,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 1519,
+     "qm": 5286.14,
+     "neu": 3,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_kern": {
+    "miete": {
+     "aktiv": 58,
+     "qm": 13.0,
+     "neu": 2,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 65,
+     "qm": 4681.25,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_familie": {
+    "miete": {
+     "aktiv": 57,
+     "qm": 13.06,
+     "neu": 3,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 87,
+     "qm": 4047.62,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_alle": {
+    "miete": {
+     "aktiv": 151,
+     "qm": 12.92,
+     "neu": 3,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 186,
+     "qm": 3783.26,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_kern": {
+    "miete": {
+     "aktiv": 32,
+     "qm": 11.74,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 58,
+     "qm": 5089.32,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_gruen": {
+    "miete": {
+     "aktiv": 19,
+     "qm": 12.43,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 45,
+     "qm": 4817.86,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_alle": {
+    "miete": {
+     "aktiv": 83,
+     "qm": 11.74,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 175,
+     "qm": 4125.0,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   }
   }
  },
  "mails": {
-  "c433e384a93a599c": [
-   "2026-11-16",
-   2,
-   2
-  ],
-  "275f0ec4595e5618": [
-   "2026-11-16",
-   0,
-   2
-  ],
-  "933fd4986a4a267e": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "1bc43dccea498c50": [
-   "2026-11-16",
-   3,
-   2
-  ],
-  "05892900f4f9cad7": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "ae9a5cf72df6fde0": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "d4a0277189dc72cd": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "ab784eba0a780700": [
-   "2026-11-16",
-   2,
-   2
-  ],
-  "fcfb3600079f52f2": [
-   "2026-11-16",
-   0,
-   2
-  ],
-  "ebaa2f3bacedc668": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "1d4604aa5560541b": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "92a1711b1324008f": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "1e6704e19ecbaee4": [
-   "2026-11-16",
-   2,
-   2
-  ],
-  "b2f13b8e6a7ab218": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "20dc163f0c259753": [
-   "2026-11-16",
-   0,
-   2
-  ],
-  "d9e13287f6000263": [
-   "2026-11-16",
-   0,
-   2
-  ],
-  "29d1826de1342162": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "b6f45ea7b4e91c5c": [
-   "2026-11-16",
-   0,
-   2
-  ],
-  "85726bd38d59b9a6": [
-   "2026-11-16",
-   2,
-   2
-  ],
-  "0114e4063daa09ea": [
-   "2026-11-16",
-   0,
-   2
-  ],
-  "444bdbc72233d732": [
-   "2026-11-16",
-   2,
-   2
-  ],
-  "86bce529c719e224": [
-   "2026-11-16",
-   4,
-   2
-  ],
-  "d9b6e1d5675b07e3": [
-   "2026-11-16",
-   2,
-   2
-  ],
-  "214d679a47af1051": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "78956ca03d0b99a4": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "af143142631ba69b": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "25de04cc1eabd37f": [
-   "2026-11-16",
-   0,
-   2
-  ],
-  "3ff3ed4d81ca64a1": [
-   "2026-11-16",
-   2,
-   2
-  ],
-  "5fdf17779a59da2f": [
-   "2026-11-16",
-   0,
-   2
-  ],
-  "c6df0350567b457a": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "1d77a39708bf7e31": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "2ae21be60c9aa54f": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "ed1a12437b6032f0": [
-   "2026-11-16",
-   7,
-   2
-  ],
-  "d2af78c4186af5b2": [
-   "2026-11-16",
-   2,
-   2
-  ],
-  "93a3bc5ef1475aba": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "55ee1cbbda17fce2": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "ed37bf0e5091873a": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "f4ef8136b322dd58": [
-   "2026-11-16",
-   1,
-   2
-  ],
-  "e0d95dd18ee7518c": [
-   "2026-11-16",
-   2,
-   2
-  ],
-  "47a31ddfe1e05568": [
-   "2026-11-16",
-   5,
-   2
-  ],
   "4a670d29fff427ac": [
    "2026-11-17",
    3,
@@ -149422,7 +149938,52 @@
    "2026-12-16",
    2,
    2
+  ],
+  "851cc49b90523d45": [
+   "2026-12-17",
+   2,
+   2
+  ],
+  "d096b158a1fd1bae": [
+   "2026-12-17",
+   3,
+   2
+  ],
+  "e3f6d338b2d5381d": [
+   "2026-12-17",
+   3,
+   2
+  ],
+  "fd629f79b55f9244": [
+   "2026-12-17",
+   1,
+   2
+  ],
+  "c8313c674d6b7845": [
+   "2026-12-17",
+   1,
+   2
+  ],
+  "bbae85490eb4ec5a": [
+   "2026-12-17",
+   1,
+   2
+  ],
+  "04ac80ecb4ec14ca": [
+   "2026-12-17",
+   1,
+   2
+  ],
+  "e806017cead3ae8f": [
+   "2026-12-17",
+   4,
+   2
+  ],
+  "53ac5d55f7b7d128": [
+   "2026-12-17",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-16T15:57+00:00"
+ "letzte_mail": "2026-12-16T23:04+00:00"
 }
