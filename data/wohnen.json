@@ -123306,7 +123306,7 @@
    "url": "https://www.immobilienscout24.de/expose/173531104",
    "typ": "miete",
    "art": "Haus",
-   "preis": 1890.0,
+   "preis": 1970.0,
    "flaeche": 82.0,
    "zimmer": 4.0,
    "etage": null,
@@ -123325,7 +123325,7 @@
    "stadtteil_text": "Bramfeld",
    "strasse": null,
    "erstmals": "2026-12-15",
-   "zuletzt": "2026-12-15",
+   "zuletzt": "2026-12-18",
    "lat": 53.61683,
    "lon": 10.07892,
    "lage": "stadtteil",
@@ -123342,7 +123342,13 @@
     "min": 20,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": true,
+   "preis_verlauf": [
+    [
+     "2026-12-18",
+     1890.0
+    ]
+   ]
   },
   "immowelt:b634eae9-121a-4b6a-ad18-cd26f80faf24": {
    "id": "immowelt:b634eae9-121a-4b6a-ad18-cd26f80faf24",
@@ -132926,6 +132932,185 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400231374": {
+   "id": "immoscout24:400231374",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400231374",
+   "typ": "kauf",
+   "art": "Maisonette",
+   "preis": 649000.0,
+   "flaeche": 83.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Blankenese",
+   "strasse": null,
+   "erstmals": "2026-12-18",
+   "zuletzt": "2026-12-18",
+   "lat": 53.5575,
+   "lon": 9.80306,
+   "lage": "stadtteil",
+   "stadtteil": "Blankenese",
+   "bahn": {
+    "name": "Blankenese",
+    "linien": [
+     "S1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Bugenhagen-Schule im Hessepark (Grundschule)",
+    "min": 10,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400234158": {
+   "id": "immoscout24:400234158",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400234158",
+   "typ": "miete",
+   "art": "Maisonette",
+   "preis": 1395.0,
+   "flaeche": 86.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Eißendorf",
+   "strasse": "Grotelerweg 32",
+   "erstmals": "2026-12-18",
+   "zuletzt": "2026-12-18",
+   "lat": 53.45252,
+   "lon": 9.93785,
+   "lage": "adresse",
+   "stadtteil": "Eißendorf",
+   "bahn": {
+    "name": "Heimfeld (TU Hamburg)",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 36
+   },
+   "schule": {
+    "name": "Schule In der Alten Forst",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "laerm": 0,
+   "aktiv": true
+  },
+  "immoscout24:400235006": {
+   "id": "immoscout24:400235006",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400235006",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1400.0,
+   "flaeche": 105.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Poppenbüttel",
+   "strasse": "Auf der Koppel 13",
+   "erstmals": "2026-12-18",
+   "zuletzt": "2026-12-18",
+   "lat": 53.66186,
+   "lon": 10.0802,
+   "lage": "adresse",
+   "stadtteil": "Poppenbüttel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 23
+   },
+   "schule": {
+    "name": "Grundschule Poppenbüttel",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "laerm": 60,
+   "aktiv": true
+  },
+  "immowelt:0da38332-610c-4444-8eb0-66f728df5421": {
+   "id": "immowelt:0da38332-610c-4444-8eb0-66f728df5421",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/0da38332-610c-4444-8eb0-66f728df5421",
+   "typ": "kauf",
+   "art": null,
+   "preis": 954000.0,
+   "flaeche": 178.0,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22397",
+   "stadtteil_text": "Wohldorf-Ohlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-18",
+   "zuletzt": "2026-12-18",
+   "lat": 53.70391,
+   "lon": 10.12512,
+   "lage": "plz",
+   "stadtteil": "Wohldorf-Ohlstedt",
+   "bahn": {
+    "name": "Ohlstedt",
+    "linien": [
+     "U1"
+    ],
+    "min": 21
+   },
+   "schule": {
+    "name": "Schule am Walde",
+    "min": 17,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -135560,6 +135745,14 @@
   "Dammwiesenstraße 10,  Hamburg": [
    53.5814933,
    10.1122296
+  ],
+  "Grotelerweg 32,  Hamburg": [
+   53.452517,
+   9.9378487
+  ],
+  "Auf der Koppel 13,  Hamburg": [
+   53.6618564,
+   10.0801956
   ]
  },
  "verworfen": {
@@ -138307,9 +138500,14 @@
    "grund": "Katalog-Neubau",
    "tag": "2026-12-18",
    "url": "https://www.immobilienscout24.de/expose/400227429"
+  },
+  "immoscout24:400229088": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-18",
+   "url": "https://www.immobilienscout24.de/expose/400229088"
   }
  },
- "aktualisiert": "2026-12-18T16:56+00:00",
+ "aktualisiert": "2026-12-18T21:06+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -145466,17 +145664,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 795,
+     "aktiv": 797,
      "qm": 16.02,
-     "neu": 14,
+     "neu": 16,
      "weg": 0,
      "runter": 0,
-     "hoch": 0
+     "hoch": 1
     },
     "kauf": {
-     "aktiv": 1585,
+     "aktiv": 1587,
      "qm": 5288.46,
-     "neu": 37,
+     "neu": 39,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -155177,7 +155375,32 @@
    "2026-12-18",
    1,
    2
+  ],
+  "2c9b1a30e810cb3e": [
+   "2026-12-18",
+   1,
+   2
+  ],
+  "2e3644a8eafa9210": [
+   "2026-12-18",
+   1,
+   2
+  ],
+  "64e4c94a03d82519": [
+   "2026-12-18",
+   2,
+   2
+  ],
+  "911b301f41075fb1": [
+   "2026-12-18",
+   1,
+   2
+  ],
+  "73d5483318e613a4": [
+   "2026-12-18",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-18T16:55+00:00"
+ "letzte_mail": "2026-12-18T21:06+00:00"
 }
