@@ -69343,7 +69343,7 @@
    "stadtteil_text": "Neugraben-Fischbek",
    "strasse": null,
    "erstmals": "2026-11-24",
-   "zuletzt": "2026-11-24",
+   "zuletzt": "2026-12-19",
    "lat": 53.46045,
    "lon": 9.85766,
    "lage": "plz",
@@ -69521,7 +69521,7 @@
    "stadtteil_text": "Lohbrügge",
    "strasse": null,
    "erstmals": "2026-11-24",
-   "zuletzt": "2026-11-24",
+   "zuletzt": "2026-12-19",
    "lat": 53.50246,
    "lon": 10.16004,
    "lage": "plz",
@@ -69655,7 +69655,7 @@
    "stadtteil_text": "Lurup",
    "strasse": null,
    "erstmals": "2026-11-24",
-   "zuletzt": "2026-11-24",
+   "zuletzt": "2026-12-19",
    "lat": 53.59865,
    "lon": 9.87769,
    "lage": "plz",
@@ -69827,14 +69827,14 @@
    "kapitalanlage": false,
    "balkon": null,
    "terrasse": null,
-   "garten": null,
+   "garten": true,
    "ausschluss": null,
    "ort": "Hamburg",
    "plz": "21029",
    "stadtteil_text": "Bergedorf",
    "strasse": null,
    "erstmals": "2026-11-24",
-   "zuletzt": "2026-11-24",
+   "zuletzt": "2026-12-19",
    "lat": 53.48298,
    "lon": 10.22684,
    "lage": "plz",
@@ -69971,7 +69971,7 @@
    "stadtteil_text": "Eidelstedt",
    "strasse": null,
    "erstmals": "2026-11-24",
-   "zuletzt": "2026-11-24",
+   "zuletzt": "2026-12-19",
    "lat": 53.61346,
    "lon": 9.89871,
    "lage": "plz",
@@ -70103,7 +70103,7 @@
    "stadtteil_text": "Iserbrook",
    "strasse": null,
    "erstmals": "2026-11-24",
-   "zuletzt": "2026-11-24",
+   "zuletzt": "2026-12-19",
    "lat": 53.5831,
    "lon": 9.80716,
    "lage": "plz",
@@ -70235,7 +70235,7 @@
    "stadtteil_text": "Hausbruch",
    "strasse": null,
    "erstmals": "2026-11-24",
-   "zuletzt": "2026-11-24",
+   "zuletzt": "2026-12-19",
    "lat": 53.48335,
    "lon": 9.85374,
    "lage": "plz",
@@ -70280,7 +70280,7 @@
    "stadtteil_text": "Hausbruch",
    "strasse": null,
    "erstmals": "2026-11-24",
-   "zuletzt": "2026-11-24",
+   "zuletzt": "2026-12-19",
    "lat": 53.48335,
    "lon": 9.85374,
    "lage": "plz",
@@ -88937,7 +88937,7 @@
    "stadtteil_text": "Bergedorf (Ortsteil)",
    "strasse": null,
    "erstmals": "2026-12-02",
-   "zuletzt": "2026-12-02",
+   "zuletzt": "2026-12-19",
    "aktiv": true
   },
   "immowelt:51021a59-4fb7-4a8f-9d4a-8594e61e6f41": {
@@ -133288,6 +133288,318 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:f7045dc7-4dba-4d12-9001-3dabdd85280e": {
+   "id": "immowelt:f7045dc7-4dba-4d12-9001-3dabdd85280e",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/f7045dc7-4dba-4d12-9001-3dabdd85280e",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 521000.0,
+   "flaeche": 143.7,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": "97078",
+   "stadtteil_text": "Versbach",
+   "strasse": null,
+   "erstmals": "2026-12-19",
+   "zuletzt": "2026-12-19",
+   "lat": 49.8265,
+   "lon": 9.96167,
+   "lage": "stadtteil",
+   "stadtteil": "Versbach",
+   "bahn": {
+    "name": "Robert Koch Straße / Uniklinikum Bereich B/C",
+    "linien": [
+     "Straba"
+    ],
+    "min": 45
+   },
+   "schule": {
+    "name": "Grundschule Versbach",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400254001": {
+   "id": "immoscout24:400254001",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400254001",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 975000.0,
+   "flaeche": 100.0,
+   "zimmer": 4.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Hoheluft-Ost",
+   "strasse": null,
+   "erstmals": "2026-12-19",
+   "zuletzt": "2026-12-19",
+   "lat": 53.58343,
+   "lon": 9.97522,
+   "lage": "stadtteil",
+   "stadtteil": "Hoheluft-Ost",
+   "bahn": {
+    "name": "Hoheluftbrücke",
+    "linien": [
+     "U3"
+    ],
+    "min": 11
+   },
+   "schule": {
+    "name": "Grund- und Stadtteilschule Eppendorf",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:d3687cec-db75-4468-95d0-b45fb703f326": {
+   "id": "immowelt:d3687cec-db75-4468-95d0-b45fb703f326",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/d3687cec-db75-4468-95d0-b45fb703f326",
+   "typ": "kauf",
+   "art": null,
+   "preis": 567800.0,
+   "flaeche": 85.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22393",
+   "stadtteil_text": "Sasel",
+   "strasse": null,
+   "erstmals": "2026-12-19",
+   "zuletzt": "2026-12-19",
+   "lat": 53.64719,
+   "lon": 10.11819,
+   "lage": "plz",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 28
+   },
+   "schule": {
+    "name": "Schule Redder",
+    "min": 12,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:e8af34ca-9555-44ae-9312-60b78d0e6bfc": {
+   "id": "immowelt:e8af34ca-9555-44ae-9312-60b78d0e6bfc",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/e8af34ca-9555-44ae-9312-60b78d0e6bfc",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 739000.0,
+   "flaeche": 91.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "20359",
+   "stadtteil_text": "St. Pauli",
+   "strasse": null,
+   "erstmals": "2026-12-19",
+   "zuletzt": "2026-12-19",
+   "lat": 53.5503,
+   "lon": 9.9644,
+   "lage": "plz",
+   "stadtteil": "St. Pauli",
+   "bahn": {
+    "name": "St.Pauli",
+    "linien": [
+     "U3"
+    ],
+    "min": 6
+   },
+   "schule": {
+    "name": "Grundschule St.Pauli",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:d4529470-d933-43d7-9268-f1e06b5db52b": {
+   "id": "immowelt:d4529470-d933-43d7-9268-f1e06b5db52b",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/d4529470-d933-43d7-9268-f1e06b5db52b",
+   "typ": "kauf",
+   "art": null,
+   "preis": 365000.0,
+   "flaeche": 180.0,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": "21339",
+   "stadtteil_text": "Ochtmissen",
+   "strasse": null,
+   "erstmals": "2026-12-19",
+   "zuletzt": "2026-12-19",
+   "lat": 53.27475,
+   "lon": 10.3784,
+   "lage": "stadtteil",
+   "stadtteil": "Ochtmissen",
+   "bahn": {
+    "name": "Krähornsberg",
+    "linien": [
+     "5005",
+     "5063",
+     "5074"
+    ],
+    "min": 11,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "Grundschule Kreideberg",
+    "min": 32,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:b2f2b8d2-e9cc-4d1b-a980-6d25c02e0222": {
+   "id": "immowelt:b2f2b8d2-e9cc-4d1b-a980-6d25c02e0222",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/b2f2b8d2-e9cc-4d1b-a980-6d25c02e0222",
+   "typ": "kauf",
+   "art": null,
+   "preis": 549000.0,
+   "flaeche": 154.0,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": "97084",
+   "stadtteil_text": "Rottenbauer",
+   "strasse": null,
+   "erstmals": "2026-12-19",
+   "zuletzt": "2026-12-19",
+   "lat": 49.72208,
+   "lon": 9.96263,
+   "lage": "stadtteil",
+   "stadtteil": "Rottenbauer",
+   "bahn": {
+    "name": "Rottenbauer",
+    "linien": [
+     "Straba"
+    ],
+    "min": 3
+   },
+   "schule": {
+    "name": "Grund- und Mittelschule",
+    "min": 36,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400255103": {
+   "id": "immoscout24:400255103",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400255103",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2200.0,
+   "flaeche": 99.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "HafenCity",
+   "strasse": "Versmannstraße 50",
+   "erstmals": "2026-12-19",
+   "zuletzt": "2026-12-19",
+   "lat": 53.5392,
+   "lon": 10.01498,
+   "lage": "adresse",
+   "stadtteil": "HafenCity",
+   "bahn": {
+    "name": "HafenCity Universität",
+    "linien": [
+     "U4"
+    ],
+    "min": 8
+   },
+   "schule": {
+    "name": "Grundschule Am Baakenhafen",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "laerm": 65,
+   "aktiv": true
   }
  },
  "geocache": {
@@ -135930,6 +136242,10 @@
   "Auf der Koppel 13,  Hamburg": [
    53.6618564,
    10.0801956
+  ],
+  "Versmannstraße 50,  Hamburg": [
+   53.5392035,
+   10.0149781
   ]
  },
  "verworfen": {
@@ -138682,9 +138998,24 @@
    "grund": "Katalog-Neubau",
    "tag": "2026-12-18",
    "url": "https://www.immobilienscout24.de/expose/400229088"
+  },
+  "immowelt:de586d8b-6730-4d68-bffe-5fa110d1f3fd": {
+   "grund": "Tauschwohnung",
+   "tag": "2026-12-19",
+   "url": "https://www.immowelt.de/expose/de586d8b-6730-4d68-bffe-5fa110d1f3fd"
+  },
+  "immoscout24:400253481": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-19",
+   "url": "https://www.immobilienscout24.de/expose/400253481"
+  },
+  "immoscout24:400253600": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-19",
+   "url": "https://www.immobilienscout24.de/expose/400253600"
   }
  },
- "aktualisiert": "2026-12-19T00:24+00:00",
+ "aktualisiert": "2026-12-19T10:42+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -145977,9 +146308,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 30,
-     "qm": 8964.69,
-     "neu": 0,
+     "aktiv": 31,
+     "qm": 9045.45,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -145995,9 +146326,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 84,
-     "qm": 7609.28,
-     "neu": 0,
+     "aktiv": 85,
+     "qm": 7713.18,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -146023,17 +146354,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 800,
+     "aktiv": 801,
      "qm": 16.02,
-     "neu": 3,
+     "neu": 4,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1588,
-     "qm": 5294.06,
-     "neu": 1,
+     "aktiv": 1591,
+     "qm": 5307.69,
+     "neu": 4,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -146067,9 +146398,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 91,
-     "qm": 4047.62,
-     "neu": 0,
+     "aktiv": 92,
+     "qm": 3916.67,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -146085,9 +146416,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 191,
-     "qm": 3785.71,
-     "neu": 0,
+     "aktiv": 193,
+     "qm": 3780.81,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -146139,9 +146470,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 177,
-     "qm": 4154.76,
-     "neu": 0,
+     "aktiv": 178,
+     "qm": 4139.88,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -155414,7 +155745,102 @@
    "2026-12-19",
    2,
    2
+  ],
+  "9518eb02e7c9d28e": [
+   "2026-12-19",
+   1,
+   2
+  ],
+  "0bf12867c7a073be": [
+   "2026-12-19",
+   1,
+   2
+  ],
+  "967fb46d3c970a0e": [
+   "2026-12-19",
+   1,
+   2
+  ],
+  "4eb20b0636aa9e1e": [
+   "2026-12-19",
+   1,
+   2
+  ],
+  "32db4de6ecd88e33": [
+   "2026-12-19",
+   1,
+   2
+  ],
+  "420636ab787966a1": [
+   "2026-12-19",
+   1,
+   2
+  ],
+  "b8e42aae066fb1a2": [
+   "2026-12-19",
+   2,
+   2
+  ],
+  "fd407438b91cc2ec": [
+   "2026-12-19",
+   2,
+   2
+  ],
+  "13e1e16dc74a6bb8": [
+   "2026-12-19",
+   1,
+   2
+  ],
+  "4bebd06abed13457": [
+   "2026-12-19",
+   0,
+   2
+  ],
+  "7e74e1656dd16d12": [
+   "2026-12-19",
+   2,
+   2
+  ],
+  "285ced4aafd1f399": [
+   "2026-12-19",
+   1,
+   2
+  ],
+  "8eafd41e7cd21e10": [
+   "2026-12-19",
+   1,
+   2
+  ],
+  "ed1230d0c188923b": [
+   "2026-12-19",
+   0,
+   2
+  ],
+  "eefc145d56959316": [
+   "2026-12-19",
+   1,
+   2
+  ],
+  "70ea41665b19372f": [
+   "2026-12-19",
+   2,
+   2
+  ],
+  "178761ad1676e709": [
+   "2026-12-19",
+   1,
+   2
+  ],
+  "99ff1b2a244188c6": [
+   "2026-12-19",
+   0,
+   2
+  ],
+  "f76ef333815d4043": [
+   "2026-12-19",
+   0,
+   2
   ]
  },
- "letzte_mail": "2026-12-19T00:24+00:00"
+ "letzte_mail": "2026-12-19T10:41+00:00"
 }
