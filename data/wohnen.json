@@ -134939,6 +134939,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400273400": {
+   "id": "immoscout24:400273400",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400273400",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1097.0,
+   "flaeche": 96.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-19",
+   "zuletzt": "2026-12-19",
+   "lat": 53.60388,
+   "lon": 10.15815,
+   "lage": "stadtteil",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Oldenfelde",
+    "linien": [
+     "U1"
+    ],
+    "min": 40
+   },
+   "schule": {
+    "name": "Grundschule Neurahlstedt",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -140413,7 +140457,7 @@
    "url": "https://www.immowelt.de/expose/bd5bb5dc-5305-4bec-b1ca-3d9c9cb5f2a6"
   }
  },
- "aktualisiert": "2026-12-19T19:47+00:00",
+ "aktualisiert": "2026-12-19T22:58+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -147752,9 +147796,9 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 810,
+     "aktiv": 811,
      "qm": 16.02,
-     "neu": 13,
+     "neu": 14,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -157363,7 +157407,12 @@
    "2026-12-19",
    1,
    2
+  ],
+  "60ce42a010b72e25": [
+   "2026-12-19",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-19T19:47+00:00"
+ "letzte_mail": "2026-12-19T22:57+00:00"
 }
