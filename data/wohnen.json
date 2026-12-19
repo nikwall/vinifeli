@@ -134710,6 +134710,235 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400268683": {
+   "id": "immoscout24:400268683",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400268683",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 539000.0,
+   "flaeche": 110.0,
+   "zimmer": 3.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": true,
+   "provisionsfrei": true,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Niendorf",
+   "strasse": "Ohmoorring 56",
+   "erstmals": "2026-12-19",
+   "zuletzt": "2026-12-19",
+   "lat": 53.63811,
+   "lon": 9.96178,
+   "lage": "adresse",
+   "stadtteil": "Niendorf",
+   "bahn": {
+    "name": "Schippelsweg",
+    "linien": [
+     "U2"
+    ],
+    "min": 11
+   },
+   "schule": {
+    "name": "Grundschule Sachsenweg",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "laerm": 0,
+   "aktiv": true
+  },
+  "immoscout24:400266734": {
+   "id": "immoscout24:400266734",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400266734",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1356.0,
+   "flaeche": 93.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Neustadt",
+   "strasse": null,
+   "erstmals": "2026-12-19",
+   "zuletzt": "2026-12-19",
+   "lat": 53.54988,
+   "lon": 9.97905,
+   "lage": "stadtteil",
+   "stadtteil": "Neustadt",
+   "bahn": {
+    "name": "Stadthausbrücke",
+    "linien": [
+     "S1",
+     "S2",
+     "S3",
+     "S5",
+     "S7"
+    ],
+    "min": 6
+   },
+   "schule": {
+    "name": "Rudolf-Roß-Grundschule",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400265273": {
+   "id": "immoscout24:400265273",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400265273",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 864.0,
+   "flaeche": 130.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Eidelstedt",
+   "strasse": null,
+   "erstmals": "2026-12-19",
+   "zuletzt": "2026-12-19",
+   "lat": 53.605,
+   "lon": 9.91611,
+   "lage": "stadtteil",
+   "stadtteil": "Eidelstedt",
+   "bahn": {
+    "name": "Eidelstedt Zentrum",
+    "linien": [
+     "A1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Schule Wegenkamp",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400271974": {
+   "id": "immoscout24:400271974",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400271974",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 798.0,
+   "flaeche": 86.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Altona-Altstadt",
+   "strasse": null,
+   "erstmals": "2026-12-19",
+   "zuletzt": "2026-12-19",
+   "lat": 53.54966,
+   "lon": 9.94535,
+   "lage": "stadtteil",
+   "stadtteil": "Altona-Altstadt",
+   "bahn": {
+    "name": "Königstraße",
+    "linien": [
+     "S1",
+     "S2",
+     "S3",
+     "S5",
+     "S7"
+    ],
+    "min": 4
+   },
+   "schule": {
+    "name": "Ganztagsschule an der Elbe",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400272882": {
+   "id": "immoscout24:400272882",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400272882",
+   "typ": "miete",
+   "art": "Doppelhaus",
+   "preis": 1880.0,
+   "flaeche": 80.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Sasel",
+   "strasse": null,
+   "erstmals": "2026-12-19",
+   "zuletzt": "2026-12-19",
+   "lat": 53.6522,
+   "lon": 10.1169,
+   "lage": "stadtteil",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 25
+   },
+   "schule": {
+    "name": "Schule Redder",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -137356,6 +137585,10 @@
   "Versmannstraße 50,  Hamburg": [
    53.5392035,
    10.0149781
+  ],
+  "Ohmoorring 56,  Hamburg": [
+   53.6381102,
+   9.9617769
   ]
  },
  "verworfen": {
@@ -140180,7 +140413,7 @@
    "url": "https://www.immowelt.de/expose/bd5bb5dc-5305-4bec-b1ca-3d9c9cb5f2a6"
   }
  },
- "aktualisiert": "2026-12-19T15:52+00:00",
+ "aktualisiert": "2026-12-19T19:47+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -147519,17 +147752,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 806,
+     "aktiv": 810,
      "qm": 16.02,
-     "neu": 9,
+     "neu": 13,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1609,
+     "aktiv": 1610,
      "qm": 5288.46,
-     "neu": 22,
+     "neu": 23,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -157110,7 +157343,27 @@
    "2026-12-19",
    1,
    2
+  ],
+  "a191a4a19b5b1a32": [
+   "2026-12-19",
+   1,
+   2
+  ],
+  "885d6b87769dc116": [
+   "2026-12-19",
+   2,
+   2
+  ],
+  "43266500fefc4ccb": [
+   "2026-12-19",
+   1,
+   2
+  ],
+  "55d622ee04be9bb1": [
+   "2026-12-19",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-19T15:51+00:00"
+ "letzte_mail": "2026-12-19T19:47+00:00"
 }
