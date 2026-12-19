@@ -125503,7 +125503,7 @@
    "stadtteil_text": "Fuhlsbüttel",
    "strasse": null,
    "erstmals": "2026-12-16",
-   "zuletzt": "2026-12-16",
+   "zuletzt": "2026-12-19",
    "lat": 53.63234,
    "lon": 10.02337,
    "lage": "stadtteil",
@@ -133111,6 +133111,183 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400242021": {
+   "id": "immoscout24:400242021",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400242021",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1529.0,
+   "flaeche": 90.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "HafenCity",
+   "strasse": null,
+   "erstmals": "2026-12-19",
+   "zuletzt": "2026-12-19",
+   "lat": 53.54291,
+   "lon": 9.99583,
+   "lage": "stadtteil",
+   "stadtteil": "HafenCity",
+   "bahn": {
+    "name": "Überseequartier",
+    "linien": [
+     "U4"
+    ],
+    "min": 5
+   },
+   "schule": {
+    "name": "Katharinenschule in der Hafencity",
+    "min": 2,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400239541": {
+   "id": "immoscout24:400239541",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400239541",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 997.0,
+   "flaeche": 100.0,
+   "zimmer": 3.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Barmbek-Süd",
+   "strasse": null,
+   "erstmals": "2026-12-19",
+   "zuletzt": "2026-12-19",
+   "lat": 53.57989,
+   "lon": 10.04325,
+   "lage": "stadtteil",
+   "stadtteil": "Barmbek-Süd",
+   "bahn": {
+    "name": "Dehnhaide",
+    "linien": [
+     "U3"
+    ],
+    "min": 3
+   },
+   "schule": {
+    "name": "Adolph-Schönfelder-Schule",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400239506": {
+   "id": "immoscout24:400239506",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400239506",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 798.0,
+   "flaeche": 107.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Marienthal",
+   "strasse": null,
+   "erstmals": "2026-12-19",
+   "zuletzt": "2026-12-19",
+   "lat": 53.56513,
+   "lon": 10.08238,
+   "lage": "stadtteil",
+   "stadtteil": "Marienthal",
+   "bahn": {
+    "name": "Horner Rennbahn",
+    "linien": [
+     "U2",
+     "U4"
+    ],
+    "min": 20
+   },
+   "schule": {
+    "name": "Schule Bovestraße",
+    "min": 13,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400244981": {
+   "id": "immoscout24:400244981",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400244981",
+   "typ": "kauf",
+   "art": "Maisonette",
+   "preis": 549000.0,
+   "flaeche": 94.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Jenfeld",
+   "strasse": null,
+   "erstmals": "2026-12-19",
+   "zuletzt": "2026-12-19",
+   "lat": 53.57584,
+   "lon": 10.13374,
+   "lage": "stadtteil",
+   "stadtteil": "Jenfeld",
+   "bahn": {
+    "name": "Trabrennbahn",
+    "linien": [
+     "U1"
+    ],
+    "min": 53
+   },
+   "schule": {
+    "name": "Schule Jenfelder Straße",
+    "min": 1,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -138507,7 +138684,7 @@
    "url": "https://www.immobilienscout24.de/expose/400229088"
   }
  },
- "aktualisiert": "2026-12-18T21:06+00:00",
+ "aktualisiert": "2026-12-19T00:24+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -145788,364 +145965,191 @@
      "hoch": 0
     }
    }
+  },
+  "2026-12-19": {
+   "scheideweg": {
+    "miete": {
+     "aktiv": 19,
+     "qm": 17.5,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 30,
+     "qm": 8964.69,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "eimsbuettel": {
+    "miete": {
+     "aktiv": 67,
+     "qm": 17.24,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 84,
+     "qm": 7609.28,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "alster": {
+    "miete": {
+     "aktiv": 60,
+     "qm": 19.62,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 68,
+     "qm": 9117.15,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "hamburg": {
+    "miete": {
+     "aktiv": 800,
+     "qm": 16.02,
+     "neu": 3,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 1588,
+     "qm": 5294.06,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_kern": {
+    "miete": {
+     "aktiv": 61,
+     "qm": 13.0,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 68,
+     "qm": 4679.17,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_familie": {
+    "miete": {
+     "aktiv": 58,
+     "qm": 13.04,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 91,
+     "qm": 4047.62,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_alle": {
+    "miete": {
+     "aktiv": 154,
+     "qm": 12.85,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 191,
+     "qm": 3785.71,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_kern": {
+    "miete": {
+     "aktiv": 32,
+     "qm": 11.74,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 59,
+     "qm": 5101.71,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_gruen": {
+    "miete": {
+     "aktiv": 20,
+     "qm": 11.84,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 45,
+     "qm": 4817.86,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_alle": {
+    "miete": {
+     "aktiv": 85,
+     "qm": 11.74,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 177,
+     "qm": 4154.76,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   }
   }
  },
  "mails": {
-  "01ee1f9c0e080ea2": [
-   "2026-11-18",
-   2,
-   2
-  ],
-  "4a690663354f87ee": [
-   "2026-11-18",
-   0,
-   2
-  ],
-  "ea6b4daa3d7ee4f4": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "bfd1903973e943ad": [
-   "2026-11-18",
-   2,
-   2
-  ],
-  "de60d6b9b2c0581e": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "7ccd960117e55c8a": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "6141beefa660c983": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "aedc359f19ef4934": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "1f609cfd6fcfc402": [
-   "2026-11-18",
-   2,
-   2
-  ],
-  "292ec4c09bb05511": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "b1b047ad74e5401f": [
-   "2026-11-18",
-   4,
-   2
-  ],
-  "4cf67756b45ea2e6": [
-   "2026-11-18",
-   0,
-   2
-  ],
-  "07ced56fd0cb4bec": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "1856df69cb359bea": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "e7a0059c37d4c18f": [
-   "2026-11-18",
-   2,
-   2
-  ],
-  "4b19a60567a0ad0e": [
-   "2026-11-18",
-   0,
-   2
-  ],
-  "7f5ac39b9b32e21f": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "31791585c9dd0484": [
-   "2026-11-18",
-   3,
-   2
-  ],
-  "db6732a98c7a7707": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "a9b5060746e52cc2": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "6f8cc962301b7618": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "71f65fb17e715b6f": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "7e3afa4875906374": [
-   "2026-11-18",
-   0,
-   2
-  ],
-  "f35e4fb9d0cd618e": [
-   "2026-11-18",
-   2,
-   2
-  ],
-  "911f141c0b737e59": [
-   "2026-11-18",
-   0,
-   2
-  ],
-  "a2ef1d6ccfa3a72d": [
-   "2026-11-18",
-   3,
-   2
-  ],
-  "3abf3e356225ca43": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "53a30bf202ad1dc0": [
-   "2026-11-18",
-   2,
-   2
-  ],
-  "16606ec0714919d0": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "71709a5bee6fe8ab": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "d26c1aaa60780da4": [
-   "2026-11-18",
-   0,
-   2
-  ],
-  "8b60d58a2be4c05e": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "eb8bf6f1bf03576f": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "6617d5621c4da8b6": [
-   "2026-11-18",
-   0,
-   2
-  ],
-  "9f0dec2267cd3c7e": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "cf07a2b746b8c6dc": [
-   "2026-11-18",
-   2,
-   2
-  ],
-  "59702625ff76aa7a": [
-   "2026-11-18",
-   0,
-   2
-  ],
-  "dd6eab49a1200012": [
-   "2026-11-18",
-   5,
-   2
-  ],
-  "12be0e517a032076": [
-   "2026-11-18",
-   2,
-   2
-  ],
-  "53d320d0cca249ac": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "17aa939c78aaaf57": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "11e35aba13209cf5": [
-   "2026-11-18",
-   0,
-   2
-  ],
-  "99f07f608cb364b1": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "da3a074d3d4353a1": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "b2cba0c2f9766d97": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "d5b9fab667f4763d": [
-   "2026-11-18",
-   0,
-   2
-  ],
-  "3200748455619de4": [
-   "2026-11-18",
-   0,
-   2
-  ],
-  "12d51712f06ffd53": [
-   "2026-11-18",
-   3,
-   2
-  ],
-  "e015593ed430159d": [
-   "2026-11-18",
-   13,
-   2
-  ],
-  "ffbf52b04ea9eb18": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "7c5bd437ca4dc4eb": [
-   "2026-11-18",
-   2,
-   2
-  ],
-  "de60a3233b959d47": [
-   "2026-11-18",
-   3,
-   2
-  ],
-  "88b9836d51c76aef": [
-   "2026-11-18",
-   0,
-   2
-  ],
-  "591dd75ca6877331": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "2419c1b60d91a480": [
-   "2026-11-18",
-   5,
-   2
-  ],
-  "c59c8cd3aadb664f": [
-   "2026-11-18",
-   4,
-   2
-  ],
-  "5caaa5279c0063eb": [
-   "2026-11-18",
-   0,
-   2
-  ],
-  "34c868b6c04c70c1": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "e1872e8c3286ef1a": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "6e09680d564668cc": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "efc461f99796ba04": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "5c6d49a8f38910a3": [
-   "2026-11-18",
-   2,
-   2
-  ],
-  "563bf682a29b9278": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "d2d11e5ad0a9954c": [
-   "2026-11-18",
-   2,
-   2
-  ],
-  "62c3513e7342c0c2": [
-   "2026-11-18",
-   4,
-   2
-  ],
-  "14d40f343f5eb6e7": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "0d19abd1180c078d": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "030e0e21533834de": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "056afe371e2358c8": [
-   "2026-11-18",
-   0,
-   2
-  ],
-  "d04da8f382490f09": [
-   "2026-11-18",
-   1,
-   2
-  ],
-  "b424893eec120573": [
-   "2026-11-18",
-   1,
-   2
-  ],
   "988492951bacaf27": [
    "2026-11-19",
    1,
@@ -155400,7 +155404,17 @@
    "2026-12-18",
    1,
    2
+  ],
+  "cd7e34ab8f62828c": [
+   "2026-12-19",
+   3,
+   2
+  ],
+  "92c5ca4b95cddc86": [
+   "2026-12-19",
+   2,
+   2
   ]
  },
- "letzte_mail": "2026-12-18T21:06+00:00"
+ "letzte_mail": "2026-12-19T00:24+00:00"
 }
