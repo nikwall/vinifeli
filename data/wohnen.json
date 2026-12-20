@@ -3410,7 +3410,7 @@
    "stadtteil_text": "Steinbachtal",
    "strasse": null,
    "erstmals": "2026-11-09",
-   "zuletzt": "2026-11-25",
+   "zuletzt": "2026-12-20",
    "lat": 49.76858,
    "lon": 9.90043,
    "lage": "stadtteil",
@@ -72492,7 +72492,7 @@
    "stadtteil_text": "Lokstedt",
    "strasse": null,
    "erstmals": "2026-11-25",
-   "zuletzt": "2026-11-25",
+   "zuletzt": "2026-12-20",
    "lat": 53.59667,
    "lon": 9.95855,
    "lage": "plz",
@@ -72580,7 +72580,7 @@
    "stadtteil_text": "Farmsen-Berne",
    "strasse": null,
    "erstmals": "2026-11-25",
-   "zuletzt": "2026-11-25",
+   "zuletzt": "2026-12-20",
    "lat": 53.61374,
    "lon": 10.11875,
    "lage": "plz",
@@ -72802,7 +72802,7 @@
    "stadtteil_text": "Uhlenhorst",
    "strasse": null,
    "erstmals": "2026-11-25",
-   "zuletzt": "2026-11-25",
+   "zuletzt": "2026-12-20",
    "lat": 53.57322,
    "lon": 10.01477,
    "lage": "plz",
@@ -72980,7 +72980,7 @@
    "stadtteil_text": "Jenfeld",
    "strasse": null,
    "erstmals": "2026-11-25",
-   "zuletzt": "2026-11-25",
+   "zuletzt": "2026-12-20",
    "lat": 53.58302,
    "lon": 10.12871,
    "lage": "plz",
@@ -73050,7 +73050,7 @@
    "url": "https://www.immowelt.de/expose/3bcd986b-0283-4a24-a101-01ce55fcb8a0",
    "typ": "kauf",
    "art": "Haus",
-   "preis": 565000.0,
+   "preis": 499000.0,
    "flaeche": 180.0,
    "zimmer": 6.0,
    "etage": null,
@@ -73069,7 +73069,7 @@
    "stadtteil_text": "Versbach",
    "strasse": null,
    "erstmals": "2026-11-25",
-   "zuletzt": "2026-11-25",
+   "zuletzt": "2026-12-20",
    "lat": 49.8265,
    "lon": 9.96167,
    "lage": "stadtteil",
@@ -73086,7 +73086,13 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": true,
+   "preis_verlauf": [
+    [
+     "2026-12-20",
+     565000.0
+    ]
+   ]
   },
   "immowelt:a3b3659c-9bfc-48ba-b797-4bc0db3d4c8f": {
    "id": "immowelt:a3b3659c-9bfc-48ba-b797-4bc0db3d4c8f",
@@ -92652,7 +92658,7 @@
    "stadtteil_text": "Steilshoop",
    "strasse": null,
    "erstmals": "2026-12-03",
-   "zuletzt": "2026-12-03",
+   "zuletzt": "2026-12-20",
    "lat": 53.61068,
    "lon": 10.05873,
    "lage": "stadtteil",
@@ -95437,7 +95443,7 @@
    "stadtteil_text": "Stellingen",
    "strasse": null,
    "erstmals": "2026-12-04",
-   "zuletzt": "2026-12-04",
+   "zuletzt": "2026-12-20",
    "lat": 53.59678,
    "lon": 9.92841,
    "lage": "stadtteil",
@@ -127478,7 +127484,7 @@
    "stadtteil_text": "Altona-Nord",
    "strasse": "An der Kleiderkasse 5",
    "erstmals": "2026-12-16",
-   "zuletzt": "2026-12-16",
+   "zuletzt": "2026-12-20",
    "lat": 53.56006,
    "lon": 9.93851,
    "lage": "adresse",
@@ -128058,7 +128064,7 @@
    "stadtteil_text": "Lohbrügge",
    "strasse": "Am Hirtenland 25",
    "erstmals": "2026-12-17",
-   "zuletzt": "2026-12-17",
+   "zuletzt": "2026-12-20",
    "lat": 53.51304,
    "lon": 10.19171,
    "lage": "adresse",
@@ -128284,7 +128290,7 @@
    "stadtteil_text": "Eidelstedt",
    "strasse": null,
    "erstmals": "2026-12-17",
-   "zuletzt": "2026-12-17",
+   "zuletzt": "2026-12-20",
    "lat": 53.605,
    "lon": 9.91611,
    "lage": "stadtteil",
@@ -134983,6 +134989,496 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400279343": {
+   "id": "immoscout24:400279343",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400279343",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 931.0,
+   "flaeche": 110.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Jenfeld",
+   "strasse": null,
+   "erstmals": "2026-12-20",
+   "zuletzt": "2026-12-20",
+   "lat": 53.57584,
+   "lon": 10.13374,
+   "lage": "stadtteil",
+   "stadtteil": "Jenfeld",
+   "bahn": {
+    "name": "Trabrennbahn",
+    "linien": [
+     "U1"
+    ],
+    "min": 53
+   },
+   "schule": {
+    "name": "Schule Jenfelder Straße",
+    "min": 1,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400278541": {
+   "id": "immoscout24:400278541",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400278541",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1197.0,
+   "flaeche": 82.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Schnelsen",
+   "strasse": null,
+   "erstmals": "2026-12-20",
+   "zuletzt": "2026-12-20",
+   "lat": 53.6374,
+   "lon": 9.91883,
+   "lage": "stadtteil",
+   "stadtteil": "Schnelsen",
+   "bahn": {
+    "name": "Schnelsen",
+    "linien": [
+     "A1"
+    ],
+    "min": 14
+   },
+   "schule": {
+    "name": "Schule Frohmestraße",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:63baa35a-7c5c-4e7d-87e7-25ab69573fe9": {
+   "id": "immowelt:63baa35a-7c5c-4e7d-87e7-25ab69573fe9",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/63baa35a-7c5c-4e7d-87e7-25ab69573fe9",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 269000.0,
+   "flaeche": 104.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "21149",
+   "stadtteil_text": "Hausbruch",
+   "strasse": null,
+   "erstmals": "2026-12-20",
+   "zuletzt": "2026-12-20",
+   "lat": 53.46045,
+   "lon": 9.85766,
+   "lage": "plz",
+   "stadtteil": "Hausbruch",
+   "bahn": {
+    "name": "Neugraben",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 25
+   },
+   "schule": {
+    "name": "Stadtteilschule Fischbek-Falkenberg",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:8aa2947a-0ee0-4af5-95c6-4dadcb1cc6fc": {
+   "id": "immowelt:8aa2947a-0ee0-4af5-95c6-4dadcb1cc6fc",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/8aa2947a-0ee0-4af5-95c6-4dadcb1cc6fc",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 699000.0,
+   "flaeche": 135.61,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22395",
+   "stadtteil_text": "Bergstedt",
+   "strasse": null,
+   "erstmals": "2026-12-20",
+   "zuletzt": "2026-12-20",
+   "lat": 53.67008,
+   "lon": 10.11915,
+   "lage": "plz",
+   "stadtteil": "Bergstedt",
+   "bahn": {
+    "name": "Hoisbüttel",
+    "linien": [
+     "U1"
+    ],
+    "min": 34
+   },
+   "schule": {
+    "name": "Schule Bergstedt",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:d9e71029-1715-4755-899b-17ce33a1a000": {
+   "id": "immowelt:d9e71029-1715-4755-899b-17ce33a1a000",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/d9e71029-1715-4755-899b-17ce33a1a000",
+   "typ": "miete",
+   "art": "Penthouse",
+   "preis": 2265.0,
+   "flaeche": 144.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": "97074",
+   "stadtteil_text": "Frauenland",
+   "strasse": null,
+   "erstmals": "2026-12-20",
+   "zuletzt": "2026-12-20",
+   "lat": 49.78264,
+   "lon": 9.97179,
+   "lage": "stadtteil",
+   "stadtteil": "Frauenland",
+   "bahn": {
+    "name": "Würzburg Süd",
+    "linien": [
+     "Bahn"
+    ],
+    "min": 34
+   },
+   "schule": {
+    "name": "Goethe-Kepler-Grundschule",
+    "min": 24,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:8c6ab0d4-46b7-4bba-8ca5-c1cc6081c3e3": {
+   "id": "immowelt:8c6ab0d4-46b7-4bba-8ca5-c1cc6081c3e3",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/8c6ab0d4-46b7-4bba-8ca5-c1cc6081c3e3",
+   "typ": "kauf",
+   "art": null,
+   "preis": 580000.0,
+   "flaeche": 143.13,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22869",
+   "stadtteil_text": "Lurup",
+   "strasse": null,
+   "erstmals": "2026-12-20",
+   "zuletzt": "2026-12-20",
+   "lat": 53.55017,
+   "lon": 10.00132,
+   "lage": "plz",
+   "stadtteil": "Lurup",
+   "bahn": {
+    "name": "Mönckebergstraße",
+    "linien": [
+     "U3"
+    ],
+    "min": 2
+   },
+   "schule": {
+    "name": "Heinrich-Wolgast-Schule",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:8f1b1703-35a9-42ac-90cf-172d952438e5": {
+   "id": "immowelt:8f1b1703-35a9-42ac-90cf-172d952438e5",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/8f1b1703-35a9-42ac-90cf-172d952438e5",
+   "typ": "kauf",
+   "art": null,
+   "preis": 561783.0,
+   "flaeche": 152.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": "97074",
+   "stadtteil_text": "Frauenland",
+   "strasse": null,
+   "erstmals": "2026-12-20",
+   "zuletzt": "2026-12-20",
+   "lat": 49.78264,
+   "lon": 9.97179,
+   "lage": "stadtteil",
+   "stadtteil": "Frauenland",
+   "bahn": {
+    "name": "Würzburg Süd",
+    "linien": [
+     "Bahn"
+    ],
+    "min": 34
+   },
+   "schule": {
+    "name": "Goethe-Kepler-Grundschule",
+    "min": 24,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:4c59145b-4da5-4b19-b5e9-839d24089dd1": {
+   "id": "immowelt:4c59145b-4da5-4b19-b5e9-839d24089dd1",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/4c59145b-4da5-4b19-b5e9-839d24089dd1",
+   "typ": "miete",
+   "art": "Penthouse",
+   "preis": 767184.0,
+   "flaeche": 293.0,
+   "zimmer": 10.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": "97074",
+   "stadtteil_text": "Frauenland",
+   "strasse": null,
+   "erstmals": "2026-12-20",
+   "zuletzt": "2026-12-20",
+   "lat": 49.78264,
+   "lon": 9.97179,
+   "lage": "stadtteil",
+   "stadtteil": "Frauenland",
+   "bahn": {
+    "name": "Würzburg Süd",
+    "linien": [
+     "Bahn"
+    ],
+    "min": 34
+   },
+   "schule": {
+    "name": "Goethe-Kepler-Grundschule",
+    "min": 24,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:c337d478-1ee5-4fba-bbbb-09d879e8e3fd": {
+   "id": "immowelt:c337d478-1ee5-4fba-bbbb-09d879e8e3fd",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/c337d478-1ee5-4fba-bbbb-09d879e8e3fd",
+   "typ": "kauf",
+   "art": null,
+   "preis": 533599.0,
+   "flaeche": 115.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": "97074",
+   "stadtteil_text": "Frauenland",
+   "strasse": null,
+   "erstmals": "2026-12-20",
+   "zuletzt": "2026-12-20",
+   "lat": 49.78264,
+   "lon": 9.97179,
+   "lage": "stadtteil",
+   "stadtteil": "Frauenland",
+   "bahn": {
+    "name": "Würzburg Süd",
+    "linien": [
+     "Bahn"
+    ],
+    "min": 34
+   },
+   "schule": {
+    "name": "Goethe-Kepler-Grundschule",
+    "min": 24,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:126287517": {
+   "id": "immoscout24:126287517",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/126287517",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1739.53,
+   "flaeche": 80.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Ottensen",
+   "strasse": "Erdmannstraße 2c",
+   "erstmals": "2026-12-20",
+   "zuletzt": "2026-12-20",
+   "lat": 53.55406,
+   "lon": 9.92611,
+   "lage": "adresse",
+   "stadtteil": "Ottensen",
+   "bahn": {
+    "name": "Altona",
+    "linien": [
+     "S1",
+     "S2",
+     "S3",
+     "S5",
+     "S7"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Bugenhagen-Schule Ottensen, Evangelische Grundschule an der Osterkirche",
+    "min": 7,
+    "traeger": "frei"
+   },
+   "laerm": 0,
+   "aktiv": true
+  },
+  "immowelt:df5c7402-600b-4d08-87ae-d8009a801878": {
+   "id": "immowelt:df5c7402-600b-4d08-87ae-d8009a801878",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/df5c7402-600b-4d08-87ae-d8009a801878",
+   "typ": "miete",
+   "art": "Haus",
+   "preis": 767654.0,
+   "flaeche": 136.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": "97080",
+   "stadtteil_text": "Grombühl",
+   "strasse": null,
+   "erstmals": "2026-12-20",
+   "zuletzt": "2026-12-20",
+   "lat": 49.80625,
+   "lon": 9.95366,
+   "lage": "stadtteil",
+   "stadtteil": "Grombühl",
+   "bahn": {
+    "name": "Pestalozzistraße",
+    "linien": [
+     "Straba"
+    ],
+    "min": 7
+   },
+   "schule": {
+    "name": "Private Katholische Volksschule Vinzentinum",
+    "min": 8,
+    "traeger": "frei"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -137633,6 +138129,14 @@
   "Ohmoorring 56,  Hamburg": [
    53.6381102,
    9.9617769
+  ],
+  "22869 Hamburg": [
+   53.5501721,
+   10.0013165
+  ],
+  "Erdmannstraße 2c,  Hamburg": [
+   53.5540635,
+   9.9261097
   ]
  },
  "verworfen": {
@@ -138898,12 +139402,12 @@
   },
   "immowelt:04b2ac2d-5cf0-469e-9e17-2190e7f02a33": {
    "grund": "Katalog-Neubau",
-   "tag": "2026-11-25",
+   "tag": "2026-12-20",
    "url": "https://www.immowelt.de/expose/04b2ac2d-5cf0-469e-9e17-2190e7f02a33"
   },
   "immowelt:26s11e4wbafj": {
    "grund": "unvollständig",
-   "tag": "2026-12-04",
+   "tag": "2026-12-20",
    "url": "https://www.immowelt.de/expose/26s11e4wbafj"
   },
   "immoscout24:173031990": {
@@ -140455,9 +140959,19 @@
    "grund": "Tauschwohnung",
    "tag": "2026-12-19",
    "url": "https://www.immowelt.de/expose/bd5bb5dc-5305-4bec-b1ca-3d9c9cb5f2a6"
+  },
+  "immoscout24:400292802": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-20",
+   "url": "https://www.immobilienscout24.de/expose/400292802"
+  },
+  "immowelt:06e776d5-3c51-4262-bbe2-bdf4a8d7cace": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-20",
+   "url": "https://www.immowelt.de/expose/06e776d5-3c51-4262-bbe2-bdf4a8d7cace"
   }
  },
- "aktualisiert": "2026-12-19T22:58+00:00",
+ "aktualisiert": "2026-12-20T10:48+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -147920,354 +148434,191 @@
      "hoch": 0
     }
    }
+  },
+  "2026-12-20": {
+   "scheideweg": {
+    "miete": {
+     "aktiv": 19,
+     "qm": 17.5,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 31,
+     "qm": 9045.45,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "eimsbuettel": {
+    "miete": {
+     "aktiv": 68,
+     "qm": 17.24,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 85,
+     "qm": 7713.18,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "alster": {
+    "miete": {
+     "aktiv": 61,
+     "qm": 19.25,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 68,
+     "qm": 9117.15,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "hamburg": {
+    "miete": {
+     "aktiv": 814,
+     "qm": 16.01,
+     "neu": 3,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 1613,
+     "qm": 5288.15,
+     "neu": 3,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_kern": {
+    "miete": {
+     "aktiv": 64,
+     "qm": 13.01,
+     "neu": 3,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 70,
+     "qm": 4658.54,
+     "neu": 2,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_familie": {
+    "miete": {
+     "aktiv": 60,
+     "qm": 13.1,
+     "neu": 2,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 94,
+     "qm": 3916.67,
+     "neu": 2,
+     "weg": 0,
+     "runter": 1,
+     "hoch": 0
+    }
+   },
+   "w_alle": {
+    "miete": {
+     "aktiv": 158,
+     "qm": 12.92,
+     "neu": 3,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 195,
+     "qm": 3780.81,
+     "neu": 2,
+     "weg": 0,
+     "runter": 1,
+     "hoch": 0
+    }
+   },
+   "l_kern": {
+    "miete": {
+     "aktiv": 32,
+     "qm": 11.74,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 59,
+     "qm": 5101.71,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_gruen": {
+    "miete": {
+     "aktiv": 20,
+     "qm": 11.84,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 46,
+     "qm": 4693.45,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_alle": {
+    "miete": {
+     "aktiv": 85,
+     "qm": 11.74,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 179,
+     "qm": 4125.0,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   }
   }
  },
  "mails": {
-  "988492951bacaf27": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "3dbc4142c75d53c5": [
-   "2026-11-19",
-   2,
-   2
-  ],
-  "8312606ebbcfc2d7": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "3d12b4a975971e57": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "bdfd4f88021f238a": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "22121c487ff95a7a": [
-   "2026-11-19",
-   0,
-   2
-  ],
-  "cb05cac64d61e754": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "83e5c27224c16ea2": [
-   "2026-11-19",
-   2,
-   2
-  ],
-  "4710a61203e722f2": [
-   "2026-11-19",
-   2,
-   2
-  ],
-  "5d41c2b74384a20e": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "a16a47074fe06ba0": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "95cd4f7869e33208": [
-   "2026-11-19",
-   2,
-   2
-  ],
-  "49642190b6cf7483": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "f92eb56adbbf98a9": [
-   "2026-11-19",
-   0,
-   2
-  ],
-  "6ba08dbf4b6b0793": [
-   "2026-11-19",
-   2,
-   2
-  ],
-  "d304f45c8ce75ae1": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "2dceeaa813f2d2b5": [
-   "2026-11-19",
-   2,
-   2
-  ],
-  "e698cecf5b5f196b": [
-   "2026-11-19",
-   2,
-   2
-  ],
-  "08ab99eb82ee817b": [
-   "2026-11-19",
-   0,
-   2
-  ],
-  "c40dca6e0b5caff2": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "cf2b5dc6e6d69534": [
-   "2026-11-19",
-   0,
-   2
-  ],
-  "40c2b6de03240686": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "46e24f4c3a49e30c": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "c5113a1bc8ac1959": [
-   "2026-11-19",
-   2,
-   2
-  ],
-  "358336eb2c1b8aba": [
-   "2026-11-19",
-   2,
-   2
-  ],
-  "178f446ad0014c55": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "1eb863b3db910b1b": [
-   "2026-11-19",
-   8,
-   2
-  ],
-  "ca93e9b1dda2d2f2": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "54f2ac1bf4c5c6fb": [
-   "2026-11-19",
-   2,
-   2
-  ],
-  "8f9528e71869d010": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "8520883effa819c1": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "722bc06eced5e313": [
-   "2026-11-19",
-   0,
-   2
-  ],
-  "7d52a0ff6b583ff1": [
-   "2026-11-19",
-   0,
-   2
-  ],
-  "e6d79b049885048e": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "80b8294a8811db0a": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "aa693bc5f7c3f077": [
-   "2026-11-19",
-   2,
-   2
-  ],
-  "d9c2a1e6171ceafd": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "ad6629c33d9ed5d7": [
-   "2026-11-19",
-   0,
-   2
-  ],
-  "a70b843145971c5b": [
-   "2026-11-19",
-   7,
-   2
-  ],
-  "377d6ce64cf1d9e3": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "069ed26a289721d1": [
-   "2026-11-19",
-   0,
-   2
-  ],
-  "2325c2ec733d8f7c": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "575a6891fb7dd896": [
-   "2026-11-19",
-   0,
-   2
-  ],
-  "ca5b0561d872d5cb": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "8c91846e7d94d8c0": [
-   "2026-11-19",
-   2,
-   2
-  ],
-  "c20b7296e78e0bb0": [
-   "2026-11-19",
-   3,
-   2
-  ],
-  "7e5b72aaa3c87fc0": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "1baa17ac930fc3ca": [
-   "2026-11-19",
-   5,
-   2
-  ],
-  "7b57191751e905d5": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "ae9c816d5eef3664": [
-   "2026-11-19",
-   2,
-   2
-  ],
-  "d1aa287ccc0098b1": [
-   "2026-11-19",
-   6,
-   2
-  ],
-  "a9f48f2bf9db1af9": [
-   "2026-11-19",
-   2,
-   2
-  ],
-  "4bfedefbb49ebb68": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "dfc34f8792ec2297": [
-   "2026-11-19",
-   0,
-   2
-  ],
-  "e8e7036dbf04e6ff": [
-   "2026-11-19",
-   4,
-   2
-  ],
-  "eebe1a36e6e54a7e": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "ae315b4726773c81": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "374eef2c480e06a4": [
-   "2026-11-19",
-   2,
-   2
-  ],
-  "dfbe1ceff7de334e": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "56dbea0050d15d80": [
-   "2026-11-19",
-   0,
-   2
-  ],
-  "23e8f117ec69622a": [
-   "2026-11-19",
-   0,
-   2
-  ],
-  "b4b88bcab9943824": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "bb91ff256eed98f4": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "a53a766a6a271914": [
-   "2026-11-19",
-   0,
-   2
-  ],
-  "e8a84cd4e80dddd0": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "db7cb52a37acc526": [
-   "2026-11-19",
-   2,
-   2
-  ],
-  "0cd1c4beb23b12e0": [
-   "2026-11-19",
-   1,
-   2
-  ],
-  "d47293a4529a2f33": [
-   "2026-11-19",
-   0,
-   2
-  ],
-  "da68c10ea3344d18": [
-   "2026-11-19",
-   2,
-   2
-  ],
   "2eb6676f6c0766b5": [
    "2026-11-20",
    2,
@@ -157412,7 +157763,107 @@
    "2026-12-19",
    1,
    2
+  ],
+  "c7050291cf3d35bf": [
+   "2026-12-20",
+   5,
+   2
+  ],
+  "1722218dbda4ea48": [
+   "2026-12-20",
+   2,
+   2
+  ],
+  "6a7a374fb069a916": [
+   "2026-12-20",
+   1,
+   2
+  ],
+  "42d7cbb81e0904d1": [
+   "2026-12-20",
+   0,
+   2
+  ],
+  "e37ec824d7f6a89c": [
+   "2026-12-20",
+   1,
+   2
+  ],
+  "165b82c893019a0e": [
+   "2026-12-20",
+   1,
+   2
+  ],
+  "4d56e29316a2442f": [
+   "2026-12-20",
+   1,
+   2
+  ],
+  "0bf43a3de1723453": [
+   "2026-12-20",
+   0,
+   2
+  ],
+  "9fbc82ec20846bb4": [
+   "2026-12-20",
+   3,
+   2
+  ],
+  "84b079bf0bf97520": [
+   "2026-12-20",
+   1,
+   2
+  ],
+  "5b722728e20c6d9b": [
+   "2026-12-20",
+   1,
+   2
+  ],
+  "66e8f11216e20bb0": [
+   "2026-12-20",
+   1,
+   2
+  ],
+  "49b6c850a36eae68": [
+   "2026-12-20",
+   0,
+   2
+  ],
+  "a72ea9c6b94ea7c1": [
+   "2026-12-20",
+   0,
+   2
+  ],
+  "5f1fd6a6c7fb4bb3": [
+   "2026-12-20",
+   4,
+   2
+  ],
+  "c40315775cda8e61": [
+   "2026-12-20",
+   1,
+   2
+  ],
+  "3b8b83f817b37667": [
+   "2026-12-20",
+   1,
+   2
+  ],
+  "1ba6126968aef041": [
+   "2026-12-20",
+   1,
+   2
+  ],
+  "1f4896e301b5d0ca": [
+   "2026-12-20",
+   1,
+   2
+  ],
+  "d31b571bcd83ad38": [
+   "2026-12-20",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-19T22:57+00:00"
+ "letzte_mail": "2026-12-20T10:48+00:00"
 }
