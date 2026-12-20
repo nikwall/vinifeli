@@ -136857,6 +136857,230 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400300225": {
+   "id": "immoscout24:400300225",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400300225",
+   "typ": "miete",
+   "art": "Haus",
+   "preis": 1600.0,
+   "flaeche": 105.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Iserbrook",
+   "strasse": null,
+   "erstmals": "2026-12-20",
+   "zuletzt": "2026-12-20",
+   "lat": 53.5781,
+   "lon": 9.82805,
+   "lage": "stadtteil",
+   "stadtteil": "Iserbrook",
+   "bahn": {
+    "name": "Iserbrook",
+    "linien": [
+     "S1"
+    ],
+    "min": 15
+   },
+   "schule": {
+    "name": "Schule Schenefelder Landstraße",
+    "min": 4,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400303164": {
+   "id": "immoscout24:400303164",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400303164",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 899000.0,
+   "flaeche": 102.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Sankt Georg",
+   "strasse": null,
+   "erstmals": "2026-12-20",
+   "zuletzt": "2026-12-20",
+   "lat": 53.55693,
+   "lon": 10.01033,
+   "lage": "stadtteil",
+   "stadtteil": "Sankt Georg",
+   "bahn": {
+    "name": "Hauptbahnhof Nord",
+    "linien": [
+     "U2",
+     "U4"
+    ],
+    "min": 7
+   },
+   "schule": {
+    "name": "Heinrich-Wolgast-Schule",
+    "min": 1,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:148400640": {
+   "id": "immoscout24:148400640",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/148400640",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1200.0,
+   "flaeche": 100.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Kirchwerder",
+   "strasse": "Kirchwerder Elbdeich 2",
+   "erstmals": "2026-12-20",
+   "zuletzt": "2026-12-20",
+   "lat": 53.39888,
+   "lon": 10.18244,
+   "lage": "adresse",
+   "stadtteil": "Kirchwerder",
+   "bahn": {
+    "name": "Nettelnburg",
+    "linien": [
+     "S2",
+     "S7"
+    ],
+    "min": 161
+   },
+   "schule": {
+    "name": "Schule Zollenspieker",
+    "min": 4,
+    "traeger": "staatlich"
+   },
+   "laerm": 0,
+   "aktiv": true
+  },
+  "immoscout24:400303193": {
+   "id": "immoscout24:400303193",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400303193",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 929000.0,
+   "flaeche": 165.0,
+   "zimmer": 5.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Sasel",
+   "strasse": "Frahmredder 85c",
+   "erstmals": "2026-12-20",
+   "zuletzt": "2026-12-20",
+   "lat": 53.64799,
+   "lon": 10.10777,
+   "lage": "adresse",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 17
+   },
+   "schule": {
+    "name": "Schule Redder",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "laerm": 60,
+   "aktiv": true
+  },
+  "immoscout24:400303249": {
+   "id": "immoscout24:400303249",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400303249",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 939500.0,
+   "flaeche": 163.37,
+   "zimmer": 9.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Jenfeld",
+   "strasse": null,
+   "erstmals": "2026-12-20",
+   "zuletzt": "2026-12-20",
+   "lat": 53.57584,
+   "lon": 10.13374,
+   "lage": "stadtteil",
+   "stadtteil": "Jenfeld",
+   "bahn": {
+    "name": "Trabrennbahn",
+    "linien": [
+     "U1"
+    ],
+    "min": 53
+   },
+   "schule": {
+    "name": "Schule Jenfelder Straße",
+    "min": 1,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -139535,6 +139759,10 @@
   "Habichtsweg 1,  Hamburg": [
    53.5957806,
    10.0443009
+  ],
+  "Kirchwerder Elbdeich 2,  Hamburg": [
+   53.3988841,
+   10.1824392
   ]
  },
  "verworfen": {
@@ -142422,9 +142650,14 @@
    "grund": "Katalog-Neubau",
    "tag": "2026-12-20",
    "url": "https://www.immobilienscout24.de/expose/400292616"
+  },
+  "immoscout24:400307325": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-20",
+   "url": "https://www.immobilienscout24.de/expose/400307325"
   }
  },
- "aktualisiert": "2026-12-20T16:11+00:00",
+ "aktualisiert": "2026-12-20T19:59+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -149945,17 +150178,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 817,
+     "aktiv": 819,
      "qm": 16.02,
-     "neu": 6,
+     "neu": 8,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1637,
-     "qm": 5284.55,
-     "neu": 27,
+     "aktiv": 1640,
+     "qm": 5287.14,
+     "neu": 30,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -159466,7 +159699,32 @@
    "2026-12-20",
    1,
    2
+  ],
+  "2a6bafe636dc7484": [
+   "2026-12-20",
+   1,
+   2
+  ],
+  "0add8d47e16b892a": [
+   "2026-12-20",
+   1,
+   2
+  ],
+  "fee8123b5975bc89": [
+   "2026-12-20",
+   1,
+   2
+  ],
+  "7df17e822e508ae6": [
+   "2026-12-20",
+   2,
+   2
+  ],
+  "44634260ceca38e1": [
+   "2026-12-20",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-20T16:06+00:00"
+ "letzte_mail": "2026-12-20T19:59+00:00"
 }
