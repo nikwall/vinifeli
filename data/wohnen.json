@@ -75358,7 +75358,7 @@
    "url": "https://www.immowelt.de/expose/916aaf97-80c0-45b0-87b3-98db10b955f7",
    "typ": "kauf",
    "art": null,
-   "preis": 835000.0,
+   "preis": 825000.0,
    "flaeche": 125.72,
    "zimmer": 4.0,
    "etage": null,
@@ -75377,7 +75377,7 @@
    "stadtteil_text": "Fuhlsbüttel",
    "strasse": null,
    "erstmals": "2026-11-26",
-   "zuletzt": "2026-11-26",
+   "zuletzt": "2026-12-21",
    "lat": 53.62794,
    "lon": 9.99917,
    "lage": "plz",
@@ -75394,7 +75394,13 @@
     "min": 19,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": true,
+   "preis_verlauf": [
+    [
+     "2026-12-21",
+     835000.0
+    ]
+   ]
   },
   "immowelt:8752cbfd-fd78-40a6-ae56-56cb83122301": {
    "id": "immowelt:8752cbfd-fd78-40a6-ae56-56cb83122301",
@@ -75421,7 +75427,7 @@
    "stadtteil_text": "Ochsenwerder",
    "strasse": null,
    "erstmals": "2026-11-26",
-   "zuletzt": "2026-11-26",
+   "zuletzt": "2026-12-21",
    "lat": 53.44666,
    "lon": 10.14672,
    "lage": "plz",
@@ -75511,7 +75517,7 @@
    "stadtteil_text": "Niendorf",
    "strasse": null,
    "erstmals": "2026-11-26",
-   "zuletzt": "2026-11-26",
+   "zuletzt": "2026-12-21",
    "lat": 53.62794,
    "lon": 9.99917,
    "lage": "plz",
@@ -75599,7 +75605,7 @@
    "stadtteil_text": "Fuhlsbüttel",
    "strasse": null,
    "erstmals": "2026-11-26",
-   "zuletzt": "2026-11-26",
+   "zuletzt": "2026-12-21",
    "lat": 53.62794,
    "lon": 9.99917,
    "lage": "plz",
@@ -75643,7 +75649,7 @@
    "stadtteil_text": "Frauenland",
    "strasse": null,
    "erstmals": "2026-11-26",
-   "zuletzt": "2026-11-26",
+   "zuletzt": "2026-12-21",
    "lat": 49.78264,
    "lon": 9.97179,
    "lage": "stadtteil",
@@ -75731,7 +75737,7 @@
    "stadtteil_text": "Sasel",
    "strasse": null,
    "erstmals": "2026-11-26",
-   "zuletzt": "2026-11-26",
+   "zuletzt": "2026-12-21",
    "lat": 53.67008,
    "lon": 10.11915,
    "lage": "plz",
@@ -75958,7 +75964,7 @@
    "stadtteil_text": "Volksdorf",
    "strasse": null,
    "erstmals": "2026-11-26",
-   "zuletzt": "2026-11-26",
+   "zuletzt": "2026-12-21",
    "lat": 53.6531,
    "lon": 10.16369,
    "lage": "plz",
@@ -76002,7 +76008,7 @@
    "stadtteil_text": "Hausbruch",
    "strasse": null,
    "erstmals": "2026-11-26",
-   "zuletzt": "2026-11-26",
+   "zuletzt": "2026-12-21",
    "lat": 53.48335,
    "lon": 9.85374,
    "lage": "plz",
@@ -76404,7 +76410,7 @@
    "stadtteil_text": "Eidelstedt",
    "strasse": null,
    "erstmals": "2026-11-26",
-   "zuletzt": "2026-11-26",
+   "zuletzt": "2026-12-21",
    "lat": 53.5985,
    "lon": 9.93077,
    "lage": "plz",
@@ -130208,7 +130214,7 @@
    "stadtteil_text": "Altona-Nord",
    "strasse": "Susanne-von-Paczensky-Straße 11",
    "erstmals": "2026-12-17",
-   "zuletzt": "2026-12-17",
+   "zuletzt": "2026-12-21",
    "lat": 53.56217,
    "lon": 9.93854,
    "lage": "adresse",
@@ -137081,6 +137087,1188 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400311583": {
+   "id": "immoscout24:400311583",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400311583",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 864.0,
+   "flaeche": 130.0,
+   "zimmer": 4.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Wilhelmsburg",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.49229,
+   "lon": 9.99622,
+   "lage": "stadtteil",
+   "stadtteil": "Wilhelmsburg",
+   "bahn": {
+    "name": "Wilhelmsburg",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 17
+   },
+   "schule": {
+    "name": "Grundschule Kirchdorf",
+    "min": 14,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400312103": {
+   "id": "immoscout24:400312103",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400312103",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1685.0,
+   "flaeche": 94.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Hummelsbüttel",
+   "strasse": "Poppenbütteler Weg 64",
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.64635,
+   "lon": 10.05049,
+   "lage": "adresse",
+   "stadtteil": "Hummelsbüttel",
+   "bahn": {
+    "name": "Kornweg (Klein Borstel)",
+    "linien": [
+     "S1"
+    ],
+    "min": 25
+   },
+   "schule": {
+    "name": "Schule Grützmühlenweg",
+    "min": 12,
+    "traeger": "staatlich"
+   },
+   "laerm": 70,
+   "aktiv": true
+  },
+  "immoscout24:400318795": {
+   "id": "immoscout24:400318795",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400318795",
+   "typ": "miete",
+   "art": "Haus",
+   "preis": 1590.0,
+   "flaeche": 85.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Wandsbek (Ortsteil)",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "aktiv": true
+  },
+  "immoscout24:400323443": {
+   "id": "immoscout24:400323443",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400323443",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 450000.0,
+   "flaeche": 120.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Langenhorn",
+   "strasse": "Eichenknick 13",
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.65169,
+   "lon": 10.00859,
+   "lage": "adresse",
+   "stadtteil": "Langenhorn",
+   "bahn": {
+    "name": "Langenhorn Markt",
+    "linien": [
+     "U1"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Astrid Lindgren Grundschule",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "laerm": 65,
+   "aktiv": true
+  },
+  "immoscout24:400326882": {
+   "id": "immoscout24:400326882",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400326882",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 299000.0,
+   "flaeche": 95.32,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.60388,
+   "lon": 10.15815,
+   "lage": "stadtteil",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Oldenfelde",
+    "linien": [
+     "U1"
+    ],
+    "min": 40
+   },
+   "schule": {
+    "name": "Grundschule Neurahlstedt",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:dea3a0d5-0f7d-4653-ad8d-7a601b622b8c": {
+   "id": "immowelt:dea3a0d5-0f7d-4653-ad8d-7a601b622b8c",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/dea3a0d5-0f7d-4653-ad8d-7a601b622b8c",
+   "typ": "kauf",
+   "art": null,
+   "preis": 299000.0,
+   "flaeche": 95.32,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22145",
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.55017,
+   "lon": 10.00132,
+   "lage": "plz",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Mönckebergstraße",
+    "linien": [
+     "U3"
+    ],
+    "min": 2
+   },
+   "schule": {
+    "name": "Heinrich-Wolgast-Schule",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:172318967": {
+   "id": "immoscout24:172318967",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/172318967",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1310.0,
+   "flaeche": 90.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Heidingsfeld",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 49.75215,
+   "lon": 9.95898,
+   "lage": "stadtteil",
+   "stadtteil": "Heidingsfeld",
+   "bahn": {
+    "name": "Berner Straße",
+    "linien": [
+     "Straba"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Grundschule Würzburg-Heuchelhof",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:c01de485-461f-43ff-8247-73b147d4a513": {
+   "id": "immowelt:c01de485-461f-43ff-8247-73b147d4a513",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/c01de485-461f-43ff-8247-73b147d4a513",
+   "typ": "miete",
+   "art": null,
+   "preis": 1452.0,
+   "flaeche": 90.44,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22045",
+   "stadtteil_text": "Jenfeld",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.58302,
+   "lon": 10.12871,
+   "lage": "plz",
+   "stadtteil": "Jenfeld",
+   "bahn": {
+    "name": "Trabrennbahn",
+    "linien": [
+     "U1"
+    ],
+    "min": 39
+   },
+   "schule": {
+    "name": "Grundschule Tonndorf",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:863a582f-89ef-4e64-bc5f-a781625d1338": {
+   "id": "immowelt:863a582f-89ef-4e64-bc5f-a781625d1338",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/863a582f-89ef-4e64-bc5f-a781625d1338",
+   "typ": "kauf",
+   "art": null,
+   "preis": 369000.0,
+   "flaeche": 100.51,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": true,
+   "neubau": false,
+   "kapitalanlage": true,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": "21339",
+   "stadtteil_text": "Kreideberg",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.25905,
+   "lon": 10.39449,
+   "lage": "stadtteil",
+   "stadtteil": "Kreideberg",
+   "bahn": {
+    "name": "Thorner Straße (West)",
+    "linien": [
+     "5008",
+     "5063"
+    ],
+    "min": 1,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "Grundschule Kreideberg",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:fd15a8d9-cb0e-4639-adee-09660ed0a446": {
+   "id": "immowelt:fd15a8d9-cb0e-4639-adee-09660ed0a446",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/fd15a8d9-cb0e-4639-adee-09660ed0a446",
+   "typ": "kauf",
+   "art": null,
+   "preis": 699000.0,
+   "flaeche": 141.9,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22043",
+   "stadtteil_text": "Jenfeld",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.56923,
+   "lon": 10.10493,
+   "lage": "plz",
+   "stadtteil": "Jenfeld",
+   "bahn": {
+    "name": "Horner Rennbahn",
+    "linien": [
+     "U2",
+     "U4"
+    ],
+    "min": 36
+   },
+   "schule": {
+    "name": "Grundschule Marienthal",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400336861": {
+   "id": "immoscout24:400336861",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400336861",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1451.56,
+   "flaeche": 90.44,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Jenfeld",
+   "strasse": "Kaskadenpark 6",
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.58065,
+   "lon": 10.13318,
+   "lage": "adresse",
+   "stadtteil": "Jenfeld",
+   "bahn": {
+    "name": "Trabrennbahn",
+    "linien": [
+     "U1"
+    ],
+    "min": 46
+   },
+   "schule": {
+    "name": "Schule Jenfelder Straße",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "laerm": 0,
+   "aktiv": true
+  },
+  "immowelt:8331194d-a076-4bd8-ba2f-5f86d452615e": {
+   "id": "immowelt:8331194d-a076-4bd8-ba2f-5f86d452615e",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/8331194d-a076-4bd8-ba2f-5f86d452615e",
+   "typ": "kauf",
+   "art": null,
+   "preis": 630000.0,
+   "flaeche": 121.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22045",
+   "stadtteil_text": "Sasel",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.58302,
+   "lon": 10.12871,
+   "lage": "plz",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Trabrennbahn",
+    "linien": [
+     "U1"
+    ],
+    "min": 39
+   },
+   "schule": {
+    "name": "Grundschule Tonndorf",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:51d71d62-5ce5-4c82-ae3f-60ea68b2f5ee": {
+   "id": "immowelt:51d71d62-5ce5-4c82-ae3f-60ea68b2f5ee",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/51d71d62-5ce5-4c82-ae3f-60ea68b2f5ee",
+   "typ": "miete",
+   "art": null,
+   "preis": 1400.0,
+   "flaeche": 86.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22523",
+   "stadtteil_text": "Eidelstedt",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.61346,
+   "lon": 9.89871,
+   "lage": "plz",
+   "stadtteil": "Eidelstedt",
+   "bahn": {
+    "name": "Eidelstedt Zentrum",
+    "linien": [
+     "A1"
+    ],
+    "min": 6
+   },
+   "schule": {
+    "name": "Max-Traeger-Schule",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400343681": {
+   "id": "immoscout24:400343681",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400343681",
+   "typ": "kauf",
+   "art": "Reihenhaus",
+   "preis": 699000.0,
+   "flaeche": 141.9,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Jenfeld",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.57584,
+   "lon": 10.13374,
+   "lage": "stadtteil",
+   "stadtteil": "Jenfeld",
+   "bahn": {
+    "name": "Trabrennbahn",
+    "linien": [
+     "U1"
+    ],
+    "min": 53
+   },
+   "schule": {
+    "name": "Schule Jenfelder Straße",
+    "min": 1,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:2765c524-ee38-4f35-a806-e6cb968997f8": {
+   "id": "immowelt:2765c524-ee38-4f35-a806-e6cb968997f8",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/2765c524-ee38-4f35-a806-e6cb968997f8",
+   "typ": "kauf",
+   "art": "Maisonette",
+   "preis": 895000.0,
+   "flaeche": 165.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22587",
+   "stadtteil_text": "Blankenese",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.56338,
+   "lon": 9.79905,
+   "lage": "plz",
+   "stadtteil": "Blankenese",
+   "bahn": {
+    "name": "Blankenese",
+    "linien": [
+     "S1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Gorch-Fock-Schule",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:1e4ca007-1235-4473-865e-c87631eccc57": {
+   "id": "immowelt:1e4ca007-1235-4473-865e-c87631eccc57",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/1e4ca007-1235-4473-865e-c87631eccc57",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 510000.0,
+   "flaeche": 88.57,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22761",
+   "stadtteil_text": "Bahrenfeld",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.56767,
+   "lon": 9.91189,
+   "lage": "plz",
+   "stadtteil": "Bahrenfeld",
+   "bahn": {
+    "name": "Bahrenfeld",
+    "linien": [
+     "S1"
+    ],
+    "min": 14
+   },
+   "schule": {
+    "name": "Schule Mendelssohnstraße",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:182660bc-9410-4a12-b64d-daec8fe3d684": {
+   "id": "immowelt:182660bc-9410-4a12-b64d-daec8fe3d684",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/182660bc-9410-4a12-b64d-daec8fe3d684",
+   "typ": "kauf",
+   "art": null,
+   "preis": 750000.0,
+   "flaeche": 129.91,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22587",
+   "stadtteil_text": "Blankenese",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.56338,
+   "lon": 9.79905,
+   "lage": "plz",
+   "stadtteil": "Blankenese",
+   "bahn": {
+    "name": "Blankenese",
+    "linien": [
+     "S1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Gorch-Fock-Schule",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:256522b7-945e-40f4-9d2f-bd81d44bf491": {
+   "id": "immowelt:256522b7-945e-40f4-9d2f-bd81d44bf491",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/256522b7-945e-40f4-9d2f-bd81d44bf491",
+   "typ": "kauf",
+   "art": null,
+   "preis": 735000.0,
+   "flaeche": 110.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22587",
+   "stadtteil_text": "Blankenese",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.56338,
+   "lon": 9.79905,
+   "lage": "plz",
+   "stadtteil": "Blankenese",
+   "bahn": {
+    "name": "Blankenese",
+    "linien": [
+     "S1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Gorch-Fock-Schule",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400343238": {
+   "id": "immoscout24:400343238",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400343238",
+   "typ": "kauf",
+   "art": "Maisonette",
+   "preis": 895000.0,
+   "flaeche": 165.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Blankenese",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.5575,
+   "lon": 9.80306,
+   "lage": "stadtteil",
+   "stadtteil": "Blankenese",
+   "bahn": {
+    "name": "Blankenese",
+    "linien": [
+     "S1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Bugenhagen-Schule im Hessepark (Grundschule)",
+    "min": 10,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400342940": {
+   "id": "immoscout24:400342940",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400342940",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 345000.0,
+   "flaeche": 108.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Eißendorf",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.45079,
+   "lon": 9.95969,
+   "lage": "stadtteil",
+   "stadtteil": "Eißendorf",
+   "bahn": {
+    "name": "Heimfeld (TU Hamburg)",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 27
+   },
+   "schule": {
+    "name": "Schule Dempwolffstraße",
+    "min": 16,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:f538528f-fc8f-499f-8d48-359db6b5e5cf": {
+   "id": "immowelt:f538528f-fc8f-499f-8d48-359db6b5e5cf",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/f538528f-fc8f-499f-8d48-359db6b5e5cf",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 759000.0,
+   "flaeche": 83.25,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22391",
+   "stadtteil_text": "Poppenbüttel",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.64131,
+   "lon": 10.08033,
+   "lage": "plz",
+   "stadtteil": "Poppenbüttel",
+   "bahn": {
+    "name": "Wellingsbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 3
+   },
+   "schule": {
+    "name": "Schule Strenge",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:20094472-b7bc-4590-88bd-21fbdff44cd8": {
+   "id": "immowelt:20094472-b7bc-4590-88bd-21fbdff44cd8",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/20094472-b7bc-4590-88bd-21fbdff44cd8",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 349000.0,
+   "flaeche": 87.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22455",
+   "stadtteil_text": "Niendorf",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.64077,
+   "lon": 9.9514,
+   "lage": "plz",
+   "stadtteil": "Niendorf",
+   "bahn": {
+    "name": "Niendorf Nord",
+    "linien": [
+     "U2"
+    ],
+    "min": 1
+   },
+   "schule": {
+    "name": "Schule Moorflagen",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:0672e06d-aab8-4350-a49c-436ca009c79d": {
+   "id": "immowelt:0672e06d-aab8-4350-a49c-436ca009c79d",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/0672e06d-aab8-4350-a49c-436ca009c79d",
+   "typ": "kauf",
+   "art": null,
+   "preis": 875000.0,
+   "flaeche": 84.4,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22301",
+   "stadtteil_text": "Winterhude",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.58362,
+   "lon": 10.00573,
+   "lage": "plz",
+   "stadtteil": "Winterhude",
+   "bahn": {
+    "name": "Sierichstraße",
+    "linien": [
+     "U3"
+    ],
+    "min": 13
+   },
+   "schule": {
+    "name": "Goldbek-Schule",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:bc66bac0-6fb3-4484-b402-a39953e89198": {
+   "id": "immowelt:bc66bac0-6fb3-4484-b402-a39953e89198",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/bc66bac0-6fb3-4484-b402-a39953e89198",
+   "typ": "miete",
+   "art": "Maisonette",
+   "preis": 2300.0,
+   "flaeche": 138.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "20249",
+   "stadtteil_text": "Eppendorf",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.58826,
+   "lon": 9.98905,
+   "lage": "plz",
+   "stadtteil": "Eppendorf",
+   "bahn": {
+    "name": "Kellinghusenstraße",
+    "linien": [
+     "U1",
+     "U3"
+    ],
+    "min": 2
+   },
+   "schule": {
+    "name": "Schule Knauerstraße",
+    "min": 4,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:232e726f-697c-4031-b0f1-4db5d697ec7e": {
+   "id": "immowelt:232e726f-697c-4031-b0f1-4db5d697ec7e",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/232e726f-697c-4031-b0f1-4db5d697ec7e",
+   "typ": "miete",
+   "art": "Maisonette",
+   "preis": 2200.0,
+   "flaeche": 125.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22607",
+   "stadtteil_text": "Bahrenfeld",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.56867,
+   "lon": 9.87995,
+   "lage": "plz",
+   "stadtteil": "Bahrenfeld",
+   "bahn": {
+    "name": "Othmarschen",
+    "linien": [
+     "S1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Schule Windmühlenweg",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:161169093": {
+   "id": "immoscout24:161169093",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/161169093",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2350.0,
+   "flaeche": 84.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Ottensen",
+   "strasse": "Lilly-Giordano-Stieg 11a",
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.55927,
+   "lon": 9.9179,
+   "lage": "adresse",
+   "stadtteil": "Ottensen",
+   "bahn": {
+    "name": "Bahrenfeld",
+    "linien": [
+     "S1"
+    ],
+    "min": 7
+   },
+   "schule": {
+    "name": "Max-Brauer-Schule",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "laerm": 0,
+   "aktiv": true
+  },
+  "immoscout24:400347063": {
+   "id": "immoscout24:400347063",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400347063",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2327.0,
+   "flaeche": 200.0,
+   "zimmer": 4.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Nienstedten",
+   "strasse": null,
+   "erstmals": "2026-12-21",
+   "zuletzt": "2026-12-21",
+   "lat": 53.55242,
+   "lon": 9.84435,
+   "lage": "stadtteil",
+   "stadtteil": "Nienstedten",
+   "bahn": {
+    "name": "Hochkamp",
+    "linien": [
+     "S1"
+    ],
+    "min": 17
+   },
+   "schule": {
+    "name": "Schule Schulkamp",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -139763,6 +140951,22 @@
   "Kirchwerder Elbdeich 2,  Hamburg": [
    53.3988841,
    10.1824392
+  ],
+  "Poppenbütteler Weg 64,  Hamburg": [
+   53.6463536,
+   10.0504908
+  ],
+  "Eichenknick 13,  Hamburg": [
+   53.6516865,
+   10.0085948
+  ],
+  "Kaskadenpark 6,  Hamburg": [
+   53.5806471,
+   10.1331845
+  ],
+  "Lilly-Giordano-Stieg 11a,  Hamburg": [
+   53.5592673,
+   9.9179038
   ]
  },
  "verworfen": {
@@ -141178,7 +142382,7 @@
   },
   "immowelt:2649r1a5map9": {
    "grund": "außerhalb der Suchgebiete",
-   "tag": "2026-12-15",
+   "tag": "2026-12-21",
    "url": "https://www.immowelt.de/expose/2649r1a5map9"
   },
   "immowelt:69d9daa5-edbb-4670-85c5-999783fa0490": {
@@ -141238,12 +142442,12 @@
   },
   "immowelt:c19bc84f-e07d-4337-a595-e417e505c608": {
    "grund": "Tauschwohnung",
-   "tag": "2026-11-26",
+   "tag": "2026-12-21",
    "url": "https://www.immowelt.de/expose/c19bc84f-e07d-4337-a595-e417e505c608"
   },
   "immowelt:62096aa7-f1dc-4ab7-806c-55636a45de18": {
    "grund": "Tauschwohnung",
-   "tag": "2026-11-26",
+   "tag": "2026-12-21",
    "url": "https://www.immowelt.de/expose/62096aa7-f1dc-4ab7-806c-55636a45de18"
   },
   "immowelt:261unybhyylr": {
@@ -141253,7 +142457,7 @@
   },
   "immowelt:00ea26e9-9aec-425f-a571-2130f2391c29": {
    "grund": "Katalog-Neubau",
-   "tag": "2026-11-26",
+   "tag": "2026-12-21",
    "url": "https://www.immowelt.de/expose/00ea26e9-9aec-425f-a571-2130f2391c29"
   },
   "immoscout24:173060526": {
@@ -142433,7 +143637,7 @@
   },
   "immoscout24:400165803": {
    "grund": "Mehrfamilienhaus",
-   "tag": "2026-12-17",
+   "tag": "2026-12-21",
    "url": "https://www.immobilienscout24.de/expose/400165803"
   },
   "immowelt:26xlzphdrgcy": {
@@ -142655,9 +143859,54 @@
    "grund": "Katalog-Neubau",
    "tag": "2026-12-20",
    "url": "https://www.immobilienscout24.de/expose/400307325"
+  },
+  "immoscout24:400328855": {
+   "grund": "Versteigerung",
+   "tag": "2026-12-21",
+   "url": "https://www.immobilienscout24.de/expose/400328855"
+  },
+  "immoscout24:400327288": {
+   "grund": "Versteigerung",
+   "tag": "2026-12-21",
+   "url": "https://www.immobilienscout24.de/expose/400327288"
+  },
+  "immoscout24:400327110": {
+   "grund": "Versteigerung",
+   "tag": "2026-12-21",
+   "url": "https://www.immobilienscout24.de/expose/400327110"
+  },
+  "immoscout24:400326555": {
+   "grund": "Versteigerung",
+   "tag": "2026-12-21",
+   "url": "https://www.immobilienscout24.de/expose/400326555"
+  },
+  "immoscout24:400326904": {
+   "grund": "Versteigerung",
+   "tag": "2026-12-21",
+   "url": "https://www.immobilienscout24.de/expose/400326904"
+  },
+  "immoscout24:400325995": {
+   "grund": "Versteigerung",
+   "tag": "2026-12-21",
+   "url": "https://www.immobilienscout24.de/expose/400325995"
+  },
+  "immoscout24:400327638": {
+   "grund": "Versteigerung",
+   "tag": "2026-12-21",
+   "url": "https://www.immobilienscout24.de/expose/400327638"
+  },
+  "immoscout24:400336470": {
+   "grund": "Versteigerung",
+   "tag": "2026-12-21",
+   "url": "https://www.immobilienscout24.de/expose/400336470"
+  },
+  "immowelt:72072516-01cd-4853-b963-08d15488916d": {
+   "grund": "Tauschwohnung",
+   "tag": "2026-12-21",
+   "url": "https://www.immowelt.de/expose/72072516-01cd-4853-b963-08d15488916d"
   }
  },
- "aktualisiert": "2026-12-20T19:59+00:00",
+ "aktualisiert": "2026-12-21T12:54+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -150302,369 +151551,191 @@
      "hoch": 0
     }
    }
+  },
+  "2026-12-21": {
+   "scheideweg": {
+    "miete": {
+     "aktiv": 20,
+     "qm": 17.59,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 32,
+     "qm": 9052.14,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "eimsbuettel": {
+    "miete": {
+     "aktiv": 70,
+     "qm": 17.24,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 86,
+     "qm": 7794.09,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "alster": {
+    "miete": {
+     "aktiv": 63,
+     "qm": 19.05,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 70,
+     "qm": 9129.03,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "hamburg": {
+    "miete": {
+     "aktiv": 829,
+     "qm": 16.03,
+     "neu": 10,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 1655,
+     "qm": 5286.14,
+     "neu": 15,
+     "weg": 0,
+     "runter": 1,
+     "hoch": 0
+    }
+   },
+   "w_kern": {
+    "miete": {
+     "aktiv": 64,
+     "qm": 13.01,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 72,
+     "qm": 4634.43,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_familie": {
+    "miete": {
+     "aktiv": 60,
+     "qm": 13.1,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 94,
+     "qm": 3916.67,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_alle": {
+    "miete": {
+     "aktiv": 160,
+     "qm": 12.92,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 197,
+     "qm": 3785.71,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_kern": {
+    "miete": {
+     "aktiv": 32,
+     "qm": 11.74,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 59,
+     "qm": 5101.71,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_gruen": {
+    "miete": {
+     "aktiv": 21,
+     "qm": 11.25,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 46,
+     "qm": 4693.45,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_alle": {
+    "miete": {
+     "aktiv": 86,
+     "qm": 11.73,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 180,
+     "qm": 4118.75,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   }
   }
  },
  "mails": {
-  "2eb6676f6c0766b5": [
-   "2026-11-20",
-   2,
-   2
-  ],
-  "19ce89b7e186f6a8": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "7459f7705c139988": [
-   "2026-11-20",
-   0,
-   2
-  ],
-  "a29fd8c2b5024006": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "3a01c649d0d5e447": [
-   "2026-11-20",
-   0,
-   2
-  ],
-  "9e7c35600ed03abf": [
-   "2026-11-20",
-   0,
-   2
-  ],
-  "df0cd13da4dea93a": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "5f484622af59c35e": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "42597f6960701063": [
-   "2026-11-20",
-   2,
-   2
-  ],
-  "712388061a8efc64": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "3a2b194a58f107e3": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "f100422ef2416bf7": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "76f2a0dcd36ef595": [
-   "2026-11-20",
-   0,
-   2
-  ],
-  "34cb5ac6d7d39958": [
-   "2026-11-20",
-   0,
-   2
-  ],
-  "5b185ecab3a9d793": [
-   "2026-11-20",
-   2,
-   2
-  ],
-  "4b6e92a95a6dd76a": [
-   "2026-11-20",
-   0,
-   2
-  ],
-  "d7c5f0f115f2c157": [
-   "2026-11-20",
-   0,
-   2
-  ],
-  "efe46297f7404cb7": [
-   "2026-11-20",
-   2,
-   2
-  ],
-  "1d1477801c6dcd99": [
-   "2026-11-20",
-   8,
-   2
-  ],
-  "3a509c1c9ae343cf": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "569528f359cf32e9": [
-   "2026-11-20",
-   2,
-   2
-  ],
-  "8f1e0b9759e86944": [
-   "2026-11-20",
-   6,
-   2
-  ],
-  "53b15a3c295e46f1": [
-   "2026-11-20",
-   0,
-   2
-  ],
-  "8dc9a8c982935fce": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "12cda79666d71782": [
-   "2026-11-20",
-   2,
-   2
-  ],
-  "0f85087e0191f9bd": [
-   "2026-11-20",
-   2,
-   2
-  ],
-  "440b0155fb6d9b0f": [
-   "2026-11-20",
-   3,
-   2
-  ],
-  "bd0df85d6845d567": [
-   "2026-11-20",
-   0,
-   2
-  ],
-  "0913e6daf0ff1f5e": [
-   "2026-11-20",
-   0,
-   2
-  ],
-  "1c177bd7272a728c": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "a2db15b6b6b9c5c7": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "328c7c7ada33ff92": [
-   "2026-11-20",
-   0,
-   2
-  ],
-  "55c905f2931b4df5": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "03ce2e97c0268c77": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "78032c35902ea5b3": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "ab849ef20daec377": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "2035235aa3f53845": [
-   "2026-11-20",
-   2,
-   2
-  ],
-  "0722b674a3d749b6": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "bb6eb838ebc2b4dc": [
-   "2026-11-20",
-   2,
-   2
-  ],
-  "ef3bee6f645b3618": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "a9094d105192d405": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "97dbef8cb6b306e5": [
-   "2026-11-20",
-   6,
-   2
-  ],
-  "9a3a2e442993036b": [
-   "2026-11-20",
-   2,
-   2
-  ],
-  "7da8df994daf2db0": [
-   "2026-11-20",
-   2,
-   2
-  ],
-  "5412a1b3d37e2888": [
-   "2026-11-20",
-   0,
-   2
-  ],
-  "00223d7bc284d632": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "7ab8b5a9a9c53a0d": [
-   "2026-11-20",
-   5,
-   2
-  ],
-  "63c8e0cf79982b52": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "7b84bc0454f48fd0": [
-   "2026-11-20",
-   4,
-   2
-  ],
-  "fee082b5e660689a": [
-   "2026-11-20",
-   6,
-   2
-  ],
-  "ac2dd30f5a0fc75d": [
-   "2026-11-20",
-   0,
-   2
-  ],
-  "10e2e3fd721171bd": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "c3d35d66bbd5afdd": [
-   "2026-11-20",
-   5,
-   2
-  ],
-  "dacb077a891b3e42": [
-   "2026-11-20",
-   4,
-   2
-  ],
-  "04e836282674b3f8": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "78ffee4b7168e315": [
-   "2026-11-20",
-   2,
-   2
-  ],
-  "b92fafe22e173f50": [
-   "2026-11-20",
-   2,
-   2
-  ],
-  "166a7c927d9a13b0": [
-   "2026-11-20",
-   2,
-   2
-  ],
-  "a1580839f1414c55": [
-   "2026-11-20",
-   0,
-   2
-  ],
-  "ff6ab0c19e1c02ba": [
-   "2026-11-20",
-   2,
-   2
-  ],
-  "211c1eee5bcf0bca": [
-   "2026-11-20",
-   2,
-   2
-  ],
-  "c9432677b603ade5": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "dc14703b19cfd046": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "e5eadd8a767332bf": [
-   "2026-11-20",
-   3,
-   2
-  ],
-  "d6c3b82a80a97ddc": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "b0e1050681ab1dbe": [
-   "2026-11-20",
-   2,
-   2
-  ],
-  "e27555438ea4f147": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "8022a845678bb894": [
-   "2026-11-20",
-   2,
-   2
-  ],
-  "e0ac28ce09262b47": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "69affb355099cecb": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "63666b6205f8c2dc": [
-   "2026-11-20",
-   1,
-   2
-  ],
-  "32bb447a3c7083c5": [
-   "2026-11-20",
-   1,
-   2
-  ],
   "9b3f747f1245b968": [
    "2026-11-21",
    1,
@@ -159724,7 +160795,227 @@
    "2026-12-20",
    1,
    2
+  ],
+  "78673d449566eb8e": [
+   "2026-12-21",
+   0,
+   2
+  ],
+  "74040165973beed4": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "6b89937da7d46d71": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "367a5476fa5f648c": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "c14f9b5ca3268206": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "b681c29af8c6c3b5": [
+   "2026-12-21",
+   0,
+   2
+  ],
+  "962b4bb06eaf79d5": [
+   "2026-12-21",
+   2,
+   2
+  ],
+  "4f59378539d8d3df": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "a680369e74aa96d2": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "e96d5b30047f6bf2": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "f9771b22132e5c6e": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "7c06f6ab8ff2d71d": [
+   "2026-12-21",
+   2,
+   2
+  ],
+  "bf264ebd23e7ddd8": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "5d6e31251cbf5ae2": [
+   "2026-12-21",
+   0,
+   2
+  ],
+  "157af883dcb9a9dd": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "a7d68433a5553429": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "db6908f62dd3b596": [
+   "2026-12-21",
+   5,
+   2
+  ],
+  "8101f378fccc4312": [
+   "2026-12-21",
+   0,
+   2
+  ],
+  "375a7d5638e8a9f5": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "c7a6606c33fa26df": [
+   "2026-12-21",
+   0,
+   2
+  ],
+  "9b8b56566c54d873": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "bc38871dfc02276b": [
+   "2026-12-21",
+   0,
+   2
+  ],
+  "0b268571bae60d39": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "7039d3c83d1a23f7": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "ecc1195e79c00eb2": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "73a23b37f654e799": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "bb9658258b209af7": [
+   "2026-12-21",
+   2,
+   2
+  ],
+  "0b36c8e03b12b465": [
+   "2026-12-21",
+   0,
+   2
+  ],
+  "a0562ad7cc87603b": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "513e0059409b7e19": [
+   "2026-12-21",
+   2,
+   2
+  ],
+  "1e6e7e43f9caa7d6": [
+   "2026-12-21",
+   2,
+   2
+  ],
+  "5eaa965473a79392": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "075f96763827e13a": [
+   "2026-12-21",
+   2,
+   2
+  ],
+  "3d50d995cd838fcc": [
+   "2026-12-21",
+   1,
+   2
+  ],
+  "30f0a1fa244e2cb3": [
+   "2026-12-21",
+   2,
+   2
+  ],
+  "93aca4bd6b2b1999": [
+   "2026-12-21",
+   0,
+   2
+  ],
+  "e5cebe993d869981": [
+   "2026-12-21",
+   0,
+   2
+  ],
+  "90fbb46a254fc3b3": [
+   "2026-12-21",
+   3,
+   2
+  ],
+  "650bb5d232ed6049": [
+   "2026-12-21",
+   2,
+   2
+  ],
+  "56a0e8c14160e451": [
+   "2026-12-21",
+   3,
+   2
+  ],
+  "e405297a05753ce2": [
+   "2026-12-21",
+   0,
+   2
+  ],
+  "3ffe34484d95046d": [
+   "2026-12-21",
+   2,
+   2
+  ],
+  "c9acf21d7baf60d0": [
+   "2026-12-21",
+   2,
+   2
+  ],
+  "5227ac4b15ea22e7": [
+   "2026-12-21",
+   0,
+   2
   ]
  },
- "letzte_mail": "2026-12-20T19:59+00:00"
+ "letzte_mail": "2026-12-21T12:53+00:00"
 }
