@@ -139743,6 +139743,96 @@
    },
    "laerm": 65,
    "aktiv": true
+  },
+  "immoscout24:400370400": {
+   "id": "immoscout24:400370400",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400370400",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 997.0,
+   "flaeche": 90.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Alsterdorf",
+   "strasse": null,
+   "erstmals": "2026-12-22",
+   "zuletzt": "2026-12-22",
+   "lat": 53.61054,
+   "lon": 10.00389,
+   "lage": "stadtteil",
+   "stadtteil": "Alsterdorf",
+   "bahn": {
+    "name": "Alsterdorf",
+    "linien": [
+     "U1"
+    ],
+    "min": 11
+   },
+   "schule": {
+    "name": "Carl-Cohn-Schule",
+    "min": 19,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:167671306": {
+   "id": "immoscout24:167671306",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/167671306",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2100.0,
+   "flaeche": 105.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "HafenCity",
+   "strasse": "Versmannstraße 74",
+   "erstmals": "2026-12-22",
+   "zuletzt": "2026-12-22",
+   "lat": 53.53873,
+   "lon": 10.01751,
+   "lage": "adresse",
+   "stadtteil": "HafenCity",
+   "bahn": {
+    "name": "Elbbrücken",
+    "linien": [
+     "S3",
+     "S5",
+     "U4"
+    ],
+    "min": 9
+   },
+   "schule": {
+    "name": "Grundschule Am Baakenhafen",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -142457,6 +142547,10 @@
   "Bremer Reihe 23,  Hamburg": [
    53.5541576,
    10.0108737
+  ],
+  "Versmannstraße 74,  Hamburg": [
+   53.5387323,
+   10.017509
   ]
  },
  "verworfen": {
@@ -145401,7 +145495,7 @@
    "url": "https://www.immowelt.de/expose/b9a08680-7c46-4c9c-9e06-baa9ce387a31"
   }
  },
- "aktualisiert": "2026-12-21T21:39+00:00",
+ "aktualisiert": "2026-12-22T03:20+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -153228,324 +153322,191 @@
      "hoch": 0
     }
    }
+  },
+  "2026-12-22": {
+   "scheideweg": {
+    "miete": {
+     "aktiv": 20,
+     "qm": 17.59,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 33,
+     "qm": 9045.45,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "eimsbuettel": {
+    "miete": {
+     "aktiv": 71,
+     "qm": 17.24,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 88,
+     "qm": 7773.26,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "alster": {
+    "miete": {
+     "aktiv": 64,
+     "qm": 19.15,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 72,
+     "qm": 9117.15,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "hamburg": {
+    "miete": {
+     "aktiv": 844,
+     "qm": 16.03,
+     "neu": 2,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 1673,
+     "qm": 5288.46,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_kern": {
+    "miete": {
+     "aktiv": 65,
+     "qm": 13.02,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 72,
+     "qm": 4634.43,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_familie": {
+    "miete": {
+     "aktiv": 60,
+     "qm": 13.1,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 95,
+     "qm": 3785.71,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_alle": {
+    "miete": {
+     "aktiv": 161,
+     "qm": 12.92,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 198,
+     "qm": 3783.26,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_kern": {
+    "miete": {
+     "aktiv": 32,
+     "qm": 11.74,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 59,
+     "qm": 5101.71,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_gruen": {
+    "miete": {
+     "aktiv": 21,
+     "qm": 11.25,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 46,
+     "qm": 4693.45,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_alle": {
+    "miete": {
+     "aktiv": 86,
+     "qm": 11.73,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 180,
+     "qm": 4118.75,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   }
   }
  },
  "mails": {
-  "9b3f747f1245b968": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "71f733b009d5541d": [
-   "2026-11-21",
-   3,
-   2
-  ],
-  "91fb60fc1759260c": [
-   "2026-11-21",
-   9,
-   2
-  ],
-  "85050ba0ab4164a3": [
-   "2026-11-21",
-   6,
-   2
-  ],
-  "48aeff6a7d13c578": [
-   "2026-11-21",
-   0,
-   2
-  ],
-  "a471c4282b44443b": [
-   "2026-11-21",
-   2,
-   2
-  ],
-  "712b38db77f95fe3": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "50ae644c8aa35860": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "f3d10950fa11452d": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "e457a36d3915a755": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "6428e0a7f28dbdcd": [
-   "2026-11-21",
-   0,
-   2
-  ],
-  "92d9ba3dfa47a18d": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "948cdea8ff692912": [
-   "2026-11-21",
-   0,
-   2
-  ],
-  "a607f456635a3320": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "6b7b3c56e81364c8": [
-   "2026-11-21",
-   0,
-   2
-  ],
-  "5e2eefefbb55d858": [
-   "2026-11-21",
-   0,
-   2
-  ],
-  "61d8c1fd1a1996c9": [
-   "2026-11-21",
-   0,
-   2
-  ],
-  "91e92101b0f55ebc": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "f35afd578de5e519": [
-   "2026-11-21",
-   2,
-   2
-  ],
-  "ba03d8a42f2ee53d": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "67d088e064af5b9b": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "23e3133891cb31b7": [
-   "2026-11-21",
-   0,
-   2
-  ],
-  "c36576c6920a889c": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "27c54aa45bc52581": [
-   "2026-11-21",
-   0,
-   2
-  ],
-  "d27aea9c110c2340": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "9bc48bee11d348e1": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "b2bf62aa825a4f24": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "edc13c3e6c4022c0": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "da31071027635327": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "c0d1c6d34550c476": [
-   "2026-11-21",
-   0,
-   2
-  ],
-  "746dbbaabdebe787": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "2d50cae1437d0ee7": [
-   "2026-11-21",
-   0,
-   2
-  ],
-  "c5a63b1aee78ec56": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "3de59f28f75e122a": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "f673e897bdabdec5": [
-   "2026-11-21",
-   2,
-   2
-  ],
-  "f55b343a58fc4b75": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "0e300115dea7bf68": [
-   "2026-11-21",
-   3,
-   2
-  ],
-  "db0b09c45596ebce": [
-   "2026-11-21",
-   0,
-   2
-  ],
-  "07e3dd638707c237": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "7e6b90e6a055c3b4": [
-   "2026-11-21",
-   0,
-   2
-  ],
-  "e4cb9a8aa3707be4": [
-   "2026-11-21",
-   2,
-   2
-  ],
-  "029c57c7d026b162": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "ccceb86e0ece46b0": [
-   "2026-11-21",
-   0,
-   2
-  ],
-  "563549366ded6317": [
-   "2026-11-21",
-   2,
-   2
-  ],
-  "1189426034fdf1bc": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "9afa38b65ae5ba17": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "e78ce8836ca0f842": [
-   "2026-11-21",
-   2,
-   2
-  ],
-  "4cfaf079154623d6": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "33456a5e5613bde5": [
-   "2026-11-21",
-   2,
-   2
-  ],
-  "0e997d601a30d1c1": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "f51b81d82f87fa96": [
-   "2026-11-21",
-   0,
-   2
-  ],
-  "535f5d694836d47a": [
-   "2026-11-21",
-   0,
-   2
-  ],
-  "31dc96ce90db22b8": [
-   "2026-11-21",
-   0,
-   2
-  ],
-  "e6be58b3684d8a5f": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "9b0062202325fbbe": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "37478a485d55f85f": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "c03f6c540fafeae5": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "4a28e1e7bc62b906": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "dd2e229529045b7b": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "4c8c8dce16162f61": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "c09e5819ad19edf7": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "99695565ea97a83c": [
-   "2026-11-21",
-   1,
-   2
-  ],
-  "209ba0b24ad6e800": [
-   "2026-11-21",
-   0,
-   2
-  ],
   "41c812fe0aa49fa8": [
    "2026-11-22",
    1,
@@ -162645,7 +162606,17 @@
    "2026-12-21",
    1,
    2
+  ],
+  "695deeed0af30644": [
+   "2026-12-22",
+   1,
+   2
+  ],
+  "848b39c759a789a5": [
+   "2026-12-22",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-21T21:39+00:00"
+ "letzte_mail": "2026-12-22T03:19+00:00"
 }
