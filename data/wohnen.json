@@ -144305,6 +144305,226 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400443673": {
+   "id": "immoscout24:400443673",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400443673",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2450.0,
+   "flaeche": 144.29,
+   "zimmer": 4.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Othmarschen",
+   "strasse": "Parkstraße 17",
+   "erstmals": "2026-12-24",
+   "zuletzt": "2026-12-24",
+   "lat": 53.55481,
+   "lon": 9.88092,
+   "lage": "adresse",
+   "stadtteil": "Othmarschen",
+   "bahn": {
+    "name": "Othmarschen",
+    "linien": [
+     "S1"
+    ],
+    "min": 9
+   },
+   "schule": {
+    "name": "Schule Klein Flottbeker Weg",
+    "min": 4,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400468648": {
+   "id": "immoscout24:400468648",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400468648",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1330.0,
+   "flaeche": 100.0,
+   "zimmer": 4.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Barmbek-Süd",
+   "strasse": null,
+   "erstmals": "2026-12-24",
+   "zuletzt": "2026-12-24",
+   "lat": 53.57989,
+   "lon": 10.04325,
+   "lage": "stadtteil",
+   "stadtteil": "Barmbek-Süd",
+   "bahn": {
+    "name": "Dehnhaide",
+    "linien": [
+     "U3"
+    ],
+    "min": 3
+   },
+   "schule": {
+    "name": "Adolph-Schönfelder-Schule",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400470227": {
+   "id": "immoscout24:400470227",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400470227",
+   "typ": "miete",
+   "art": "Haus",
+   "preis": 2400.0,
+   "flaeche": 155.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Volksdorf",
+   "strasse": "Rögenfeld 8c",
+   "erstmals": "2026-12-24",
+   "zuletzt": "2026-12-24",
+   "lat": 53.65436,
+   "lon": 10.1496,
+   "lage": "adresse",
+   "stadtteil": "Volksdorf",
+   "bahn": {
+    "name": "Volksdorf",
+    "linien": [
+     "U1"
+    ],
+    "min": 16
+   },
+   "schule": {
+    "name": "Schule An den Teichwiesen",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400459048": {
+   "id": "immoscout24:400459048",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400459048",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 898.0,
+   "flaeche": 91.68,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Sanderau",
+   "strasse": "Am Exerzierplatz -",
+   "erstmals": "2026-12-24",
+   "zuletzt": "2026-12-24",
+   "lat": 49.78607,
+   "lon": 9.93464,
+   "lage": "strasse",
+   "stadtteil": "Sanderau",
+   "bahn": {
+    "name": "Sanderring",
+    "linien": [
+     "Straba"
+    ],
+    "min": 4
+   },
+   "schule": {
+    "name": "Grundschule Stadtmitte",
+    "min": 12,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400471160": {
+   "id": "immoscout24:400471160",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400471160",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 589000.0,
+   "flaeche": 194.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Heuchelhof",
+   "strasse": null,
+   "erstmals": "2026-12-24",
+   "zuletzt": "2026-12-24",
+   "lat": 49.73659,
+   "lon": 9.95127,
+   "lage": "stadtteil",
+   "stadtteil": "Heuchelhof",
+   "bahn": {
+    "name": "Athener Ring",
+    "linien": [
+     "Straba"
+    ],
+    "min": 7
+   },
+   "schule": {
+    "name": "Grund- und Mittelschule",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -147071,6 +147291,18 @@
   "Schädlerstrasse 24,  Hamburg": [
    53.5731136,
    10.0755209
+  ],
+  "Parkstraße 17,  Hamburg": [
+   53.554812,
+   9.8809208
+  ],
+  "Rögenfeld 8c,  Hamburg": [
+   53.654361,
+   10.1496024
+  ],
+  "Am Exerzierplatz -,  Würzburg": [
+   49.7860724,
+   9.9346435
   ]
  },
  "verworfen": {
@@ -150163,9 +150395,14 @@
    "grund": "Katalog-Neubau",
    "tag": "2026-12-23",
    "url": "https://www.immobilienscout24.de/expose/400464710"
+  },
+  "immowelt:afb84301-2d44-4225-8e68-308f6359fb56": {
+   "grund": "Tauschwohnung",
+   "tag": "2026-12-24",
+   "url": "https://www.immowelt.de/expose/afb84301-2d44-4225-8e68-308f6359fb56"
   }
  },
- "aktualisiert": "2026-12-23T19:21+00:00",
+ "aktualisiert": "2026-12-23T23:53+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -158356,224 +158593,191 @@
      "hoch": 0
     }
    }
+  },
+  "2026-12-24": {
+   "scheideweg": {
+    "miete": {
+     "aktiv": 20,
+     "qm": 17.59,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 34,
+     "qm": 8964.69,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "eimsbuettel": {
+    "miete": {
+     "aktiv": 71,
+     "qm": 17.24,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 89,
+     "qm": 7713.18,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "alster": {
+    "miete": {
+     "aktiv": 65,
+     "qm": 19.05,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 72,
+     "qm": 9117.15,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "hamburg": {
+    "miete": {
+     "aktiv": 874,
+     "qm": 16.06,
+     "neu": 3,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 1740,
+     "qm": 5267.17,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_kern": {
+    "miete": {
+     "aktiv": 67,
+     "qm": 13.0,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 72,
+     "qm": 4634.43,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_familie": {
+    "miete": {
+     "aktiv": 61,
+     "qm": 13.06,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 96,
+     "qm": 3768.8,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_alle": {
+    "miete": {
+     "aktiv": 163,
+     "qm": 12.92,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 202,
+     "qm": 3778.91,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_kern": {
+    "miete": {
+     "aktiv": 33,
+     "qm": 11.77,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 59,
+     "qm": 5101.71,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_gruen": {
+    "miete": {
+     "aktiv": 22,
+     "qm": 11.84,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 47,
+     "qm": 4817.86,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_alle": {
+    "miete": {
+     "aktiv": 88,
+     "qm": 11.75,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 182,
+     "qm": 4118.75,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   }
   }
  },
  "mails": {
-  "cfd1306fb68eb61a": [
-   "2026-11-23",
-   1,
-   2
-  ],
-  "38761dd6f3af6fed": [
-   "2026-11-23",
-   1,
-   2
-  ],
-  "dda89dacfffcb327": [
-   "2026-11-23",
-   1,
-   2
-  ],
-  "e37b68c89ac5b14a": [
-   "2026-11-23",
-   0,
-   2
-  ],
-  "5337e4f5f286f921": [
-   "2026-11-23",
-   0,
-   2
-  ],
-  "eeab5b7d88e2562f": [
-   "2026-11-23",
-   2,
-   2
-  ],
-  "943b47ee858eceae": [
-   "2026-11-23",
-   0,
-   2
-  ],
-  "a793747d332bdefc": [
-   "2026-11-23",
-   1,
-   2
-  ],
-  "45b19b89b486cd72": [
-   "2026-11-23",
-   1,
-   2
-  ],
-  "16b501f033392c08": [
-   "2026-11-23",
-   0,
-   2
-  ],
-  "bf027e582d296c46": [
-   "2026-11-23",
-   1,
-   2
-  ],
-  "e437c67e8b37c1c2": [
-   "2026-11-23",
-   0,
-   2
-  ],
-  "2bbe31ad0bdab8d4": [
-   "2026-11-23",
-   0,
-   2
-  ],
-  "1ae04352319e2b3b": [
-   "2026-11-23",
-   2,
-   2
-  ],
-  "bec6153901786cb9": [
-   "2026-11-23",
-   1,
-   2
-  ],
-  "cfc2a94d31b989a4": [
-   "2026-11-23",
-   1,
-   2
-  ],
-  "f4c8f4fa4a6fd05e": [
-   "2026-11-23",
-   0,
-   2
-  ],
-  "a55bcf549ed4cecb": [
-   "2026-11-23",
-   1,
-   2
-  ],
-  "4eca11b62e3da605": [
-   "2026-11-23",
-   1,
-   2
-  ],
-  "11ce16c4dfbe80a9": [
-   "2026-11-23",
-   1,
-   2
-  ],
-  "1db831adcafe7ec8": [
-   "2026-11-23",
-   0,
-   2
-  ],
-  "f8efb008dbb6ca3a": [
-   "2026-11-23",
-   9,
-   2
-  ],
-  "8468620a7ff99aaa": [
-   "2026-11-23",
-   2,
-   2
-  ],
-  "3c38db6121bc7920": [
-   "2026-11-23",
-   0,
-   2
-  ],
-  "d8bd76ad54dc3bcc": [
-   "2026-11-23",
-   3,
-   2
-  ],
-  "6bf08dc4522692df": [
-   "2026-11-23",
-   1,
-   2
-  ],
-  "6522cf1d63a66007": [
-   "2026-11-23",
-   0,
-   2
-  ],
-  "59c6490d805e6ca6": [
-   "2026-11-23",
-   2,
-   2
-  ],
-  "8cd5bb728510caeb": [
-   "2026-11-23",
-   2,
-   2
-  ],
-  "14484202e5bf55a8": [
-   "2026-11-23",
-   2,
-   2
-  ],
-  "42a70e4f43197c3d": [
-   "2026-11-23",
-   1,
-   2
-  ],
-  "4f08f2ceed9f14f9": [
-   "2026-11-23",
-   1,
-   2
-  ],
-  "201b42355b08f98a": [
-   "2026-11-23",
-   0,
-   2
-  ],
-  "fc3429479dd74bfd": [
-   "2026-11-23",
-   6,
-   2
-  ],
-  "1e631b4e5ffb0eb4": [
-   "2026-11-23",
-   1,
-   2
-  ],
-  "67ce0b6f3c9d4f53": [
-   "2026-11-23",
-   2,
-   2
-  ],
-  "d6668f6e04d56517": [
-   "2026-11-23",
-   2,
-   2
-  ],
-  "7d1a8e6800c53ae4": [
-   "2026-11-23",
-   1,
-   2
-  ],
-  "78c98ae5828eae10": [
-   "2026-11-23",
-   3,
-   2
-  ],
-  "6318a329654c5912": [
-   "2026-11-23",
-   1,
-   2
-  ],
-  "9dd3bded8e89a153": [
-   "2026-11-23",
-   1,
-   2
-  ],
-  "6267367f0cd5d23c": [
-   "2026-11-23",
-   2,
-   2
-  ],
-  "ddad72c34a3334e1": [
-   "2026-11-23",
-   2,
-   2
-  ],
   "2442f661036ce6cf": [
    "2026-11-24",
    1,
@@ -167748,7 +167952,37 @@
    "2026-12-23",
    1,
    2
+  ],
+  "e31a4beb8be52265": [
+   "2026-12-24",
+   2,
+   2
+  ],
+  "14344c1b5d80ede6": [
+   "2026-12-24",
+   0,
+   2
+  ],
+  "9d591e13fd4888cb": [
+   "2026-12-24",
+   1,
+   2
+  ],
+  "3295758d0cde44bc": [
+   "2026-12-24",
+   1,
+   2
+  ],
+  "2a6d25b83c1d55c5": [
+   "2026-12-24",
+   1,
+   2
+  ],
+  "4990dbbf5061995b": [
+   "2026-12-24",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-23T19:17+00:00"
+ "letzte_mail": "2026-12-23T23:52+00:00"
 }
