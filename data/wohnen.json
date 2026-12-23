@@ -81989,7 +81989,7 @@
    "stadtteil_text": "Lohbrügge",
    "strasse": null,
    "erstmals": "2026-11-28",
-   "zuletzt": "2026-11-28",
+   "zuletzt": "2026-12-23",
    "lat": 53.50246,
    "lon": 10.16004,
    "lage": "plz",
@@ -82393,7 +82393,7 @@
    "stadtteil_text": "Lokstedt",
    "strasse": null,
    "erstmals": "2026-11-28",
-   "zuletzt": "2026-11-28",
+   "zuletzt": "2026-12-23",
    "lat": 53.59667,
    "lon": 9.95855,
    "lage": "plz",
@@ -82486,7 +82486,7 @@
    "stadtteil_text": "Lindleinsmühle",
    "strasse": null,
    "erstmals": "2026-11-28",
-   "zuletzt": "2026-11-28",
+   "zuletzt": "2026-12-23",
    "lat": 49.80965,
    "lon": 9.96524,
    "lage": "stadtteil",
@@ -112525,7 +112525,7 @@
    "stadtteil_text": "Niendorf",
    "strasse": null,
    "erstmals": "2026-12-09",
-   "zuletzt": "2026-12-09",
+   "zuletzt": "2026-12-23",
    "lat": 53.62796,
    "lon": 9.95735,
    "lage": "stadtteil",
@@ -141655,6 +141655,1144 @@
    "erstmals": "2026-12-23",
    "zuletzt": "2026-12-23",
    "aktiv": true
+  },
+  "immoscout24:400430994": {
+   "id": "immoscout24:400430994",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400430994",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 997.0,
+   "flaeche": 99.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Eilbek",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.56681,
+   "lon": 10.0467,
+   "lage": "stadtteil",
+   "stadtteil": "Eilbek",
+   "bahn": {
+    "name": "Ritterstraße",
+    "linien": [
+     "U1"
+    ],
+    "min": 1
+   },
+   "schule": {
+    "name": "Schule Hasselbrook",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400432667": {
+   "id": "immoscout24:400432667",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400432667",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 580000.0,
+   "flaeche": 146.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Tatenberg",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.4936,
+   "lon": 10.0797,
+   "lage": "stadtteil",
+   "stadtteil": "Tatenberg",
+   "bahn": {
+    "name": "Billwerder-Moorfleet",
+    "linien": [
+     "S2",
+     "S7"
+    ],
+    "min": 44
+   },
+   "schule": {
+    "name": "Schule Ochsenwerder",
+    "min": 40,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400434081": {
+   "id": "immoscout24:400434081",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400434081",
+   "typ": "kauf",
+   "art": "Maisonette",
+   "preis": 750000.0,
+   "flaeche": 155.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Sasel",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.6522,
+   "lon": 10.1169,
+   "lage": "stadtteil",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 25
+   },
+   "schule": {
+    "name": "Schule Redder",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:57d258ea-49be-48e2-b843-2966ea859bd9": {
+   "id": "immowelt:57d258ea-49be-48e2-b843-2966ea859bd9",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/57d258ea-49be-48e2-b843-2966ea859bd9",
+   "typ": "kauf",
+   "art": null,
+   "preis": 499000.0,
+   "flaeche": 100.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "21077",
+   "stadtteil_text": "Marmstorf",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.43569,
+   "lon": 9.95064,
+   "lage": "plz",
+   "stadtteil": "Marmstorf",
+   "bahn": {
+    "name": "Harburg Rathaus",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 55
+   },
+   "schule": {
+    "name": "Schule Marmstorf",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:1a1c4339-4a4d-4286-9f9b-94842dc91b90": {
+   "id": "immowelt:1a1c4339-4a4d-4286-9f9b-94842dc91b90",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/1a1c4339-4a4d-4286-9f9b-94842dc91b90",
+   "typ": "kauf",
+   "art": null,
+   "preis": 850000.0,
+   "flaeche": 140.0,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22391",
+   "stadtteil_text": "Wellingsbüttel",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.64131,
+   "lon": 10.08033,
+   "lage": "plz",
+   "stadtteil": "Wellingsbüttel",
+   "bahn": {
+    "name": "Wellingsbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 3
+   },
+   "schule": {
+    "name": "Schule Strenge",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400437725": {
+   "id": "immoscout24:400437725",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400437725",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 885000.0,
+   "flaeche": 177.56,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Hausbruch",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.47162,
+   "lon": 9.88554,
+   "lage": "stadtteil",
+   "stadtteil": "Hausbruch",
+   "bahn": {
+    "name": "Neuwiedenthal",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 9
+   },
+   "schule": {
+    "name": "Grundschule An der Haake",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:5984bd01-77ca-4129-924b-9bf9e13cc8d9": {
+   "id": "immowelt:5984bd01-77ca-4129-924b-9bf9e13cc8d9",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/5984bd01-77ca-4129-924b-9bf9e13cc8d9",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 608500.0,
+   "flaeche": 130.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22397",
+   "stadtteil_text": "Lemsahl-Mellingstedt",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.70391,
+   "lon": 10.12512,
+   "lage": "plz",
+   "stadtteil": "Lemsahl-Mellingstedt",
+   "bahn": {
+    "name": "Ohlstedt",
+    "linien": [
+     "U1"
+    ],
+    "min": 21
+   },
+   "schule": {
+    "name": "Schule am Walde",
+    "min": 17,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:202bf5f6-c4ba-4a62-8bf2-534df8166503": {
+   "id": "immowelt:202bf5f6-c4ba-4a62-8bf2-534df8166503",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/202bf5f6-c4ba-4a62-8bf2-534df8166503",
+   "typ": "kauf",
+   "art": null,
+   "preis": 756375.0,
+   "flaeche": 149.0,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22359",
+   "stadtteil_text": "Volksdorf",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.6531,
+   "lon": 10.16369,
+   "lage": "plz",
+   "stadtteil": "Volksdorf",
+   "bahn": {
+    "name": "Volksdorf",
+    "linien": [
+     "U1"
+    ],
+    "min": 4
+   },
+   "schule": {
+    "name": "Schule Ahrensburger Weg",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:ae4acc65-b173-4525-b20a-9683709ecc58": {
+   "id": "immowelt:ae4acc65-b173-4525-b20a-9683709ecc58",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/ae4acc65-b173-4525-b20a-9683709ecc58",
+   "typ": "kauf",
+   "art": null,
+   "preis": 691150.0,
+   "flaeche": 118.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22359",
+   "stadtteil_text": "Volksdorf",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.6531,
+   "lon": 10.16369,
+   "lage": "plz",
+   "stadtteil": "Volksdorf",
+   "bahn": {
+    "name": "Volksdorf",
+    "linien": [
+     "U1"
+    ],
+    "min": 4
+   },
+   "schule": {
+    "name": "Schule Ahrensburger Weg",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400437733": {
+   "id": "immoscout24:400437733",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400437733",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 785.29,
+   "flaeche": 101.59,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Ohlsdorf",
+   "strasse": "Im Grünen Grunde 17",
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.62445,
+   "lon": 10.03153,
+   "lage": "adresse",
+   "stadtteil": "Ohlsdorf",
+   "bahn": {
+    "name": "Klein Borstel",
+    "linien": [
+     "U1"
+    ],
+    "min": 7
+   },
+   "schule": {
+    "name": "Zukunftsschule Alsterpalais (Grundschule)",
+    "min": 12,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400437882": {
+   "id": "immoscout24:400437882",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400437882",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2290.0,
+   "flaeche": 116.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Sankt Georg",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.55693,
+   "lon": 10.01033,
+   "lage": "stadtteil",
+   "stadtteil": "Sankt Georg",
+   "bahn": {
+    "name": "Hauptbahnhof Nord",
+    "linien": [
+     "U2",
+     "U4"
+    ],
+    "min": 7
+   },
+   "schule": {
+    "name": "Heinrich-Wolgast-Schule",
+    "min": 1,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400437093": {
+   "id": "immoscout24:400437093",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400437093",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1130.0,
+   "flaeche": 95.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Poppenbüttel",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.6564,
+   "lon": 10.0742,
+   "lage": "stadtteil",
+   "stadtteil": "Poppenbüttel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 22
+   },
+   "schule": {
+    "name": "Grundschule Poppenbüttel",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400435424": {
+   "id": "immoscout24:400435424",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400435424",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 997.0,
+   "flaeche": 81.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Sinstorf",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.42526,
+   "lon": 9.97343,
+   "lage": "stadtteil",
+   "stadtteil": "Sinstorf",
+   "bahn": {
+    "name": "Harburg",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 60
+   },
+   "schule": {
+    "name": "Grundschule Sinstorfer Weg",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400439646": {
+   "id": "immoscout24:400439646",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400439646",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 479000.0,
+   "flaeche": 123.03,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Marienthal",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.56513,
+   "lon": 10.08238,
+   "lage": "stadtteil",
+   "stadtteil": "Marienthal",
+   "bahn": {
+    "name": "Horner Rennbahn",
+    "linien": [
+     "U2",
+     "U4"
+    ],
+    "min": 20
+   },
+   "schule": {
+    "name": "Schule Bovestraße",
+    "min": 13,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:39962335-207b-4481-ada6-b5b9da914597": {
+   "id": "immowelt:39962335-207b-4481-ada6-b5b9da914597",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/39962335-207b-4481-ada6-b5b9da914597",
+   "typ": "kauf",
+   "art": null,
+   "preis": 479000.0,
+   "flaeche": 123.03,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22043",
+   "stadtteil_text": "Marienthal",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.56923,
+   "lon": 10.10493,
+   "lage": "plz",
+   "stadtteil": "Marienthal",
+   "bahn": {
+    "name": "Horner Rennbahn",
+    "linien": [
+     "U2",
+     "U4"
+    ],
+    "min": 36
+   },
+   "schule": {
+    "name": "Grundschule Marienthal",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:c2a61338-de95-4a40-bee4-5bf17acf4264": {
+   "id": "immowelt:c2a61338-de95-4a40-bee4-5bf17acf4264",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/c2a61338-de95-4a40-bee4-5bf17acf4264",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 650000.0,
+   "flaeche": 167.67,
+   "zimmer": 9.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22453",
+   "stadtteil_text": "Niendorf",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.61835,
+   "lon": 9.96558,
+   "lage": "plz",
+   "stadtteil": "Niendorf",
+   "bahn": {
+    "name": "Niendorf Markt",
+    "linien": [
+     "U2"
+    ],
+    "min": 15
+   },
+   "schule": {
+    "name": "Schule Burgunderweg",
+    "min": 18,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400443581": {
+   "id": "immoscout24:400443581",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400443581",
+   "typ": "kauf",
+   "art": "Reihenhaus",
+   "preis": 418000.0,
+   "flaeche": 144.62,
+   "zimmer": 5.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Marmstorf",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.43776,
+   "lon": 9.96948,
+   "lage": "stadtteil",
+   "stadtteil": "Marmstorf",
+   "bahn": {
+    "name": "Harburg",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 42
+   },
+   "schule": {
+    "name": "Schule Marmstorf",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400438767": {
+   "id": "immoscout24:400438767",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400438767",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 756375.0,
+   "flaeche": 149.0,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Volksdorf",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.64856,
+   "lon": 10.16475,
+   "lage": "stadtteil",
+   "stadtteil": "Volksdorf",
+   "bahn": {
+    "name": "Volksdorf",
+    "linien": [
+     "U1"
+    ],
+    "min": 5
+   },
+   "schule": {
+    "name": "Schule Ahrensburger Weg",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400438840": {
+   "id": "immoscout24:400438840",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400438840",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 691150.0,
+   "flaeche": 118.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Volksdorf",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.64856,
+   "lon": 10.16475,
+   "lage": "stadtteil",
+   "stadtteil": "Volksdorf",
+   "bahn": {
+    "name": "Volksdorf",
+    "linien": [
+     "U1"
+    ],
+    "min": 5
+   },
+   "schule": {
+    "name": "Schule Ahrensburger Weg",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400396340": {
+   "id": "immoscout24:400396340",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400396340",
+   "typ": "miete",
+   "art": "Penthouse",
+   "preis": 1700.0,
+   "flaeche": 110.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": null,
+   "stadtteil_text": "Neu-Hagen",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "aktiv": true
+  },
+  "immowelt:92c4b432-96ba-47a4-8572-8d77012592a7": {
+   "id": "immowelt:92c4b432-96ba-47a4-8572-8d77012592a7",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/92c4b432-96ba-47a4-8572-8d77012592a7",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 980800.0,
+   "flaeche": 162.0,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22359",
+   "stadtteil_text": "Volksdorf",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.6531,
+   "lon": 10.16369,
+   "lage": "plz",
+   "stadtteil": "Volksdorf",
+   "bahn": {
+    "name": "Volksdorf",
+    "linien": [
+     "U1"
+    ],
+    "min": 4
+   },
+   "schule": {
+    "name": "Schule Ahrensburger Weg",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:a61ad0d5-2ab2-420d-acc5-437ca4e2919c": {
+   "id": "immowelt:a61ad0d5-2ab2-420d-acc5-437ca4e2919c",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/a61ad0d5-2ab2-420d-acc5-437ca4e2919c",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 893.0,
+   "flaeche": 85.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "21079",
+   "stadtteil_text": "Wilstorf",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.44587,
+   "lon": 9.98528,
+   "lage": "stadtteil",
+   "stadtteil": "Wilstorf",
+   "bahn": {
+    "name": "Harburg",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 21
+   },
+   "schule": {
+    "name": "Schule Kapellenweg",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400443730": {
+   "id": "immoscout24:400443730",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400443730",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1900.0,
+   "flaeche": 93.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Hamburg-Altstadt",
+   "strasse": "Katharinenstraße 1",
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.54598,
+   "lon": 9.99111,
+   "lage": "adresse",
+   "stadtteil": "Hamburg-Altstadt",
+   "bahn": {
+    "name": "Rödingsmarkt",
+    "linien": [
+     "U3"
+    ],
+    "min": 6
+   },
+   "schule": {
+    "name": "Katharinenschule in der Hafencity",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400441763": {
+   "id": "immoscout24:400441763",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400441763",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1400.0,
+   "flaeche": 81.0,
+   "zimmer": 3.0,
+   "etage": "EG",
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Neugraben-Fischbek",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.47396,
+   "lon": 9.84265,
+   "lage": "stadtteil",
+   "stadtteil": "Neugraben-Fischbek",
+   "bahn": {
+    "name": "Neugraben",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Grundschule Alte Weiden",
+    "min": 4,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400441489": {
+   "id": "immoscout24:400441489",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400441489",
+   "typ": "kauf",
+   "art": "Penthouse",
+   "preis": 620000.0,
+   "flaeche": 108.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Blankenese",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.5575,
+   "lon": 9.80306,
+   "lage": "stadtteil",
+   "stadtteil": "Blankenese",
+   "bahn": {
+    "name": "Blankenese",
+    "linien": [
+     "S1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Bugenhagen-Schule im Hessepark (Grundschule)",
+    "min": 10,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immowelt:8acd82de-4a0b-4de2-afb5-5c6b446ab148": {
+   "id": "immowelt:8acd82de-4a0b-4de2-afb5-5c6b446ab148",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/8acd82de-4a0b-4de2-afb5-5c6b446ab148",
+   "typ": "kauf",
+   "art": null,
+   "preis": 372000.0,
+   "flaeche": 91.5,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22523",
+   "stadtteil_text": "Eidelstedt",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.61346,
+   "lon": 9.89871,
+   "lage": "plz",
+   "stadtteil": "Eidelstedt",
+   "bahn": {
+    "name": "Eidelstedt Zentrum",
+    "linien": [
+     "A1"
+    ],
+    "min": 6
+   },
+   "schule": {
+    "name": "Max-Traeger-Schule",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -144393,6 +145531,18 @@
   "Rotenbleicher Weg 67-75,  Lüneburg": [
    53.2431395,
    10.41187
+  ],
+  "Tatenberg, Hamburg": [
+   53.4936,
+   10.0797
+  ],
+  "Im Grünen Grunde 17,  Hamburg": [
+   53.6244459,
+   10.0315272
+  ],
+  "Katharinenstraße 1,  Hamburg": [
+   53.5459772,
+   9.9911103
   ]
  },
  "verworfen": {
@@ -147168,7 +148318,7 @@
   },
   "immowelt:26231mkb5gtx": {
    "grund": "unvollständig",
-   "tag": "2026-12-19",
+   "tag": "2026-12-23",
    "url": "https://www.immowelt.de/expose/26231mkb5gtx"
   },
   "immoscout24:400261143": {
@@ -147420,9 +148570,14 @@
    "grund": "Katalog-Neubau",
    "tag": "2026-12-22",
    "url": "https://www.immobilienscout24.de/expose/400406042"
+  },
+  "immowelt:e887cc5e-0ad6-4705-abd2-a558ca55fbaa": {
+   "grund": "Tauschwohnung",
+   "tag": "2026-12-23",
+   "url": "https://www.immowelt.de/expose/e887cc5e-0ad6-4705-abd2-a558ca55fbaa"
   }
  },
- "aktualisiert": "2026-12-23T00:25+00:00",
+ "aktualisiert": "2026-12-23T12:15+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -155489,17 +156644,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 857,
-     "qm": 16.05,
-     "neu": 1,
+     "aktiv": 865,
+     "qm": 16.03,
+     "neu": 9,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1696,
-     "qm": 5294.06,
-     "neu": 0,
+     "aktiv": 1713,
+     "qm": 5286.14,
+     "neu": 17,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -155597,9 +156752,9 @@
    },
    "l_alle": {
     "miete": {
-     "aktiv": 87,
-     "qm": 11.74,
-     "neu": 1,
+     "aktiv": 88,
+     "qm": 11.75,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -164715,7 +165870,167 @@
    "2026-12-23",
    1,
    2
+  ],
+  "df9701ff8cf8cd78": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "8ddb5a7b8c554771": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "ee44f3767c7bcd75": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "a72bb472c96121cf": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "8919df9dee088da9": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "0c3730644b596023": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "d02faf9f007df953": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "3d9a1d9548a8b6fe": [
+   "2026-12-23",
+   0,
+   2
+  ],
+  "151b168e4a0d2b7b": [
+   "2026-12-23",
+   0,
+   2
+  ],
+  "d093936e7bcdfb80": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "aa150fc01a0bf31f": [
+   "2026-12-23",
+   0,
+   2
+  ],
+  "fc27e74fb088aa4a": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "8ed1e13779f6a4ac": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "902c873290c558f6": [
+   "2026-12-23",
+   2,
+   2
+  ],
+  "59c9ed6ecda9dfcd": [
+   "2026-12-23",
+   0,
+   2
+  ],
+  "32da305726e4d6d0": [
+   "2026-12-23",
+   4,
+   2
+  ],
+  "d8e48fe858586cb3": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "d2d239ae477b0db1": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "bec17f87896dff79": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "7d832edc74fd18c0": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "06781309a803fb39": [
+   "2026-12-23",
+   0,
+   2
+  ],
+  "7bb8525a04e3e8a7": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "8ec5e23630bb2b25": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "c175e89f68748d9a": [
+   "2026-12-23",
+   0,
+   2
+  ],
+  "abf01bf84b6c8e1c": [
+   "2026-12-23",
+   3,
+   2
+  ],
+  "bec1f463a2fa44c4": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "025e5b3cf7c738a3": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "94467ed1eed5cf3e": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "f9d118509da823b1": [
+   "2026-12-23",
+   2,
+   2
+  ],
+  "7866bbcfa8fc8113": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "b2f774955bac127d": [
+   "2026-12-23",
+   0,
+   2
+  ],
+  "efc9616a18f5d162": [
+   "2026-12-23",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-23T00:24+00:00"
+ "letzte_mail": "2026-12-23T12:13+00:00"
 }
