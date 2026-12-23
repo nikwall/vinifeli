@@ -81049,7 +81049,7 @@
    "stadtteil_text": "Kirchwerder",
    "strasse": null,
    "erstmals": "2026-11-28",
-   "zuletzt": "2026-11-28",
+   "zuletzt": "2026-12-23",
    "lat": 53.44666,
    "lon": 10.14672,
    "lage": "plz",
@@ -81094,7 +81094,7 @@
    "stadtteil_text": "Lurup",
    "strasse": null,
    "erstmals": "2026-11-28",
-   "zuletzt": "2026-11-28",
+   "zuletzt": "2026-12-23",
    "lat": 53.59865,
    "lon": 9.87769,
    "lage": "plz",
@@ -141536,6 +141536,125 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400416426": {
+   "id": "immoscout24:400416426",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400416426",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 591.0,
+   "flaeche": 83.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Langenhorn",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.6633,
+   "lon": 10.0083,
+   "lage": "stadtteil",
+   "stadtteil": "Langenhorn",
+   "bahn": {
+    "name": "Langenhorn Nord",
+    "linien": [
+     "U1"
+    ],
+    "min": 11
+   },
+   "schule": {
+    "name": "Schule Neubergerweg",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400420923": {
+   "id": "immoscout24:400420923",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400420923",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1550.0,
+   "flaeche": 84.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": null,
+   "stadtteil_text": "Rotes Feld",
+   "strasse": "Rotenbleicher Weg 67-75",
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "lat": 53.24314,
+   "lon": 10.41187,
+   "lage": "adresse",
+   "stadtteil": "Rotes Feld",
+   "bahn": {
+    "name": "Rotes Tor",
+    "linien": [
+     "5009",
+     "5074"
+    ],
+    "min": 3,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "St.-Ursula-Grundschule",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "laerm": 65,
+   "aktiv": true
+  },
+  "immoscout24:400421460": {
+   "id": "immoscout24:400421460",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400421460",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 309000.0,
+   "flaeche": 104.07,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": null,
+   "stadtteil_text": "Johannisstraße 20",
+   "strasse": null,
+   "erstmals": "2026-12-23",
+   "zuletzt": "2026-12-23",
+   "aktiv": true
   }
  },
  "geocache": {
@@ -144270,6 +144389,10 @@
   "Alte Sülldorfer Landstraße 402,  Hamburg": [
    53.5810348,
    9.767016
+  ],
+  "Rotenbleicher Weg 67-75,  Lüneburg": [
+   53.2431395,
+   10.41187
   ]
  },
  "verworfen": {
@@ -147299,7 +147422,7 @@
    "url": "https://www.immobilienscout24.de/expose/400406042"
   }
  },
- "aktualisiert": "2026-12-22T19:41+00:00",
+ "aktualisiert": "2026-12-23T00:25+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -155308,304 +155431,191 @@
      "hoch": 0
     }
    }
+  },
+  "2026-12-23": {
+   "scheideweg": {
+    "miete": {
+     "aktiv": 20,
+     "qm": 17.59,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 34,
+     "qm": 8964.69,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "eimsbuettel": {
+    "miete": {
+     "aktiv": 71,
+     "qm": 17.24,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 89,
+     "qm": 7713.18,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "alster": {
+    "miete": {
+     "aktiv": 64,
+     "qm": 19.15,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 72,
+     "qm": 9117.15,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "hamburg": {
+    "miete": {
+     "aktiv": 857,
+     "qm": 16.05,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 1696,
+     "qm": 5294.06,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_kern": {
+    "miete": {
+     "aktiv": 66,
+     "qm": 13.01,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 72,
+     "qm": 4634.43,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_familie": {
+    "miete": {
+     "aktiv": 60,
+     "qm": 13.1,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 96,
+     "qm": 3768.8,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_alle": {
+    "miete": {
+     "aktiv": 162,
+     "qm": 12.92,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 201,
+     "qm": 3778.91,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_kern": {
+    "miete": {
+     "aktiv": 33,
+     "qm": 11.77,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 59,
+     "qm": 5101.71,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_gruen": {
+    "miete": {
+     "aktiv": 22,
+     "qm": 11.84,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 46,
+     "qm": 4693.45,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_alle": {
+    "miete": {
+     "aktiv": 87,
+     "qm": 11.74,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 181,
+     "qm": 4112.5,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   }
   }
  },
  "mails": {
-  "41c812fe0aa49fa8": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "3fad8f9017dd3eb4": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "08940c7eeaafa727": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "0abf1d961767cef0": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "41a227b676b76103": [
-   "2026-11-22",
-   3,
-   2
-  ],
-  "0ae7bbbb8f1e1253": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "aa77ec6cecb44b7a": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "c63273ae080161e6": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "4e32cac33d297530": [
-   "2026-11-22",
-   0,
-   2
-  ],
-  "3885376589ae87bf": [
-   "2026-11-22",
-   0,
-   2
-  ],
-  "23f2834d15f7bb0a": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "5367402c86507d53": [
-   "2026-11-22",
-   0,
-   2
-  ],
-  "56000fd1c3def504": [
-   "2026-11-22",
-   3,
-   2
-  ],
-  "4b48966a09331585": [
-   "2026-11-22",
-   0,
-   2
-  ],
-  "6cdf6b7fd37ff987": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "caf3762787ba91a4": [
-   "2026-11-22",
-   2,
-   2
-  ],
-  "c97e6775a94d99d2": [
-   "2026-11-22",
-   0,
-   2
-  ],
-  "8112dc99ddb99498": [
-   "2026-11-22",
-   0,
-   2
-  ],
-  "fe4e75b66eda2d47": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "fc25758bcb263ba2": [
-   "2026-11-22",
-   2,
-   2
-  ],
-  "e0198880e5005934": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "94f591f3a7af3a1a": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "e7db10d8c1579ad6": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "0a66aa452d3aa47a": [
-   "2026-11-22",
-   2,
-   2
-  ],
-  "746f335f976130a3": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "74d4b9430a7bbd5b": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "6b2cea00629f5a37": [
-   "2026-11-22",
-   2,
-   2
-  ],
-  "cbf7dc367e4d4be7": [
-   "2026-11-22",
-   0,
-   2
-  ],
-  "4269310679a23ba7": [
-   "2026-11-22",
-   2,
-   2
-  ],
-  "1ce83c15134a66b6": [
-   "2026-11-22",
-   0,
-   2
-  ],
-  "8fb86db276a6958c": [
-   "2026-11-22",
-   2,
-   2
-  ],
-  "fba1237afd82769c": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "3427eae67bf43fa5": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "6a09e1f99b76f75d": [
-   "2026-11-22",
-   2,
-   2
-  ],
-  "f4d58d4a54b09969": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "9c3a210abcb06e01": [
-   "2026-11-22",
-   0,
-   2
-  ],
-  "c60920c78e66eaf4": [
-   "2026-11-22",
-   0,
-   2
-  ],
-  "8fec62c32c195470": [
-   "2026-11-22",
-   0,
-   2
-  ],
-  "618bbdef83741f66": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "6f3dc8cc8fc4a407": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "1c46556492a83965": [
-   "2026-11-22",
-   0,
-   2
-  ],
-  "429d599b3ebf776e": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "782f712a0a411bac": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "ecd6e7850522e6f2": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "698bf79d6f15a47d": [
-   "2026-11-22",
-   2,
-   2
-  ],
-  "ee0ac4ddf0d7e83d": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "f269978044fe78c1": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "a7f0905c0d925f06": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "205c46d5f46f3354": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "e0804120fda098ae": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "039eee03f5c6b52d": [
-   "2026-11-22",
-   2,
-   2
-  ],
-  "d2d148775cccbfff": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "5607c2a817f05667": [
-   "2026-11-22",
-   0,
-   2
-  ],
-  "c3cd47af82746c93": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "fe17485d977aa041": [
-   "2026-11-22",
-   0,
-   2
-  ],
-  "f87e211d808c4e6e": [
-   "2026-11-22",
-   2,
-   2
-  ],
-  "00a8df93d7559b97": [
-   "2026-11-22",
-   4,
-   2
-  ],
-  "a6b320bd5a06a850": [
-   "2026-11-22",
-   1,
-   2
-  ],
-  "f81988de59a04fef": [
-   "2026-11-22",
-   1,
-   2
-  ],
   "cfd1306fb68eb61a": [
    "2026-11-23",
    1,
@@ -164680,7 +164690,32 @@
    "2026-12-22",
    2,
    2
+  ],
+  "6bbf669da412586f": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "9babf6f8dbfeb372": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "77f8a090cd0d3b32": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "8a01d785e5a23712": [
+   "2026-12-23",
+   1,
+   2
+  ],
+  "8bc53eea33845e13": [
+   "2026-12-23",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-22T19:38+00:00"
+ "letzte_mail": "2026-12-23T00:24+00:00"
 }
