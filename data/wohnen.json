@@ -1614,7 +1614,7 @@
    "stadtteil_text": "Rahlstedt",
    "strasse": null,
    "erstmals": "2026-11-09",
-   "zuletzt": "2026-11-09",
+   "zuletzt": "2026-12-24",
    "lat": 53.59018,
    "lon": 10.16636,
    "lage": "plz",
@@ -4791,7 +4791,7 @@
    "stadtteil_text": "Unterdürrbach",
    "strasse": null,
    "erstmals": "2026-11-09",
-   "zuletzt": "2026-11-09",
+   "zuletzt": "2026-12-24",
    "lat": 49.82262,
    "lon": 9.90864,
    "lage": "stadtteil",
@@ -83654,7 +83654,7 @@
    "stadtteil_text": "Sasel",
    "strasse": null,
    "erstmals": "2026-11-29",
-   "zuletzt": "2026-11-29",
+   "zuletzt": "2026-12-24",
    "lat": 53.64719,
    "lon": 10.11819,
    "lage": "plz",
@@ -83875,7 +83875,7 @@
    "stadtteil_text": "Ottensen",
    "strasse": null,
    "erstmals": "2026-11-29",
-   "zuletzt": "2026-11-29",
+   "zuletzt": "2026-12-24",
    "lat": 53.5519,
    "lon": 9.91417,
    "lage": "plz",
@@ -83964,7 +83964,7 @@
    "stadtteil_text": "Billstedt",
    "strasse": null,
    "erstmals": "2026-11-29",
-   "zuletzt": "2026-11-29",
+   "zuletzt": "2026-12-24",
    "lat": 53.53005,
    "lon": 10.14907,
    "lage": "plz",
@@ -84052,7 +84052,7 @@
    "stadtteil_text": "Schnelsen",
    "strasse": null,
    "erstmals": "2026-11-29",
-   "zuletzt": "2026-11-29",
+   "zuletzt": "2026-12-24",
    "lat": 53.6418,
    "lon": 9.91784,
    "lage": "plz",
@@ -84318,7 +84318,7 @@
    "stadtteil_text": "Groß Flottbek",
    "strasse": null,
    "erstmals": "2026-11-29",
-   "zuletzt": "2026-11-29",
+   "zuletzt": "2026-12-24",
    "lat": 53.56867,
    "lon": 9.87995,
    "lage": "plz",
@@ -84406,7 +84406,7 @@
    "stadtteil_text": "Billstedt",
    "strasse": null,
    "erstmals": "2026-11-29",
-   "zuletzt": "2026-11-29",
+   "zuletzt": "2026-12-24",
    "lat": 53.54807,
    "lon": 10.1356,
    "lage": "plz",
@@ -84538,7 +84538,7 @@
    "stadtteil_text": "Bergstedt",
    "strasse": null,
    "erstmals": "2026-11-29",
-   "zuletzt": "2026-11-29",
+   "zuletzt": "2026-12-24",
    "lat": 53.67008,
    "lon": 10.11915,
    "lage": "plz",
@@ -144525,6 +144525,270 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:0e2f59fd-ab3f-4f4e-87c7-67f2c6447a83": {
+   "id": "immowelt:0e2f59fd-ab3f-4f4e-87c7-67f2c6447a83",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/0e2f59fd-ab3f-4f4e-87c7-67f2c6447a83",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 795000.0,
+   "flaeche": 127.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22397",
+   "stadtteil_text": "Lemsahl-Mellingstedt",
+   "strasse": null,
+   "erstmals": "2026-12-24",
+   "zuletzt": "2026-12-24",
+   "lat": 53.70391,
+   "lon": 10.12512,
+   "lage": "plz",
+   "stadtteil": "Lemsahl-Mellingstedt",
+   "bahn": {
+    "name": "Ohlstedt",
+    "linien": [
+     "U1"
+    ],
+    "min": 21
+   },
+   "schule": {
+    "name": "Schule am Walde",
+    "min": 17,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400489748": {
+   "id": "immoscout24:400489748",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400489748",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 439000.0,
+   "flaeche": 82.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Niendorf",
+   "strasse": null,
+   "erstmals": "2026-12-24",
+   "zuletzt": "2026-12-24",
+   "lat": 53.62796,
+   "lon": 9.95735,
+   "lage": "stadtteil",
+   "stadtteil": "Niendorf",
+   "bahn": {
+    "name": "Joachim-Mähl-Straße",
+    "linien": [
+     "U2"
+    ],
+    "min": 8
+   },
+   "schule": {
+    "name": "Schule Burgunderweg",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:92582f45-19f7-4203-8d81-c2acfee5185c": {
+   "id": "immowelt:92582f45-19f7-4203-8d81-c2acfee5185c",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/92582f45-19f7-4203-8d81-c2acfee5185c",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 345000.0,
+   "flaeche": 98.0,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22175",
+   "stadtteil_text": "Bramfeld",
+   "strasse": null,
+   "erstmals": "2026-12-24",
+   "zuletzt": "2026-12-24",
+   "lat": 53.62594,
+   "lon": 10.09903,
+   "lage": "plz",
+   "stadtteil": "Bramfeld",
+   "bahn": {
+    "name": "Wellingsbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 33
+   },
+   "schule": {
+    "name": "Grundschule am Gut",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:f9d73aef-8297-4bc2-91d6-ea4bd061df42": {
+   "id": "immowelt:f9d73aef-8297-4bc2-91d6-ea4bd061df42",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/f9d73aef-8297-4bc2-91d6-ea4bd061df42",
+   "typ": "miete",
+   "art": null,
+   "preis": 1572.0,
+   "flaeche": 86.93,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22303",
+   "stadtteil_text": "Barmbek-Nord",
+   "strasse": null,
+   "erstmals": "2026-12-24",
+   "zuletzt": "2026-12-24",
+   "lat": 53.59142,
+   "lon": 10.022,
+   "lage": "plz",
+   "stadtteil": "Barmbek-Nord",
+   "bahn": {
+    "name": "Borgweg (Stadtpark)",
+    "linien": [
+     "U3"
+    ],
+    "min": 8
+   },
+   "schule": {
+    "name": "Bildungszentrum für Blinde und Sehbehinderte",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:k3f584d08d572": {
+   "id": "immowelt:k3f584d08d572",
+   "quelle": "immowelt",
+   "url": null,
+   "typ": "kauf",
+   "art": null,
+   "preis": 760000.0,
+   "flaeche": 98.32,
+   "zimmer": 5.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22179",
+   "stadtteil_text": "Bramfeld",
+   "strasse": null,
+   "erstmals": "2026-12-24",
+   "zuletzt": "2026-12-24",
+   "lat": 53.60611,
+   "lon": 10.08365,
+   "lage": "plz",
+   "stadtteil": "Bramfeld",
+   "bahn": {
+    "name": "Trabrennbahn",
+    "linien": [
+     "U1"
+    ],
+    "min": 25
+   },
+   "schule": {
+    "name": "Grundschule Bramfeld",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400491600": {
+   "id": "immoscout24:400491600",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400491600",
+   "typ": "miete",
+   "art": "Reihenhaus",
+   "preis": 2400.0,
+   "flaeche": 129.83,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Bahrenfeld",
+   "strasse": null,
+   "erstmals": "2026-12-24",
+   "zuletzt": "2026-12-24",
+   "lat": 53.56907,
+   "lon": 9.90558,
+   "lage": "stadtteil",
+   "stadtteil": "Bahrenfeld",
+   "bahn": {
+    "name": "Bahrenfeld",
+    "linien": [
+     "S1"
+    ],
+    "min": 17
+   },
+   "schule": {
+    "name": "Schule Mendelssohnstraße",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -148558,7 +148822,7 @@
   },
   "immowelt:266cvpixez1z": {
    "grund": "unvollständig",
-   "tag": "2026-12-03",
+   "tag": "2026-12-24",
    "url": "https://www.immowelt.de/expose/266cvpixez1z"
   },
   "immowelt:8c6ab0d4-46b7-4bba-8ca5-c1cc6081c3e3": {
@@ -150400,9 +150664,14 @@
    "grund": "Tauschwohnung",
    "tag": "2026-12-24",
    "url": "https://www.immowelt.de/expose/afb84301-2d44-4225-8e68-308f6359fb56"
+  },
+  "immowelt:ce39e056-1960-42f4-bf2c-003198fbeb63": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-24",
+   "url": "https://www.immowelt.de/expose/ce39e056-1960-42f4-bf2c-003198fbeb63"
   }
  },
- "aktualisiert": "2026-12-23T23:53+00:00",
+ "aktualisiert": "2026-12-24T12:21+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -158651,17 +158920,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 874,
-     "qm": 16.06,
-     "neu": 3,
+     "aktiv": 876,
+     "qm": 16.09,
+     "neu": 5,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1740,
-     "qm": 5267.17,
-     "neu": 0,
+     "aktiv": 1744,
+     "qm": 5271.39,
+     "neu": 4,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -167982,7 +168251,102 @@
    "2026-12-24",
    1,
    2
+  ],
+  "5ab74acb7f982779": [
+   "2026-12-24",
+   1,
+   2
+  ],
+  "ce7ecf38ce5ffd7b": [
+   "2026-12-24",
+   1,
+   2
+  ],
+  "a7285e494430f7f5": [
+   "2026-12-24",
+   1,
+   2
+  ],
+  "d4dcb9c54e7ac6dd": [
+   "2026-12-24",
+   0,
+   2
+  ],
+  "142e37a709f1acd0": [
+   "2026-12-24",
+   0,
+   2
+  ],
+  "1c39485c7cb5d5b6": [
+   "2026-12-24",
+   1,
+   2
+  ],
+  "198af666769cf413": [
+   "2026-12-24",
+   0,
+   2
+  ],
+  "d84097adc97ecdb2": [
+   "2026-12-24",
+   1,
+   2
+  ],
+  "a4bbbb58e6d1fd38": [
+   "2026-12-24",
+   1,
+   2
+  ],
+  "48b49e6dc3c8492c": [
+   "2026-12-24",
+   2,
+   2
+  ],
+  "07ed4a5595d584c2": [
+   "2026-12-24",
+   1,
+   2
+  ],
+  "0cb9e8a57deed9ed": [
+   "2026-12-24",
+   1,
+   2
+  ],
+  "12a7f3cf1e287181": [
+   "2026-12-24",
+   1,
+   2
+  ],
+  "f8155895501eb5f6": [
+   "2026-12-24",
+   3,
+   2
+  ],
+  "320f1f53427e749a": [
+   "2026-12-24",
+   1,
+   2
+  ],
+  "7bfcadaa779bccc1": [
+   "2026-12-24",
+   1,
+   2
+  ],
+  "e07cf0c12ebc39c8": [
+   "2026-12-24",
+   0,
+   2
+  ],
+  "415f791896596695": [
+   "2026-12-24",
+   1,
+   2
+  ],
+  "82cb3282d122d51a": [
+   "2026-12-24",
+   0,
+   2
   ]
  },
- "letzte_mail": "2026-12-23T23:52+00:00"
+ "letzte_mail": "2026-12-24T12:20+00:00"
 }
