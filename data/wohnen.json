@@ -86311,7 +86311,7 @@
    "stadtteil_text": "Sasel",
    "strasse": null,
    "erstmals": "2026-11-30",
-   "zuletzt": "2026-11-30",
+   "zuletzt": "2026-12-25",
    "lat": 53.64719,
    "lon": 10.11819,
    "lage": "plz",
@@ -86533,7 +86533,7 @@
    "stadtteil_text": "Winterhude",
    "strasse": null,
    "erstmals": "2026-11-30",
-   "zuletzt": "2026-11-30",
+   "zuletzt": "2026-12-25",
    "lat": 53.59142,
    "lon": 10.022,
    "lage": "plz",
@@ -86602,7 +86602,7 @@
    "quelle": "immowelt",
    "url": "https://www.immowelt.de/expose/a53d315c-8c68-4721-b6f9-2882af55c53e",
    "typ": "kauf",
-   "art": null,
+   "art": "Haus",
    "preis": 649000.0,
    "flaeche": 154.0,
    "zimmer": 4.0,
@@ -86614,15 +86614,15 @@
    "neubau": false,
    "kapitalanlage": false,
    "balkon": null,
-   "terrasse": null,
-   "garten": null,
+   "terrasse": true,
+   "garten": true,
    "ausschluss": null,
    "ort": "Hamburg",
    "plz": "22457",
    "stadtteil_text": "Schnelsen",
    "strasse": null,
    "erstmals": "2026-11-30",
-   "zuletzt": "2026-11-30",
+   "zuletzt": "2026-12-25",
    "lat": 53.6418,
    "lon": 9.91784,
    "lage": "plz",
@@ -87243,7 +87243,7 @@
    "stadtteil_text": "Volksdorf",
    "strasse": null,
    "erstmals": "2026-11-30",
-   "zuletzt": "2026-11-30",
+   "zuletzt": "2026-12-25",
    "lat": 53.6531,
    "lon": 10.16369,
    "lage": "plz",
@@ -87313,7 +87313,7 @@
    "url": "https://www.immowelt.de/expose/e14fd0f0-a1ca-4060-90db-27ae66467ed6",
    "typ": "kauf",
    "art": "Haus",
-   "preis": 659000.0,
+   "preis": 642000.0,
    "flaeche": 167.5,
    "zimmer": 8.0,
    "etage": null,
@@ -87332,7 +87332,7 @@
    "stadtteil_text": "Jenfeld",
    "strasse": null,
    "erstmals": "2026-11-30",
-   "zuletzt": "2026-11-30",
+   "zuletzt": "2026-12-25",
    "lat": 53.56923,
    "lon": 10.10493,
    "lage": "plz",
@@ -87350,7 +87350,13 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": true,
+   "preis_verlauf": [
+    [
+     "2026-12-25",
+     659000.0
+    ]
+   ]
   },
   "immowelt:0faa0444-6889-475f-a9b4-691faec6be94": {
    "id": "immowelt:0faa0444-6889-475f-a9b4-691faec6be94",
@@ -145587,6 +145593,545 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400511020": {
+   "id": "immoscout24:400511020",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400511020",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1662.0,
+   "flaeche": 83.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": null,
+   "stadtteil_text": "Rettmer",
+   "strasse": null,
+   "erstmals": "2026-12-25",
+   "zuletzt": "2026-12-25",
+   "lat": 53.21443,
+   "lon": 10.36682,
+   "lage": "stadtteil",
+   "stadtteil": "Rettmer",
+   "bahn": {
+    "name": "Rettmer (Mitte)",
+    "linien": [
+     "5203",
+     "5606",
+     "5700",
+     "5707"
+    ],
+    "min": 4,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "Grundschule Häcklingen",
+    "min": 24,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400520381": {
+   "id": "immoscout24:400520381",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400520381",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 699000.0,
+   "flaeche": 135.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Sasel",
+   "strasse": null,
+   "erstmals": "2026-12-25",
+   "zuletzt": "2026-12-25",
+   "lat": 53.6522,
+   "lon": 10.1169,
+   "lage": "stadtteil",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 25
+   },
+   "schule": {
+    "name": "Schule Redder",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:ad661a6c-37d2-4892-85b4-bc38e1a2159c": {
+   "id": "immowelt:ad661a6c-37d2-4892-85b4-bc38e1a2159c",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/ad661a6c-37d2-4892-85b4-bc38e1a2159c",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 699000.0,
+   "flaeche": 135.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22393",
+   "stadtteil_text": "Sasel",
+   "strasse": null,
+   "erstmals": "2026-12-25",
+   "zuletzt": "2026-12-25",
+   "lat": 53.64719,
+   "lon": 10.11819,
+   "lage": "plz",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 28
+   },
+   "schule": {
+    "name": "Schule Redder",
+    "min": 12,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:44a2feed-2494-4b34-96d2-a196c35e2c47": {
+   "id": "immowelt:44a2feed-2494-4b34-96d2-a196c35e2c47",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/44a2feed-2494-4b34-96d2-a196c35e2c47",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 600.0,
+   "flaeche": 90.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22149",
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-25",
+   "zuletzt": "2026-12-25",
+   "lat": 53.59018,
+   "lon": 10.16636,
+   "lage": "plz",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Farmsen",
+    "linien": [
+     "U1"
+    ],
+    "min": 60
+   },
+   "schule": {
+    "name": "Grund- und Stadtteilschule Altrahlstedt",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:1d712df9-c70b-4987-b752-c4804701e8ca": {
+   "id": "immowelt:1d712df9-c70b-4987-b752-c4804701e8ca",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/1d712df9-c70b-4987-b752-c4804701e8ca",
+   "typ": "kauf",
+   "art": null,
+   "preis": 369000.0,
+   "flaeche": 111.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": "97082",
+   "stadtteil_text": "Steinbachtal",
+   "strasse": null,
+   "erstmals": "2026-12-25",
+   "zuletzt": "2026-12-25",
+   "lat": 49.76858,
+   "lon": 9.90043,
+   "lage": "stadtteil",
+   "stadtteil": "Steinbachtal",
+   "bahn": {
+    "name": "Steinbachtal",
+    "linien": [
+     "Straba"
+    ],
+    "min": 35
+   },
+   "schule": {
+    "name": "Steinbachtal-Burkarder-Grundschule",
+    "min": 34,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:4dfbbbfb-4a03-42ea-b55b-60610415fed6": {
+   "id": "immowelt:4dfbbbfb-4a03-42ea-b55b-60610415fed6",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/4dfbbbfb-4a03-42ea-b55b-60610415fed6",
+   "typ": "kauf",
+   "art": null,
+   "preis": 390000.0,
+   "flaeche": 93.14,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "21077",
+   "stadtteil_text": "Marmstorf",
+   "strasse": null,
+   "erstmals": "2026-12-25",
+   "zuletzt": "2026-12-25",
+   "lat": 53.43569,
+   "lon": 9.95064,
+   "lage": "plz",
+   "stadtteil": "Marmstorf",
+   "bahn": {
+    "name": "Harburg Rathaus",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 55
+   },
+   "schule": {
+    "name": "Schule Marmstorf",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:6a41c345-158b-4bf7-b2d0-3363f21ccae0": {
+   "id": "immowelt:6a41c345-158b-4bf7-b2d0-3363f21ccae0",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/6a41c345-158b-4bf7-b2d0-3363f21ccae0",
+   "typ": "kauf",
+   "art": null,
+   "preis": 775000.0,
+   "flaeche": 340.0,
+   "zimmer": 9.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "21037",
+   "stadtteil_text": "Tatenberg",
+   "strasse": null,
+   "erstmals": "2026-12-25",
+   "zuletzt": "2026-12-25",
+   "lat": 53.44666,
+   "lon": 10.14672,
+   "lage": "plz",
+   "stadtteil": "Tatenberg",
+   "bahn": {
+    "name": "Allermöhe",
+    "linien": [
+     "S2",
+     "S7"
+    ],
+    "min": 80
+   },
+   "schule": {
+    "name": "Schule Fünfhausen-Warwisch",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:e0da1e5e-8c97-45b2-8ade-06b46439f5cc": {
+   "id": "immowelt:e0da1e5e-8c97-45b2-8ade-06b46439f5cc",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/e0da1e5e-8c97-45b2-8ade-06b46439f5cc",
+   "typ": "kauf",
+   "art": null,
+   "preis": 825000.0,
+   "flaeche": 199.0,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "21037",
+   "stadtteil_text": "Kirchwerder",
+   "strasse": null,
+   "erstmals": "2026-12-25",
+   "zuletzt": "2026-12-25",
+   "lat": 53.44666,
+   "lon": 10.14672,
+   "lage": "plz",
+   "stadtteil": "Kirchwerder",
+   "bahn": {
+    "name": "Allermöhe",
+    "linien": [
+     "S2",
+     "S7"
+    ],
+    "min": 80
+   },
+   "schule": {
+    "name": "Schule Fünfhausen-Warwisch",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:6240cf48-5a94-4ac7-996e-eb518a6520da": {
+   "id": "immowelt:6240cf48-5a94-4ac7-996e-eb518a6520da",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/6240cf48-5a94-4ac7-996e-eb518a6520da",
+   "typ": "kauf",
+   "art": null,
+   "preis": 848900.0,
+   "flaeche": 135.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22340",
+   "stadtteil_text": "Hummelsbüttel",
+   "strasse": null,
+   "erstmals": "2026-12-25",
+   "zuletzt": "2026-12-25",
+   "lat": 53.55017,
+   "lon": 10.00132,
+   "lage": "plz",
+   "stadtteil": "Hummelsbüttel",
+   "bahn": {
+    "name": "Mönckebergstraße",
+    "linien": [
+     "U3"
+    ],
+    "min": 2
+   },
+   "schule": {
+    "name": "Heinrich-Wolgast-Schule",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:7e5d1730-5274-4a0f-93d2-0b28ae17f22d": {
+   "id": "immowelt:7e5d1730-5274-4a0f-93d2-0b28ae17f22d",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/7e5d1730-5274-4a0f-93d2-0b28ae17f22d",
+   "typ": "kauf",
+   "art": null,
+   "preis": 999000.0,
+   "flaeche": 141.96,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22765",
+   "stadtteil_text": "Ottensen",
+   "strasse": null,
+   "erstmals": "2026-12-25",
+   "zuletzt": "2026-12-25",
+   "lat": 53.55555,
+   "lon": 9.93497,
+   "lage": "plz",
+   "stadtteil": "Ottensen",
+   "bahn": {
+    "name": "Altona",
+    "linien": [
+     "S1",
+     "S2",
+     "S3",
+     "S5",
+     "S7"
+    ],
+    "min": 6
+   },
+   "schule": {
+    "name": "Bugenhagen-Schule Ottensen, Evangelische Grundschule an der Osterkirche",
+    "min": 3,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immowelt:6b8a7945-2f5a-4fcd-ae1f-73b298a07359": {
+   "id": "immowelt:6b8a7945-2f5a-4fcd-ae1f-73b298a07359",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/6b8a7945-2f5a-4fcd-ae1f-73b298a07359",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 885000.0,
+   "flaeche": 102.2,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22549",
+   "stadtteil_text": "Osdorf",
+   "strasse": null,
+   "erstmals": "2026-12-25",
+   "zuletzt": "2026-12-25",
+   "lat": 53.58416,
+   "lon": 9.85466,
+   "lage": "plz",
+   "stadtteil": "Osdorf",
+   "bahn": {
+    "name": "Hochkamp",
+    "linien": [
+     "S1"
+    ],
+    "min": 43
+   },
+   "schule": {
+    "name": "Schule Barlsheide",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:fe957a06-89cb-48c3-a10a-7031c3926c42": {
+   "id": "immowelt:fe957a06-89cb-48c3-a10a-7031c3926c42",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/fe957a06-89cb-48c3-a10a-7031c3926c42",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 595000.0,
+   "flaeche": 125.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22397",
+   "stadtteil_text": "Duvenstedt",
+   "strasse": null,
+   "erstmals": "2026-12-25",
+   "zuletzt": "2026-12-25",
+   "lat": 53.70391,
+   "lon": 10.12512,
+   "lage": "plz",
+   "stadtteil": "Duvenstedt",
+   "bahn": {
+    "name": "Ohlstedt",
+    "linien": [
+     "U1"
+    ],
+    "min": 21
+   },
+   "schule": {
+    "name": "Schule am Walde",
+    "min": 17,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -148377,6 +148922,10 @@
   "Reyesweg 25B,  Hamburg": [
    53.5813644,
    10.0530716
+  ],
+  "22340 Hamburg": [
+   53.5501721,
+   10.0013165
   ]
  },
  "verworfen": {
@@ -150087,7 +150636,7 @@
   },
   "immowelt:26qw86sgwry3": {
    "grund": "unvollständig",
-   "tag": "2026-11-30",
+   "tag": "2026-12-25",
    "url": "https://www.immowelt.de/expose/26qw86sgwry3"
   },
   "immowelt:e93ac43f-3a16-46ba-8987-1d2a606ea100": {
@@ -151489,9 +152038,19 @@
    "grund": "Tauschwohnung",
    "tag": "2026-12-24",
    "url": "https://www.immowelt.de/expose/97235e51-a488-4415-a9c1-1a1d1bd4f9e1"
+  },
+  "immowelt:4ccf859a-36a4-4bde-82e4-636a061a2d0a": {
+   "grund": "Tauschwohnung",
+   "tag": "2026-12-25",
+   "url": "https://www.immowelt.de/expose/4ccf859a-36a4-4bde-82e4-636a061a2d0a"
+  },
+  "immoscout24:400523340": {
+   "grund": "außerhalb der Suchgebiete",
+   "tag": "2026-12-25",
+   "url": "https://www.immobilienscout24.de/expose/400523340"
   }
  },
- "aktualisiert": "2026-12-24T23:47+00:00",
+ "aktualisiert": "2026-12-25T12:06+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -159922,19 +160481,19 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 846,
+     "aktiv": 847,
      "qm": 16.0,
-     "neu": 2,
+     "neu": 3,
      "weg": 35,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1733,
-     "qm": 5252.63,
-     "neu": 0,
+     "aktiv": 1742,
+     "qm": 5247.45,
+     "neu": 9,
      "weg": 19,
-     "runter": 0,
+     "runter": 1,
      "hoch": 0
     }
    },
@@ -159966,9 +160525,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 87,
-     "qm": 4110.17,
-     "neu": 0,
+     "aktiv": 88,
+     "qm": 4078.89,
+     "neu": 1,
      "weg": 9,
      "runter": 0,
      "hoch": 0
@@ -159984,9 +160543,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 185,
-     "qm": 3785.71,
-     "neu": 0,
+     "aktiv": 186,
+     "qm": 3783.26,
+     "neu": 1,
      "weg": 17,
      "runter": 0,
      "hoch": 0
@@ -160012,9 +160571,9 @@
    },
    "l_gruen": {
     "miete": {
-     "aktiv": 21,
-     "qm": 11.25,
-     "neu": 0,
+     "aktiv": 22,
+     "qm": 11.84,
+     "neu": 1,
      "weg": 1,
      "runter": 0,
      "hoch": 0
@@ -160030,9 +160589,9 @@
    },
    "l_alle": {
     "miete": {
-     "aktiv": 84,
-     "qm": 11.75,
-     "neu": 0,
+     "aktiv": 85,
+     "qm": 11.77,
+     "neu": 1,
      "weg": 4,
      "runter": 0,
      "hoch": 0
@@ -169098,7 +169657,117 @@
    "2026-12-25",
    1,
    2
+  ],
+  "14aa252e31c80090": [
+   "2026-12-25",
+   1,
+   2
+  ],
+  "109c1cbd99545b04": [
+   "2026-12-25",
+   1,
+   2
+  ],
+  "b9c57ade35f4742f": [
+   "2026-12-25",
+   0,
+   2
+  ],
+  "02215e052d8f6dc2": [
+   "2026-12-25",
+   1,
+   2
+  ],
+  "a3db9f335da8724e": [
+   "2026-12-25",
+   1,
+   2
+  ],
+  "38b1d1c911d34cfd": [
+   "2026-12-25",
+   1,
+   2
+  ],
+  "66696be012d86822": [
+   "2026-12-25",
+   2,
+   2
+  ],
+  "707daa8b8a5c35d6": [
+   "2026-12-25",
+   0,
+   2
+  ],
+  "1abad4fe4750ca98": [
+   "2026-12-25",
+   0,
+   2
+  ],
+  "21210734758556c5": [
+   "2026-12-25",
+   1,
+   2
+  ],
+  "5a4c17212c060491": [
+   "2026-12-25",
+   0,
+   2
+  ],
+  "4664adc69e07c4d0": [
+   "2026-12-25",
+   0,
+   2
+  ],
+  "f6589ed244470e4d": [
+   "2026-12-25",
+   1,
+   2
+  ],
+  "68ffc1fe68bca413": [
+   "2026-12-25",
+   1,
+   2
+  ],
+  "f3e12f52f846dda8": [
+   "2026-12-25",
+   0,
+   2
+  ],
+  "99efb2f54ada2901": [
+   "2026-12-25",
+   1,
+   2
+  ],
+  "cacb585d88b28bdb": [
+   "2026-12-25",
+   3,
+   2
+  ],
+  "7c288d67a0927260": [
+   "2026-12-25",
+   1,
+   2
+  ],
+  "b550636be3eff3df": [
+   "2026-12-25",
+   0,
+   2
+  ],
+  "7d64eb6a95ad8a6e": [
+   "2026-12-25",
+   1,
+   2
+  ],
+  "7ef4f4d43dfad085": [
+   "2026-12-25",
+   3,
+   2
+  ],
+  "d0bb00bb8acb36c5": [
+   "2026-12-25",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-24T23:46+00:00"
+ "letzte_mail": "2026-12-25T12:05+00:00"
 }
