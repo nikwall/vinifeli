@@ -5212,7 +5212,8 @@
     "traeger": "staatlich"
    },
    "laerm": 65,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:26hxkvwe7vn3": {
    "id": "immowelt:26hxkvwe7vn3",
@@ -5362,7 +5363,8 @@
     "min": 38,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:1c7f4f87-1864-4474-b238-d1d4aa3393ff": {
    "id": "immowelt:1c7f4f87-1864-4474-b238-d1d4aa3393ff",
@@ -5408,7 +5410,8 @@
     "traeger": "staatlich"
    },
    "laerm": 55,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:74646125-e713-40bc-a870-235710f0b002": {
    "id": "immowelt:74646125-e713-40bc-a870-235710f0b002",
@@ -5555,7 +5558,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:52629d26-cdde-46e4-9c40-873dc9794c72": {
    "id": "immowelt:52629d26-cdde-46e4-9c40-873dc9794c72",
@@ -7046,7 +7050,8 @@
     "min": 20,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172464055": {
    "id": "immoscout24:172464055",
@@ -7091,7 +7096,8 @@
     "traeger": "staatlich"
    },
    "laerm": 60,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172469187": {
    "id": "immoscout24:172469187",
@@ -7136,7 +7142,8 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:154538918": {
    "id": "immoscout24:154538918",
@@ -7182,7 +7189,8 @@
     "traeger": "staatlich"
    },
    "laerm": 65,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:129473409": {
    "id": "immoscout24:129473409",
@@ -7226,7 +7234,8 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172450075": {
    "id": "immoscout24:172450075",
@@ -7289,7 +7298,8 @@
     "traeger": "staatlich"
    },
    "laerm": 55,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:158355184": {
    "id": "immoscout24:158355184",
@@ -7335,7 +7345,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172124555": {
    "id": "immoscout24:172124555",
@@ -7380,7 +7391,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172370204": {
    "id": "immoscout24:172370204",
@@ -7426,7 +7438,8 @@
     "traeger": "staatlich"
    },
    "laerm": 65,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169611148": {
    "id": "immoscout24:169611148",
@@ -7471,7 +7484,8 @@
     "min": 2,
     "traeger": "frei"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172217728": {
    "id": "immoscout24:172217728",
@@ -7516,7 +7530,8 @@
     "traeger": "staatlich"
    },
    "laerm": 55,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170603895": {
    "id": "immoscout24:170603895",
@@ -7562,7 +7577,8 @@
     "traeger": "frei"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172397532": {
    "id": "immoscout24:172397532",
@@ -7608,7 +7624,8 @@
     "traeger": "staatlich"
    },
    "laerm": 55,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172497042": {
    "id": "immoscout24:172497042",
@@ -7653,7 +7670,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171703416": {
    "id": "immoscout24:171703416",
@@ -7698,7 +7716,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171985613": {
    "id": "immoscout24:171985613",
@@ -7726,7 +7745,8 @@
    "strasse": null,
    "erstmals": "2026-11-10",
    "zuletzt": "2026-11-10",
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172340854": {
    "id": "immoscout24:172340854",
@@ -7771,7 +7791,8 @@
     "min": 13,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170481774": {
    "id": "immoscout24:170481774",
@@ -7815,7 +7836,8 @@
     "min": 5,
     "traeger": "frei"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172030734": {
    "id": "immoscout24:172030734",
@@ -7860,7 +7882,8 @@
     "traeger": "staatlich"
    },
    "laerm": 65,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172408523": {
    "id": "immoscout24:172408523",
@@ -7905,7 +7928,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172445553": {
    "id": "immoscout24:172445553",
@@ -7933,7 +7957,8 @@
    "strasse": null,
    "erstmals": "2026-11-10",
    "zuletzt": "2026-11-10",
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170137455": {
    "id": "immoscout24:170137455",
@@ -7977,7 +8002,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172430493": {
    "id": "immoscout24:172430493",
@@ -8022,7 +8048,8 @@
     "traeger": "staatlich"
    },
    "laerm": 65,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170728021": {
    "id": "immoscout24:170728021",
@@ -8071,7 +8098,8 @@
     "traeger": "staatlich"
    },
    "laerm": 60,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171988847": {
    "id": "immoscout24:171988847",
@@ -8117,7 +8145,8 @@
     "traeger": "staatlich"
    },
    "laerm": 65,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172053324": {
    "id": "immoscout24:172053324",
@@ -8162,7 +8191,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172446693": {
    "id": "immoscout24:172446693",
@@ -8258,7 +8288,8 @@
     "traeger": "frei"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169033042": {
    "id": "immoscout24:169033042",
@@ -8303,7 +8334,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170459185": {
    "id": "immoscout24:170459185",
@@ -8347,7 +8379,8 @@
     "min": 5,
     "traeger": "frei"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172450756": {
    "id": "immoscout24:172450756",
@@ -8436,7 +8469,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172360859": {
    "id": "immoscout24:172360859",
@@ -8481,7 +8515,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172360806": {
    "id": "immoscout24:172360806",
@@ -8526,7 +8561,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172360761": {
    "id": "immoscout24:172360761",
@@ -8571,7 +8607,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172360673": {
    "id": "immoscout24:172360673",
@@ -8616,7 +8653,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172360507": {
    "id": "immoscout24:172360507",
@@ -8661,7 +8699,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172349402": {
    "id": "immoscout24:172349402",
@@ -8706,7 +8745,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:168400069": {
    "id": "immoscout24:168400069",
@@ -8751,7 +8791,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:162117661": {
    "id": "immoscout24:162117661",
@@ -8796,7 +8837,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:152264627": {
    "id": "immoscout24:152264627",
@@ -8845,7 +8887,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:151524450": {
    "id": "immoscout24:151524450",
@@ -8894,7 +8937,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:158410222": {
    "id": "immoscout24:158410222",
@@ -8939,7 +8983,8 @@
     "traeger": "frei"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172028614": {
    "id": "immoscout24:172028614",
@@ -8983,7 +9028,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172028603": {
    "id": "immoscout24:172028603",
@@ -9027,7 +9073,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171797139": {
    "id": "immoscout24:171797139",
@@ -9071,7 +9118,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171797135": {
    "id": "immoscout24:171797135",
@@ -9115,7 +9163,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171797124": {
    "id": "immoscout24:171797124",
@@ -9159,7 +9208,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171797119": {
    "id": "immoscout24:171797119",
@@ -9203,7 +9253,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171797113": {
    "id": "immoscout24:171797113",
@@ -9247,7 +9298,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171797103": {
    "id": "immoscout24:171797103",
@@ -9291,7 +9343,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171797099": {
    "id": "immoscout24:171797099",
@@ -9335,7 +9388,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171797087": {
    "id": "immoscout24:171797087",
@@ -9379,7 +9433,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170641093": {
    "id": "immoscout24:170641093",
@@ -9423,7 +9478,8 @@
     "min": 20,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:166523092": {
    "id": "immoscout24:166523092",
@@ -9467,7 +9523,8 @@
     "min": 20,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:166523065": {
    "id": "immoscout24:166523065",
@@ -9511,7 +9568,8 @@
     "min": 20,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:166523001": {
    "id": "immoscout24:166523001",
@@ -9555,7 +9613,8 @@
     "min": 20,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:166522988": {
    "id": "immoscout24:166522988",
@@ -9599,7 +9658,8 @@
     "min": 20,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170768921": {
    "id": "immoscout24:170768921",
@@ -9643,7 +9703,8 @@
     "min": 13,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170768817": {
    "id": "immoscout24:170768817",
@@ -9687,7 +9748,8 @@
     "min": 13,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172466460": {
    "id": "immoscout24:172466460",
@@ -9732,7 +9794,8 @@
     "min": 16,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172455428": {
    "id": "immoscout24:172455428",
@@ -9777,7 +9840,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172445073": {
    "id": "immoscout24:172445073",
@@ -9821,7 +9885,8 @@
     "min": 11,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171415652": {
    "id": "immoscout24:171415652",
@@ -9865,7 +9930,8 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171768084": {
    "id": "immoscout24:171768084",
@@ -9909,7 +9975,8 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171195437": {
    "id": "immoscout24:171195437",
@@ -9956,7 +10023,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172067741": {
    "id": "immoscout24:172067741",
@@ -10001,7 +10069,8 @@
     "traeger": "staatlich"
    },
    "laerm": 55,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172491527": {
    "id": "immoscout24:172491527",
@@ -10045,7 +10114,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:152003189": {
    "id": "immoscout24:152003189",
@@ -10090,7 +10160,8 @@
     "traeger": "staatlich"
    },
    "laerm": 60,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172272021": {
    "id": "immoscout24:172272021",
@@ -10135,7 +10206,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172261637": {
    "id": "immoscout24:172261637",
@@ -10179,7 +10251,8 @@
     "min": 3,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:129368509": {
    "id": "immoscout24:129368509",
@@ -10223,7 +10296,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172429674": {
    "id": "immoscout24:172429674",
@@ -10267,7 +10341,8 @@
     "min": 4,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172181022": {
    "id": "immoscout24:172181022",
@@ -10312,7 +10387,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172369718": {
    "id": "immoscout24:172369718",
@@ -10357,7 +10433,8 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169430187": {
    "id": "immoscout24:169430187",
@@ -10401,7 +10478,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171531745": {
    "id": "immoscout24:171531745",
@@ -10447,7 +10525,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171912249": {
    "id": "immoscout24:171912249",
@@ -10492,7 +10571,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170776746": {
    "id": "immoscout24:170776746",
@@ -10537,7 +10617,8 @@
     "min": 17,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171985572": {
    "id": "immoscout24:171985572",
@@ -10583,7 +10664,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172214080": {
    "id": "immoscout24:172214080",
@@ -10627,7 +10709,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:166960330": {
    "id": "immoscout24:166960330",
@@ -10672,7 +10755,8 @@
     "traeger": "staatlich"
    },
    "laerm": 55,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171962308": {
    "id": "immoscout24:171962308",
@@ -10717,7 +10801,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:166210160": {
    "id": "immoscout24:166210160",
@@ -10761,7 +10846,8 @@
     "min": 18,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170718200": {
    "id": "immoscout24:170718200",
@@ -10805,7 +10891,8 @@
     "min": 18,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171669185": {
    "id": "immoscout24:171669185",
@@ -10850,7 +10937,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171689810": {
    "id": "immoscout24:171689810",
@@ -10895,7 +10983,8 @@
     "min": 16,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171284630": {
    "id": "immoscout24:171284630",
@@ -10939,7 +11028,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:166614264": {
    "id": "immoscout24:166614264",
@@ -10985,7 +11075,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:168797030": {
    "id": "immoscout24:168797030",
@@ -11030,7 +11121,8 @@
     "min": 16,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169874074": {
    "id": "immoscout24:169874074",
@@ -11074,7 +11166,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172263448": {
    "id": "immoscout24:172263448",
@@ -11119,7 +11212,8 @@
     "min": 4,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170518004": {
    "id": "immoscout24:170518004",
@@ -11163,7 +11257,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170695103": {
    "id": "immoscout24:170695103",
@@ -11207,7 +11302,8 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171423505": {
    "id": "immoscout24:171423505",
@@ -11252,7 +11348,8 @@
     "min": 17,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170606148": {
    "id": "immoscout24:170606148",
@@ -11296,7 +11393,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172455816": {
    "id": "immoscout24:172455816",
@@ -11341,7 +11439,8 @@
     "traeger": "staatlich"
    },
    "laerm": 65,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172374351": {
    "id": "immoscout24:172374351",
@@ -11386,7 +11485,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169585765": {
    "id": "immoscout24:169585765",
@@ -11430,7 +11530,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172438218": {
    "id": "immoscout24:172438218",
@@ -11475,7 +11576,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:107031721": {
    "id": "immoscout24:107031721",
@@ -11520,7 +11622,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172070842": {
    "id": "immoscout24:172070842",
@@ -11565,7 +11668,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169975785": {
    "id": "immoscout24:169975785",
@@ -11610,7 +11714,8 @@
     "traeger": "staatlich"
    },
    "laerm": 65,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169364271": {
    "id": "immoscout24:169364271",
@@ -11655,7 +11760,8 @@
     "traeger": "staatlich"
    },
    "laerm": 65,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169489609": {
    "id": "immoscout24:169489609",
@@ -11699,7 +11805,8 @@
     "min": 34,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:162356692": {
    "id": "immoscout24:162356692",
@@ -11743,7 +11850,8 @@
     "min": 23,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171475540": {
    "id": "immoscout24:171475540",
@@ -11787,7 +11895,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172499244": {
    "id": "immoscout24:172499244",
@@ -11832,7 +11941,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172118182": {
    "id": "immoscout24:172118182",
@@ -11877,7 +11987,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172263789": {
    "id": "immoscout24:172263789",
@@ -11921,7 +12032,8 @@
     "min": 17,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171241585": {
    "id": "immoscout24:171241585",
@@ -11965,7 +12077,8 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172280134": {
    "id": "immoscout24:172280134",
@@ -12010,7 +12123,8 @@
     "traeger": "staatlich"
    },
    "laerm": 65,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172365371": {
    "id": "immoscout24:172365371",
@@ -12055,7 +12169,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172154962": {
    "id": "immoscout24:172154962",
@@ -12100,7 +12215,8 @@
     "traeger": "staatlich"
    },
    "laerm": 65,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171586589": {
    "id": "immoscout24:171586589",
@@ -12144,7 +12260,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172286761": {
    "id": "immoscout24:172286761",
@@ -12188,7 +12305,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171547535": {
    "id": "immoscout24:171547535",
@@ -12232,7 +12350,8 @@
     "min": 24,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171995413": {
    "id": "immoscout24:171995413",
@@ -12277,7 +12396,8 @@
     "traeger": "staatlich"
    },
    "laerm": 65,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169366210": {
    "id": "immoscout24:169366210",
@@ -12322,7 +12442,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:167828827": {
    "id": "immoscout24:167828827",
@@ -12366,7 +12487,8 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:167663037": {
    "id": "immoscout24:167663037",
@@ -12410,7 +12532,8 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172454599": {
    "id": "immoscout24:172454599",
@@ -12454,7 +12577,8 @@
     "min": 34,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:168640163": {
    "id": "immoscout24:168640163",
@@ -12499,7 +12623,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172374772": {
    "id": "immoscout24:172374772",
@@ -12544,7 +12669,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172372976": {
    "id": "immoscout24:172372976",
@@ -12588,7 +12714,8 @@
     "min": 25,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172322687": {
    "id": "immoscout24:172322687",
@@ -12632,7 +12759,8 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172266690": {
    "id": "immoscout24:172266690",
@@ -12677,7 +12805,8 @@
     "traeger": "staatlich"
    },
    "laerm": 55,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171696756": {
    "id": "immoscout24:171696756",
@@ -12721,7 +12850,8 @@
     "min": 23,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:164946252": {
    "id": "immoscout24:164946252",
@@ -12766,7 +12896,8 @@
     "traeger": "staatlich"
    },
    "laerm": 55,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169492464": {
    "id": "immoscout24:169492464",
@@ -12810,7 +12941,8 @@
     "min": 23,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172483074": {
    "id": "immoscout24:172483074",
@@ -12854,7 +12986,8 @@
     "min": 24,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171323228": {
    "id": "immoscout24:171323228",
@@ -12898,7 +13031,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171758832": {
    "id": "immoscout24:171758832",
@@ -12942,7 +13076,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:165330954": {
    "id": "immoscout24:165330954",
@@ -12986,7 +13121,8 @@
     "min": 24,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172404215": {
    "id": "immoscout24:172404215",
@@ -13030,7 +13166,8 @@
     "min": 23,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172355083": {
    "id": "immoscout24:172355083",
@@ -13074,7 +13211,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169594247": {
    "id": "immoscout24:169594247",
@@ -13118,7 +13256,8 @@
     "min": 23,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171828754": {
    "id": "immoscout24:171828754",
@@ -13162,7 +13301,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:166273974": {
    "id": "immoscout24:166273974",
@@ -13206,7 +13346,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:166162991": {
    "id": "immoscout24:166162991",
@@ -13250,7 +13391,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172414035": {
    "id": "immoscout24:172414035",
@@ -13294,7 +13436,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172398201": {
    "id": "immoscout24:172398201",
@@ -13339,7 +13482,8 @@
     "traeger": "staatlich"
    },
    "laerm": 65,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172260053": {
    "id": "immoscout24:172260053",
@@ -13383,7 +13527,8 @@
     "min": 24,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172124962": {
    "id": "immoscout24:172124962",
@@ -13427,7 +13572,8 @@
     "min": 8,
     "traeger": "frei"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172124937": {
    "id": "immoscout24:172124937",
@@ -13471,7 +13617,8 @@
     "min": 8,
     "traeger": "frei"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171967520": {
    "id": "immoscout24:171967520",
@@ -13516,7 +13663,8 @@
     "traeger": "staatlich"
    },
    "laerm": 55,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171580302": {
    "id": "immoscout24:171580302",
@@ -13560,7 +13708,8 @@
     "min": 8,
     "traeger": "frei"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171853348": {
    "id": "immoscout24:171853348",
@@ -13604,7 +13753,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171695304": {
    "id": "immoscout24:171695304",
@@ -13648,7 +13798,8 @@
     "min": 23,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171549366": {
    "id": "immoscout24:171549366",
@@ -13692,7 +13843,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171107959": {
    "id": "immoscout24:171107959",
@@ -13737,7 +13889,8 @@
     "traeger": "staatlich"
    },
    "laerm": 60,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:166445015": {
    "id": "immoscout24:166445015",
@@ -13781,7 +13934,8 @@
     "min": 24,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:162683520": {
    "id": "immoscout24:162683520",
@@ -13825,7 +13979,8 @@
     "min": 17,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:168767077": {
    "id": "immoscout24:168767077",
@@ -13869,7 +14024,8 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169757192": {
    "id": "immoscout24:169757192",
@@ -13913,7 +14069,8 @@
     "min": 26,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169842197": {
    "id": "immoscout24:169842197",
@@ -13957,7 +14114,8 @@
     "min": 25,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172450723": {
    "id": "immoscout24:172450723",
@@ -14001,7 +14159,8 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171997811": {
    "id": "immoscout24:171997811",
@@ -14045,7 +14204,8 @@
     "min": 34,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172430796": {
    "id": "immoscout24:172430796",
@@ -14089,7 +14249,8 @@
     "min": 24,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169179728": {
    "id": "immoscout24:169179728",
@@ -14133,7 +14294,8 @@
     "min": 36,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172375437": {
    "id": "immoscout24:172375437",
@@ -14177,7 +14339,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172398179": {
    "id": "immoscout24:172398179",
@@ -14221,7 +14384,8 @@
     "min": 23,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170497202": {
    "id": "immoscout24:170497202",
@@ -14265,7 +14429,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172335906": {
    "id": "immoscout24:172335906",
@@ -14309,7 +14474,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172328984": {
    "id": "immoscout24:172328984",
@@ -14353,7 +14519,8 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171758597": {
    "id": "immoscout24:171758597",
@@ -14397,7 +14564,8 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171923425": {
    "id": "immoscout24:171923425",
@@ -14441,7 +14609,8 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172044552": {
    "id": "immoscout24:172044552",
@@ -14485,7 +14654,8 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:155636858": {
    "id": "immoscout24:155636858",
@@ -14529,7 +14699,8 @@
     "min": 24,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171281001": {
    "id": "immoscout24:171281001",
@@ -14573,7 +14744,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171758627": {
    "id": "immoscout24:171758627",
@@ -14617,7 +14789,8 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:k4970deb272a5": {
    "id": "immowelt:k4970deb272a5",
@@ -14661,7 +14834,8 @@
     "min": 2,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:08b4c666-40ba-4400-aff0-a16376952a97": {
    "id": "immowelt:08b4c666-40ba-4400-aff0-a16376952a97",
@@ -14705,7 +14879,8 @@
     "min": 17,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:kf065cb2edb97": {
    "id": "immowelt:kf065cb2edb97",
@@ -14749,7 +14924,8 @@
     "min": 26,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:26m3fzrep4mt": {
    "id": "immowelt:26m3fzrep4mt",
@@ -14793,7 +14969,8 @@
     "min": 26,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:54848ca0-984d-4b83-b86e-811564517a42": {
    "id": "immowelt:54848ca0-984d-4b83-b86e-811564517a42",
@@ -14837,7 +15014,8 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:4def146d-b328-4b99-9e02-86214693a0e5": {
    "id": "immowelt:4def146d-b328-4b99-9e02-86214693a0e5",
@@ -14881,7 +15059,8 @@
     "min": 25,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:k96ee2e2c823b": {
    "id": "immowelt:k96ee2e2c823b",
@@ -14929,7 +15108,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:597f8f4b-f5d7-4d40-8148-e1da521221e7": {
    "id": "immowelt:597f8f4b-f5d7-4d40-8148-e1da521221e7",
@@ -14975,7 +15155,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:ba5b5310-1ac9-41b3-a4e1-c0948c020f75": {
    "id": "immowelt:ba5b5310-1ac9-41b3-a4e1-c0948c020f75",
@@ -15021,7 +15202,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:26826e1b-07ca-4254-a597-1feea909b30d": {
    "id": "immowelt:26826e1b-07ca-4254-a597-1feea909b30d",
@@ -15067,7 +15249,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172373588": {
    "id": "immoscout24:172373588",
@@ -15112,7 +15295,8 @@
     "traeger": "staatlich"
    },
    "laerm": 55,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171687879": {
    "id": "immoscout24:171687879",
@@ -15156,7 +15340,8 @@
     "min": 25,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172328507": {
    "id": "immoscout24:172328507",
@@ -15200,7 +15385,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169585274": {
    "id": "immoscout24:169585274",
@@ -15244,7 +15430,8 @@
     "min": 34,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169179289": {
    "id": "immoscout24:169179289",
@@ -15288,7 +15475,8 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:140002307": {
    "id": "immoscout24:140002307",
@@ -15332,7 +15520,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172272932": {
    "id": "immoscout24:172272932",
@@ -15377,7 +15566,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:k87d8e0cbbda1": {
    "id": "immowelt:k87d8e0cbbda1",
@@ -15421,7 +15611,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:f18b2ee6-da59-41aa-b600-b1c13b476ef5": {
    "id": "immowelt:f18b2ee6-da59-41aa-b600-b1c13b476ef5",
@@ -15465,7 +15656,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:6cba7a18-a064-4c1e-bf31-db1a050a12c4": {
    "id": "immowelt:6cba7a18-a064-4c1e-bf31-db1a050a12c4",
@@ -15509,7 +15701,8 @@
     "min": 24,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:8c320404-235d-4d10-a898-ecce8f2dda3c": {
    "id": "immowelt:8c320404-235d-4d10-a898-ecce8f2dda3c",
@@ -15553,7 +15746,8 @@
     "min": 36,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:311dbe06-ee51-4a2f-92f1-61bbdcb1733d": {
    "id": "immowelt:311dbe06-ee51-4a2f-92f1-61bbdcb1733d",
@@ -15641,7 +15835,8 @@
     "min": 19,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:kb5418f120a29": {
    "id": "immowelt:kb5418f120a29",
@@ -15689,7 +15884,8 @@
     "min": 20,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:c90f4762-8944-420e-ae7e-7bc2659678e4": {
    "id": "immowelt:c90f4762-8944-420e-ae7e-7bc2659678e4",
@@ -15777,7 +15973,8 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:25ry2rbzbene": {
    "id": "immowelt:25ry2rbzbene",
@@ -15870,7 +16067,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171688150": {
    "id": "immoscout24:171688150",
@@ -15919,7 +16117,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172210443": {
    "id": "immoscout24:172210443",
@@ -15968,7 +16167,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169451873": {
    "id": "immoscout24:169451873",
@@ -16017,7 +16217,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:168056994": {
    "id": "immoscout24:168056994",
@@ -16066,7 +16267,8 @@
     "traeger": "staatlich"
    },
    "laerm": 60,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:kcbc5cd5c2cf0": {
    "id": "immowelt:kcbc5cd5c2cf0",
@@ -16110,7 +16312,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:6bc533e0-0520-455c-8318-5953e79b5b39": {
    "id": "immowelt:6bc533e0-0520-455c-8318-5953e79b5b39",
@@ -16154,7 +16357,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:fb8b5ee9-6ca8-44c3-95f0-73a6b2882f23": {
    "id": "immowelt:fb8b5ee9-6ca8-44c3-95f0-73a6b2882f23",
@@ -16198,7 +16402,8 @@
     "min": 2,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:a36577c0-e972-4b13-94ea-8416dff2ab82": {
    "id": "immowelt:a36577c0-e972-4b13-94ea-8416dff2ab82",
@@ -16242,7 +16447,8 @@
     "min": 3,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:6847be84-d60c-4c33-a231-960b2374ed61": {
    "id": "immowelt:6847be84-d60c-4c33-a231-960b2374ed61",
@@ -16286,7 +16492,8 @@
     "min": 11,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:251c7793-ec52-48b0-9dc2-933a990d2648": {
    "id": "immowelt:251c7793-ec52-48b0-9dc2-933a990d2648",
@@ -16330,7 +16537,8 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170715392": {
    "id": "immoscout24:170715392",
@@ -16358,7 +16566,8 @@
    "strasse": null,
    "erstmals": "2026-11-10",
    "zuletzt": "2026-11-10",
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172191942": {
    "id": "immoscout24:172191942",
@@ -16405,7 +16614,8 @@
     "min": 32,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171206872": {
    "id": "immoscout24:171206872",
@@ -16453,7 +16663,8 @@
     "min": 38,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169652445": {
    "id": "immoscout24:169652445",
@@ -16501,7 +16712,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:168203328": {
    "id": "immoscout24:168203328",
@@ -16549,7 +16761,8 @@
     "min": 38,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:158334547": {
    "id": "immoscout24:158334547",
@@ -16595,7 +16808,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171297311": {
    "id": "immoscout24:171297311",
@@ -16642,7 +16856,8 @@
     "min": 32,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172434543": {
    "id": "immoscout24:172434543",
@@ -16690,7 +16905,8 @@
     "min": 37,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171282718": {
    "id": "immoscout24:171282718",
@@ -16738,7 +16954,8 @@
     "min": 13,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:168797596": {
    "id": "immoscout24:168797596",
@@ -16786,7 +17003,8 @@
     "min": 38,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:161560087": {
    "id": "immoscout24:161560087",
@@ -16834,7 +17052,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171399919": {
    "id": "immoscout24:171399919",
@@ -16882,7 +17101,8 @@
     "min": 20,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172271014": {
    "id": "immoscout24:172271014",
@@ -16929,7 +17149,8 @@
     "min": 21,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:168124804": {
    "id": "immoscout24:168124804",
@@ -16975,7 +17196,8 @@
     "min": 12,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172276726": {
    "id": "immoscout24:172276726",
@@ -17023,7 +17245,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172275135": {
    "id": "immoscout24:172275135",
@@ -17051,7 +17274,8 @@
    "strasse": null,
    "erstmals": "2026-11-10",
    "zuletzt": "2026-11-10",
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171166288": {
    "id": "immoscout24:171166288",
@@ -17099,7 +17323,8 @@
     "min": 24,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170002121": {
    "id": "immoscout24:170002121",
@@ -17145,7 +17370,8 @@
     "min": 12,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170728752": {
    "id": "immoscout24:170728752",
@@ -17193,7 +17419,8 @@
     "min": 27,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172110897": {
    "id": "immoscout24:172110897",
@@ -17241,7 +17468,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171208108": {
    "id": "immoscout24:171208108",
@@ -17289,7 +17517,8 @@
     "min": 13,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172027047": {
    "id": "immoscout24:172027047",
@@ -17336,7 +17565,8 @@
     "min": 21,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170175410": {
    "id": "immoscout24:170175410",
@@ -17364,7 +17594,8 @@
    "strasse": null,
    "erstmals": "2026-11-10",
    "zuletzt": "2026-11-10",
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172024127": {
    "id": "immoscout24:172024127",
@@ -17412,7 +17643,8 @@
     "min": 38,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172023214": {
    "id": "immoscout24:172023214",
@@ -17460,7 +17692,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:112084983": {
    "id": "immoscout24:112084983",
@@ -17509,7 +17742,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170768205": {
    "id": "immoscout24:170768205",
@@ -17558,7 +17792,8 @@
     "traeger": "staatlich"
    },
    "laerm": 75,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170970779": {
    "id": "immoscout24:170970779",
@@ -17607,7 +17842,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172144022": {
    "id": "immoscout24:172144022",
@@ -17653,7 +17889,8 @@
     "traeger": "staatlich"
    },
    "laerm": 55,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172155159": {
    "id": "immoscout24:172155159",
@@ -17701,7 +17938,8 @@
     "min": 32,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172431424": {
    "id": "immoscout24:172431424",
@@ -17748,7 +17986,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172427376": {
    "id": "immoscout24:172427376",
@@ -17796,7 +18035,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172360650": {
    "id": "immoscout24:172360650",
@@ -17842,7 +18082,8 @@
     "traeger": "staatlich"
    },
    "laerm": 75,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:135912705": {
    "id": "immoscout24:135912705",
@@ -17890,7 +18131,8 @@
     "min": 37,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:152880771": {
    "id": "immoscout24:152880771",
@@ -17938,7 +18180,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171645961": {
    "id": "immoscout24:171645961",
@@ -17986,7 +18229,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170130917": {
    "id": "immoscout24:170130917",
@@ -18034,7 +18278,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172365850": {
    "id": "immoscout24:172365850",
@@ -18082,7 +18327,8 @@
     "min": 38,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172252280": {
    "id": "immoscout24:172252280",
@@ -18130,7 +18376,8 @@
     "min": 20,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171931921": {
    "id": "immoscout24:171931921",
@@ -18178,7 +18425,8 @@
     "min": 24,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171777993": {
    "id": "immoscout24:171777993",
@@ -18224,7 +18472,8 @@
     "min": 12,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171598555": {
    "id": "immoscout24:171598555",
@@ -18252,7 +18501,8 @@
    "strasse": null,
    "erstmals": "2026-11-10",
    "zuletzt": "2026-11-10",
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171388593": {
    "id": "immoscout24:171388593",
@@ -18300,7 +18550,8 @@
     "min": 38,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171366726": {
    "id": "immoscout24:171366726",
@@ -18347,7 +18598,8 @@
     "traeger": "staatlich"
    },
    "laerm": 55,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171241135": {
    "id": "immoscout24:171241135",
@@ -18393,7 +18645,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171239850": {
    "id": "immoscout24:171239850",
@@ -18439,7 +18692,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171039988": {
    "id": "immoscout24:171039988",
@@ -18484,7 +18738,8 @@
     "min": 17,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170556688": {
    "id": "immoscout24:170556688",
@@ -18532,7 +18787,8 @@
     "min": 37,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170438950": {
    "id": "immoscout24:170438950",
@@ -18577,7 +18833,8 @@
     "min": 17,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170396067": {
    "id": "immoscout24:170396067",
@@ -18625,7 +18882,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170212046": {
    "id": "immoscout24:170212046",
@@ -18671,7 +18929,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169494397": {
    "id": "immoscout24:169494397",
@@ -18719,7 +18978,8 @@
     "min": 38,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172209654": {
    "id": "immoscout24:172209654",
@@ -18767,7 +19027,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:164386050": {
    "id": "immoscout24:164386050",
@@ -18795,7 +19056,8 @@
    "strasse": null,
    "erstmals": "2026-11-10",
    "zuletzt": "2026-11-10",
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172016110": {
    "id": "immoscout24:172016110",
@@ -18843,7 +19105,8 @@
     "min": 38,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170647267": {
    "id": "immoscout24:170647267",
@@ -18891,7 +19154,8 @@
     "min": 32,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:168981045": {
    "id": "immoscout24:168981045",
@@ -18939,7 +19203,8 @@
     "min": 13,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172327437": {
    "id": "immoscout24:172327437",
@@ -18987,7 +19252,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172325081": {
    "id": "immoscout24:172325081",
@@ -19035,7 +19301,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170589525": {
    "id": "immoscout24:170589525",
@@ -19081,7 +19348,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:168962358": {
    "id": "immoscout24:168962358",
@@ -19127,7 +19395,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171799441": {
    "id": "immoscout24:171799441",
@@ -19173,7 +19442,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172182138": {
    "id": "immoscout24:172182138",
@@ -19219,7 +19489,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:168985482": {
    "id": "immoscout24:168985482",
@@ -19267,7 +19538,8 @@
     "min": 20,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170076864": {
    "id": "immoscout24:170076864",
@@ -19313,7 +19585,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172328095": {
    "id": "immoscout24:172328095",
@@ -19359,7 +19632,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172327954": {
    "id": "immoscout24:172327954",
@@ -19407,7 +19681,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:167693541": {
    "id": "immoscout24:167693541",
@@ -19453,7 +19728,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172259962": {
    "id": "immoscout24:172259962",
@@ -19500,7 +19776,8 @@
     "min": 32,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170235764": {
    "id": "immoscout24:170235764",
@@ -19548,7 +19825,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170583264": {
    "id": "immoscout24:170583264",
@@ -19596,7 +19874,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169467619": {
    "id": "immoscout24:169467619",
@@ -19643,7 +19922,8 @@
     "min": 32,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:163253773": {
    "id": "immoscout24:163253773",
@@ -19691,7 +19971,8 @@
     "min": 37,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170707609": {
    "id": "immoscout24:170707609",
@@ -19739,7 +20020,8 @@
     "min": 27,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171669367": {
    "id": "immoscout24:171669367",
@@ -19787,7 +20069,8 @@
     "min": 20,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:168062484": {
    "id": "immoscout24:168062484",
@@ -19835,7 +20118,8 @@
     "min": 20,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170428505": {
    "id": "immoscout24:170428505",
@@ -19883,7 +20167,8 @@
     "min": 38,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:169703658": {
    "id": "immoscout24:169703658",
@@ -19931,7 +20216,8 @@
     "min": 38,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:158603962": {
    "id": "immoscout24:158603962",
@@ -19979,7 +20265,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:161289027": {
    "id": "immoscout24:161289027",
@@ -20027,7 +20314,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:170786532": {
    "id": "immoscout24:170786532",
@@ -20075,7 +20363,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:168593223": {
    "id": "immoscout24:168593223",
@@ -20123,7 +20412,8 @@
     "min": 32,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:a1601dea-4d7c-44a5-aca4-cc3e5ff8a1c5": {
    "id": "immowelt:a1601dea-4d7c-44a5-aca4-cc3e5ff8a1c5",
@@ -20167,7 +20457,8 @@
     "min": 12,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:8f697742-df5b-4ac2-9bd1-9e213a9ba4a0": {
    "id": "immowelt:8f697742-df5b-4ac2-9bd1-9e213a9ba4a0",
@@ -20211,7 +20502,8 @@
     "min": 4,
     "traeger": "frei"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172505933": {
    "id": "immoscout24:172505933",
@@ -20256,7 +20548,8 @@
     "min": 52,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:8f9442c6-d586-4e38-a1a9-da3a11130945": {
    "id": "immowelt:8f9442c6-d586-4e38-a1a9-da3a11130945",
@@ -20300,7 +20593,8 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172506914": {
    "id": "immoscout24:172506914",
@@ -20344,7 +20638,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172506910": {
    "id": "immoscout24:172506910",
@@ -20389,7 +20684,8 @@
     "min": 2,
     "traeger": "frei"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172505641": {
    "id": "immoscout24:172505641",
@@ -20433,7 +20729,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172504384": {
    "id": "immoscout24:172504384",
@@ -20477,7 +20774,8 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172504321": {
    "id": "immoscout24:172504321",
@@ -20521,7 +20819,8 @@
     "min": 13,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:4c6e70d8-4caa-4e8c-9e2b-0a7681c32264": {
    "id": "immowelt:4c6e70d8-4caa-4e8c-9e2b-0a7681c32264",
@@ -20613,7 +20912,8 @@
     "min": 32,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:13ae8ca1-7e7e-4e81-9680-327ec93b334d": {
    "id": "immowelt:13ae8ca1-7e7e-4e81-9680-327ec93b334d",
@@ -20661,7 +20961,8 @@
     "min": 3,
     "traeger": "frei"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172507620": {
    "id": "immoscout24:172507620",
@@ -20706,7 +21007,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:cdf0ebe0-d635-4a3c-bcbb-997a03ca0000": {
    "id": "immowelt:cdf0ebe0-d635-4a3c-bcbb-997a03ca0000",
@@ -20751,7 +21053,8 @@
     "min": 23,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:797411a9-b7f8-46ec-b437-9a5a627e65f4": {
    "id": "immowelt:797411a9-b7f8-46ec-b437-9a5a627e65f4",
@@ -20795,7 +21098,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:708428f6-f81a-4a6c-bd7b-ca9e58d5e4da": {
    "id": "immowelt:708428f6-f81a-4a6c-bd7b-ca9e58d5e4da",
@@ -20839,7 +21143,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172507378": {
    "id": "immoscout24:172507378",
@@ -20884,7 +21189,8 @@
     "min": 4,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172506658": {
    "id": "immoscout24:172506658",
@@ -20930,7 +21236,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:171829830": {
    "id": "immoscout24:171829830",
@@ -20974,7 +21281,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:3524d612-60f6-4080-9f86-b4a8d5e6134a": {
    "id": "immowelt:3524d612-60f6-4080-9f86-b4a8d5e6134a",
@@ -21022,7 +21330,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172506485": {
    "id": "immoscout24:172506485",
@@ -21066,7 +21375,8 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:9f9ffd42-c9d1-409e-894e-8e4826302127": {
    "id": "immowelt:9f9ffd42-c9d1-409e-894e-8e4826302127",
@@ -21110,7 +21420,8 @@
     "min": 12,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:915ee9f4-e6ee-4981-830a-119829928e4c": {
    "id": "immowelt:915ee9f4-e6ee-4981-830a-119829928e4c",
@@ -21154,7 +21465,8 @@
     "min": 12,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172509399": {
    "id": "immoscout24:172509399",
@@ -21199,7 +21511,8 @@
     "min": 7,
     "traeger": "frei"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172509362": {
    "id": "immoscout24:172509362",
@@ -21244,7 +21557,8 @@
     "min": 17,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172509801": {
    "id": "immoscout24:172509801",
@@ -21289,7 +21603,8 @@
     "traeger": "staatlich"
    },
    "laerm": 55,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172509994": {
    "id": "immoscout24:172509994",
@@ -21426,7 +21741,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:e8c837e6-9263-441f-838d-2ff097375e2e": {
    "id": "immowelt:e8c837e6-9263-441f-838d-2ff097375e2e",
@@ -21471,7 +21787,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:2699eprqzew6": {
    "id": "immowelt:2699eprqzew6",
@@ -21517,7 +21834,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172514251": {
    "id": "immoscout24:172514251",
@@ -21561,7 +21879,8 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:42f89fe8-5cb8-42af-b4cd-33ef70ccaee0": {
    "id": "immowelt:42f89fe8-5cb8-42af-b4cd-33ef70ccaee0",
@@ -21649,7 +21968,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:522bb2e0-42ac-4f47-ad18-587fea6b3703": {
    "id": "immowelt:522bb2e0-42ac-4f47-ad18-587fea6b3703",
@@ -21693,7 +22013,8 @@
     "min": 4,
     "traeger": "frei"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:c20beb69-67d3-4849-bdf0-9e85a67c6038": {
    "id": "immowelt:c20beb69-67d3-4849-bdf0-9e85a67c6038",
@@ -21737,7 +22058,8 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:6189c7ba-c599-4bcf-a8c9-e24ad6fb0f16": {
    "id": "immowelt:6189c7ba-c599-4bcf-a8c9-e24ad6fb0f16",
@@ -21825,7 +22147,8 @@
     "min": 17,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:4e1d08b9-ee88-496b-b8c3-409d03a4705e": {
    "id": "immowelt:4e1d08b9-ee88-496b-b8c3-409d03a4705e",
@@ -21870,7 +22193,8 @@
     "min": 23,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:19bba83a-6c5f-47d5-af83-31fba39c191a": {
    "id": "immowelt:19bba83a-6c5f-47d5-af83-31fba39c191a",
@@ -21915,7 +22239,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:a9d31e9e-ecf9-452c-a548-9ae5ff34264e": {
    "id": "immowelt:a9d31e9e-ecf9-452c-a548-9ae5ff34264e",
@@ -21960,7 +22285,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:9d5d0422-29c5-4499-9712-8a88a56291d1": {
    "id": "immowelt:9d5d0422-29c5-4499-9712-8a88a56291d1",
@@ -22004,7 +22330,8 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:2f3e3ece-63a0-4a28-b025-8e13adb1f163": {
    "id": "immowelt:2f3e3ece-63a0-4a28-b025-8e13adb1f163",
@@ -22096,7 +22423,8 @@
     "min": 18,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:b028f929-1dc1-4e70-98d4-1cf9c1fa6712": {
    "id": "immowelt:b028f929-1dc1-4e70-98d4-1cf9c1fa6712",
@@ -22140,7 +22468,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172514346": {
    "id": "immoscout24:172514346",
@@ -22184,7 +22513,8 @@
     "min": 1,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:7bed4ab2-c77b-401d-90cd-134474846a66": {
    "id": "immowelt:7bed4ab2-c77b-401d-90cd-134474846a66",
@@ -22228,7 +22558,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:0632532d-fe84-4e4b-9087-0a64bf444de5": {
    "id": "immowelt:0632532d-fe84-4e4b-9087-0a64bf444de5",
@@ -22272,7 +22603,8 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:55075d52-8352-412d-adcc-bd6e27d2b944": {
    "id": "immowelt:55075d52-8352-412d-adcc-bd6e27d2b944",
@@ -22317,7 +22649,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172516073": {
    "id": "immoscout24:172516073",
@@ -22362,7 +22695,8 @@
     "traeger": "staatlich"
    },
    "laerm": 70,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172519174": {
    "id": "immoscout24:172519174",
@@ -22406,7 +22740,8 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172517682": {
    "id": "immoscout24:172517682",
@@ -22450,7 +22785,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172519199": {
    "id": "immoscout24:172519199",
@@ -22494,7 +22830,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172519824": {
    "id": "immoscout24:172519824",
@@ -22540,7 +22877,8 @@
     "traeger": "frei"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172516535": {
    "id": "immoscout24:172516535",
@@ -22585,7 +22923,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172494885": {
    "id": "immoscout24:172494885",
@@ -22630,7 +22969,8 @@
     "min": 3,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172517534": {
    "id": "immoscout24:172517534",
@@ -22676,7 +23016,8 @@
     "min": 12,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172523115": {
    "id": "immoscout24:172523115",
@@ -22720,7 +23061,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172519810": {
    "id": "immoscout24:172519810",
@@ -22764,7 +23106,8 @@
     "min": 5,
     "traeger": "frei"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172521113": {
    "id": "immoscout24:172521113",
@@ -22808,7 +23151,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172521105": {
    "id": "immoscout24:172521105",
@@ -22852,7 +23196,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172521090": {
    "id": "immoscout24:172521090",
@@ -22942,7 +23287,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172526167": {
    "id": "immoscout24:172526167",
@@ -22986,7 +23332,8 @@
     "min": 7,
     "traeger": "frei"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172527329": {
    "id": "immoscout24:172527329",
@@ -23031,7 +23378,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172527428": {
    "id": "immoscout24:172527428",
@@ -23075,7 +23423,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172526524": {
    "id": "immoscout24:172526524",
@@ -23120,7 +23469,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172524005": {
    "id": "immoscout24:172524005",
@@ -23164,7 +23514,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172523998": {
    "id": "immoscout24:172523998",
@@ -23208,7 +23559,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:146602825": {
    "id": "immoscout24:146602825",
@@ -23253,7 +23605,8 @@
     "min": 13,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172528201": {
    "id": "immoscout24:172528201",
@@ -23299,7 +23652,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172525511": {
    "id": "immoscout24:172525511",
@@ -23349,7 +23703,8 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172524874": {
    "id": "immoscout24:172524874",
@@ -23395,7 +23750,8 @@
     "traeger": "staatlich"
    },
    "laerm": 65,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172525653": {
    "id": "immoscout24:172525653",
@@ -23440,7 +23796,8 @@
     "min": 14,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172530368": {
    "id": "immoscout24:172530368",
@@ -23485,7 +23842,8 @@
     "min": 13,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172529622": {
    "id": "immoscout24:172529622",
@@ -23532,7 +23890,8 @@
     "traeger": "staatlich"
    },
    "laerm": 60,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172530707": {
    "id": "immoscout24:172530707",
@@ -23576,7 +23935,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172530703": {
    "id": "immoscout24:172530703",
@@ -23620,7 +23980,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172530692": {
    "id": "immoscout24:172530692",
@@ -23664,7 +24025,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172530163": {
    "id": "immoscout24:172530163",
@@ -23708,7 +24070,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172530158": {
    "id": "immoscout24:172530158",
@@ -23752,7 +24115,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172531106": {
    "id": "immoscout24:172531106",
@@ -23797,7 +24161,8 @@
     "traeger": "staatlich"
    },
    "laerm": 65,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:05c881f0-864c-47ec-a17e-edef6f486855": {
    "id": "immowelt:05c881f0-864c-47ec-a17e-edef6f486855",
@@ -23842,7 +24207,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:50bd9966-5197-42ce-996b-ed676346a9d4": {
    "id": "immowelt:50bd9966-5197-42ce-996b-ed676346a9d4",
@@ -23888,7 +24254,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:20e75d6e-e4d5-4a3d-a599-5c424be9781f": {
    "id": "immowelt:20e75d6e-e4d5-4a3d-a599-5c424be9781f",
@@ -23932,7 +24299,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:f2333422-9da8-4678-8101-e092741cb145": {
    "id": "immowelt:f2333422-9da8-4678-8101-e092741cb145",
@@ -23976,7 +24344,8 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:a91967a5-940e-4522-abf5-b2e4cd1221f6": {
    "id": "immowelt:a91967a5-940e-4522-abf5-b2e4cd1221f6",
@@ -24022,7 +24391,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:404caeea-d443-4566-a38f-a418b0bac6d4": {
    "id": "immowelt:404caeea-d443-4566-a38f-a418b0bac6d4",
@@ -24067,7 +24437,8 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:617f9181-7767-4df8-8540-cffc2af2aa2e": {
    "id": "immowelt:617f9181-7767-4df8-8540-cffc2af2aa2e",
@@ -24111,7 +24482,8 @@
     "min": 3,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:95f7833a-d550-4403-a850-88a5e320e911": {
    "id": "immowelt:95f7833a-d550-4403-a850-88a5e320e911",
@@ -24155,7 +24527,8 @@
     "min": 18,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172532772": {
    "id": "immoscout24:172532772",
@@ -24199,7 +24572,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172531425": {
    "id": "immoscout24:172531425",
@@ -24243,7 +24617,8 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:2627vfrar3r6": {
    "id": "immowelt:2627vfrar3r6",
@@ -24301,7 +24676,8 @@
      599000.0
     ]
    ],
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:d061b6fc-3b1e-4984-9a5c-6c3ea570909d": {
    "id": "immowelt:d061b6fc-3b1e-4984-9a5c-6c3ea570909d",
@@ -24345,7 +24721,8 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:adeda402-fce8-49dd-980e-16f90515cb08": {
    "id": "immowelt:adeda402-fce8-49dd-980e-16f90515cb08",
@@ -24392,7 +24769,8 @@
     "min": 56,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172533946": {
    "id": "immoscout24:172533946",
@@ -24436,7 +24814,8 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172532817": {
    "id": "immoscout24:172532817",
@@ -24480,7 +24859,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172532804": {
    "id": "immoscout24:172532804",
@@ -24526,7 +24906,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172532787": {
    "id": "immoscout24:172532787",
@@ -24572,7 +24953,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172532774": {
    "id": "immoscout24:172532774",
@@ -24618,7 +25000,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172532562": {
    "id": "immoscout24:172532562",
@@ -24662,7 +25045,8 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:9f1c77c3-a4e0-4e9a-aa13-546cf9180e26": {
    "id": "immowelt:9f1c77c3-a4e0-4e9a-aa13-546cf9180e26",
@@ -24708,7 +25092,8 @@
     "min": 2,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:66d81ae5-7efd-48f5-93f6-d14f78e097d5": {
    "id": "immowelt:66d81ae5-7efd-48f5-93f6-d14f78e097d5",
@@ -24753,7 +25138,8 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:05c87096-5a58-4dea-8117-74626531258d": {
    "id": "immowelt:05c87096-5a58-4dea-8117-74626531258d",
@@ -24797,7 +25183,8 @@
     "min": 15,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:k28ce5a3c0e15": {
    "id": "immowelt:k28ce5a3c0e15",
@@ -24841,7 +25228,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:8bd2f7f9-5f7d-4565-a65f-df3aadcac3d1": {
    "id": "immowelt:8bd2f7f9-5f7d-4565-a65f-df3aadcac3d1",
@@ -24885,7 +25273,8 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172538471": {
    "id": "immoscout24:172538471",
@@ -24929,7 +25318,8 @@
     "min": 13,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172537489": {
    "id": "immoscout24:172537489",
@@ -24973,7 +25363,8 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immoscout24:172536234": {
    "id": "immoscout24:172536234",
@@ -25017,7 +25408,8 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2026-12-26"
   },
   "immowelt:89a7313a-d03f-4dca-bd5a-d050eb389dbf": {
    "id": "immowelt:89a7313a-d03f-4dca-bd5a-d050eb389dbf",
@@ -146802,6 +147194,139 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400535346": {
+   "id": "immoscout24:400535346",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400535346",
+   "typ": "miete",
+   "art": "Haus",
+   "preis": 1390.0,
+   "flaeche": 80.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Eißendorf",
+   "strasse": "Grotelertwiete 59",
+   "erstmals": "2026-12-26",
+   "zuletzt": "2026-12-26",
+   "lat": 53.45436,
+   "lon": 9.93795,
+   "lage": "adresse",
+   "stadtteil": "Eißendorf",
+   "bahn": {
+    "name": "Heimfeld (TU Hamburg)",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 34
+   },
+   "schule": {
+    "name": "Schule In der Alten Forst",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400536560": {
+   "id": "immoscout24:400536560",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400536560",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 619000.0,
+   "flaeche": 121.4,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Jenfeld",
+   "strasse": "Kuehnbachring 61h",
+   "erstmals": "2026-12-26",
+   "zuletzt": "2026-12-26",
+   "lat": 53.5827,
+   "lon": 10.12963,
+   "lage": "adresse",
+   "stadtteil": "Jenfeld",
+   "bahn": {
+    "name": "Trabrennbahn",
+    "linien": [
+     "U1"
+    ],
+    "min": 41
+   },
+   "schule": {
+    "name": "Grundschule Tonndorf",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:7ad69d9d-9bfd-4bb7-93ce-4f53084b30cc": {
+   "id": "immowelt:7ad69d9d-9bfd-4bb7-93ce-4f53084b30cc",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/7ad69d9d-9bfd-4bb7-93ce-4f53084b30cc",
+   "typ": "kauf",
+   "art": null,
+   "preis": 725000.0,
+   "flaeche": 210.0,
+   "zimmer": 8.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22359",
+   "stadtteil_text": "Volksdorf",
+   "strasse": null,
+   "erstmals": "2026-12-26",
+   "zuletzt": "2026-12-26",
+   "lat": 53.6531,
+   "lon": 10.16369,
+   "lage": "plz",
+   "stadtteil": "Volksdorf",
+   "bahn": {
+    "name": "Volksdorf",
+    "linien": [
+     "U1"
+    ],
+    "min": 4
+   },
+   "schule": {
+    "name": "Schule Ahrensburger Weg",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -149604,6 +150129,14 @@
   "Neßdeich 22,  Hamburg": [
    53.536294,
    9.8472905
+  ],
+  "Grotelertwiete 59,  Hamburg": [
+   53.4543623,
+   9.937949
+  ],
+  "Kuehnbachring 61h,  Hamburg": [
+   53.5827028,
+   10.1296273
   ]
  },
  "verworfen": {
@@ -152738,7 +153271,7 @@
    "url": "https://www.immowelt.de/expose/2424mbttvkml"
   }
  },
- "aktualisiert": "2026-12-25T18:44+00:00",
+ "aktualisiert": "2026-12-25T23:26+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -161293,339 +161826,191 @@
      "hoch": 0
     }
    }
+  },
+  "2026-12-26": {
+   "scheideweg": {
+    "miete": {
+     "aktiv": 18,
+     "qm": 17.48,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 31,
+     "qm": 8625.0,
+     "neu": 0,
+     "weg": 4,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "eimsbuettel": {
+    "miete": {
+     "aktiv": 61,
+     "qm": 16.65,
+     "neu": 0,
+     "weg": 6,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 83,
+     "qm": 7473.09,
+     "neu": 0,
+     "weg": 5,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "alster": {
+    "miete": {
+     "aktiv": 46,
+     "qm": 16.63,
+     "neu": 0,
+     "weg": 10,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 55,
+     "qm": 8811.76,
+     "neu": 0,
+     "weg": 15,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "hamburg": {
+    "miete": {
+     "aktiv": 774,
+     "qm": 15.92,
+     "neu": 1,
+     "weg": 79,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 1633,
+     "qm": 5177.78,
+     "neu": 2,
+     "weg": 119,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_kern": {
+    "miete": {
+     "aktiv": 41,
+     "qm": 13.16,
+     "neu": 0,
+     "weg": 16,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 48,
+     "qm": 4473.78,
+     "neu": 0,
+     "weg": 20,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_familie": {
+    "miete": {
+     "aktiv": 40,
+     "qm": 13.02,
+     "neu": 0,
+     "weg": 12,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 70,
+     "qm": 3947.94,
+     "neu": 0,
+     "weg": 18,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_alle": {
+    "miete": {
+     "aktiv": 100,
+     "qm": 12.58,
+     "neu": 0,
+     "weg": 42,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 134,
+     "qm": 3765.39,
+     "neu": 0,
+     "weg": 52,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_kern": {
+    "miete": {
+     "aktiv": 14,
+     "qm": 12.53,
+     "neu": 0,
+     "weg": 16,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 24,
+     "qm": 4551.15,
+     "neu": 0,
+     "weg": 25,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_gruen": {
+    "miete": {
+     "aktiv": 13,
+     "qm": 11.25,
+     "neu": 0,
+     "weg": 9,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 24,
+     "qm": 4374.22,
+     "neu": 0,
+     "weg": 19,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_alle": {
+    "miete": {
+     "aktiv": 48,
+     "qm": 12.47,
+     "neu": 0,
+     "weg": 37,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 101,
+     "qm": 3708.33,
+     "neu": 0,
+     "weg": 63,
+     "runter": 0,
+     "hoch": 0
+    }
+   }
   }
  },
  "mails": {
-  "ff5edc00fc381d80": [
-   "2026-11-25",
-   2,
-   2
-  ],
-  "3952a1cb6aad7738": [
-   "2026-11-25",
-   2,
-   2
-  ],
-  "f5f6e078ff7b3759": [
-   "2026-11-25",
-   4,
-   2
-  ],
-  "2457ba4deaa7dcf5": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "44f045bd14a80f0f": [
-   "2026-11-25",
-   0,
-   2
-  ],
-  "f74f67f65a089541": [
-   "2026-11-25",
-   3,
-   2
-  ],
-  "4c5c24904257bbee": [
-   "2026-11-25",
-   2,
-   2
-  ],
-  "e61a1eb2385e15d0": [
-   "2026-11-25",
-   2,
-   2
-  ],
-  "ef6e3e9dff21e8bd": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "4000f70ed988f34c": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "508cbd42b349c0c2": [
-   "2026-11-25",
-   0,
-   2
-  ],
-  "76bccac837ec3ae0": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "88510b4e31d558fe": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "28cd531502ad1112": [
-   "2026-11-25",
-   2,
-   2
-  ],
-  "fcc8b308fdb6085b": [
-   "2026-11-25",
-   0,
-   2
-  ],
-  "2e9c02c2db355f44": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "563bb63a4eedb5eb": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "db3c9a05e88b2767": [
-   "2026-11-25",
-   0,
-   2
-  ],
-  "976d81be51458939": [
-   "2026-11-25",
-   2,
-   2
-  ],
-  "4a486d356d4ab821": [
-   "2026-11-25",
-   2,
-   2
-  ],
-  "d54b3a1b3a55ecf5": [
-   "2026-11-25",
-   0,
-   2
-  ],
-  "d041bd7c9acdb0e6": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "fe58acaa5e558b47": [
-   "2026-11-25",
-   2,
-   2
-  ],
-  "10d20965df5ba81d": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "9c1a0868a8a1291d": [
-   "2026-11-25",
-   0,
-   2
-  ],
-  "e61490a90763a42b": [
-   "2026-11-25",
-   2,
-   2
-  ],
-  "34d4750df50055f5": [
-   "2026-11-25",
-   2,
-   2
-  ],
-  "c157c115300dc0c6": [
-   "2026-11-25",
-   0,
-   2
-  ],
-  "947128acc6212674": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "118c89717e4df9b6": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "f5af289509f6c8db": [
-   "2026-11-25",
-   3,
-   2
-  ],
-  "24c136f8986ed5de": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "5295c8d477ffd4cc": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "9b2cd97c7cf71c54": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "24c69011497ab4ae": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "b680f0c7897bd5e2": [
-   "2026-11-25",
-   0,
-   2
-  ],
-  "8809a1308689b617": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "c3f34c6d25d3e8e7": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "a2a0f734110afad4": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "f43fedc5d22628f5": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "28450025dabe54f7": [
-   "2026-11-25",
-   2,
-   2
-  ],
-  "3fce4dc30e328e97": [
-   "2026-11-25",
-   2,
-   2
-  ],
-  "7bcf17ea63b1f1b9": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "cb423a7baf322fbb": [
-   "2026-11-25",
-   0,
-   2
-  ],
-  "7fcfc3d36c1e3ee7": [
-   "2026-11-25",
-   0,
-   2
-  ],
-  "2c28649cf35365cb": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "f8c40337afa5a8ba": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "830aadb47b31e235": [
-   "2026-11-25",
-   0,
-   2
-  ],
-  "88fe56c4025514a6": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "7a316cb23daf59dc": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "cc48252bef3ea0c1": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "71d55a1f460bdf25": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "f97fe4f1779c9247": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "3a3bc52a662d9538": [
-   "2026-11-25",
-   0,
-   2
-  ],
-  "aab5d0ae9cd3b657": [
-   "2026-11-25",
-   0,
-   2
-  ],
-  "1f4d2eb8f1a61fc5": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "04896465c9013250": [
-   "2026-11-25",
-   0,
-   2
-  ],
-  "d3decbc86915735c": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "ee711c57b0c0fb80": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "0ce8dc4dcaa16add": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "2b39767627b91a25": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "80b20d82ced7e6e0": [
-   "2026-11-25",
-   3,
-   2
-  ],
-  "4003fdc014a655c0": [
-   "2026-11-25",
-   23,
-   2
-  ],
-  "13cd2ab0acc60df4": [
-   "2026-11-25",
-   1,
-   2
-  ],
-  "2a5fe5a835ce36d0": [
-   "2026-11-25",
-   2,
-   2
-  ],
-  "f75dd9d69a0490d0": [
-   "2026-11-25",
-   1,
-   2
-  ],
   "582e7935e0e29936": [
    "2026-11-26",
    2,
@@ -170570,7 +170955,22 @@
    "2026-12-25",
    1,
    2
+  ],
+  "8ef2be9c06eb17c0": [
+   "2026-12-26",
+   1,
+   2
+  ],
+  "a99a93b864d1f441": [
+   "2026-12-26",
+   1,
+   2
+  ],
+  "e4c94a45a8634806": [
+   "2026-12-26",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-25T18:42+00:00"
+ "letzte_mail": "2026-12-25T23:24+00:00"
 }
