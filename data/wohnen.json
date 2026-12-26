@@ -148972,6 +148972,261 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400559260": {
+   "id": "immoscout24:400559260",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400559260",
+   "typ": "kauf",
+   "art": "Maisonette",
+   "preis": 889000.0,
+   "flaeche": 120.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Barmbek-Süd",
+   "strasse": "Erika-Mann-Bogen 23",
+   "erstmals": "2026-12-26",
+   "zuletzt": "2026-12-26",
+   "lat": 53.57663,
+   "lon": 10.05025,
+   "lage": "adresse",
+   "stadtteil": "Barmbek-Süd",
+   "bahn": {
+    "name": "Friedrichsberg",
+    "linien": [
+     "S1",
+     "S5"
+    ],
+    "min": 8
+   },
+   "schule": {
+    "name": "Adolph-Schönfelder-Schule",
+    "min": 4,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400564147": {
+   "id": "immoscout24:400564147",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400564147",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2140.0,
+   "flaeche": 82.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Sankt Georg",
+   "strasse": "Schmilinskystraße 32",
+   "erstmals": "2026-12-26",
+   "zuletzt": "2026-12-26",
+   "lat": 53.55898,
+   "lon": 10.01276,
+   "lage": "adresse",
+   "stadtteil": "St. Georg",
+   "bahn": {
+    "name": "Lohmühlenstraße",
+    "linien": [
+     "U1"
+    ],
+    "min": 8
+   },
+   "schule": {
+    "name": "Heinrich-Wolgast-Schule",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400566020": {
+   "id": "immoscout24:400566020",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400566020",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 798.0,
+   "flaeche": 102.0,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Sankt Pauli",
+   "strasse": null,
+   "erstmals": "2026-12-26",
+   "zuletzt": "2026-12-26",
+   "lat": 53.54587,
+   "lon": 9.9666,
+   "lage": "stadtteil",
+   "stadtteil": "Sankt Pauli",
+   "bahn": {
+    "name": "Landungsbrücken",
+    "linien": [
+     "S1",
+     "S2",
+     "S3",
+     "S5",
+     "S7",
+     "U3"
+    ],
+    "min": 4
+   },
+   "schule": {
+    "name": "Grundschule St.Pauli",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400565687": {
+   "id": "immoscout24:400565687",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400565687",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 997.0,
+   "flaeche": 87.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Veddel",
+   "strasse": null,
+   "erstmals": "2026-12-26",
+   "zuletzt": "2026-12-26",
+   "lat": 53.52542,
+   "lon": 10.02076,
+   "lage": "stadtteil",
+   "stadtteil": "Veddel",
+   "bahn": {
+    "name": "Veddel (BallinStadt)",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Schule auf der Veddel",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400565385": {
+   "id": "immoscout24:400565385",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400565385",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1800.0,
+   "flaeche": 109.0,
+   "zimmer": 3.0,
+   "etage": "EG",
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Langenhorn",
+   "strasse": null,
+   "erstmals": "2026-12-26",
+   "zuletzt": "2026-12-26",
+   "lat": 53.6633,
+   "lon": 10.0083,
+   "lage": "stadtteil",
+   "stadtteil": "Langenhorn",
+   "bahn": {
+    "name": "Langenhorn Nord",
+    "linien": [
+     "U1"
+    ],
+    "min": 11
+   },
+   "schule": {
+    "name": "Schule Neubergerweg",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400566603": {
+   "id": "immoscout24:400566603",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400566603",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2294.0,
+   "flaeche": 165.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Eimsbüttel (Ortsteil)",
+   "strasse": null,
+   "erstmals": "2026-12-26",
+   "zuletzt": "2026-12-26",
+   "aktiv": true
   }
  },
  "geocache": {
@@ -151794,6 +152049,14 @@
   "Hasselbrookstraße 39a,  Hamburg": [
    53.5639406,
    10.042035
+  ],
+  "Erika-Mann-Bogen 23,  Hamburg": [
+   53.5766288,
+   10.0502508
+  ],
+  "Schmilinskystraße 32,  Hamburg": [
+   53.5589799,
+   10.012761
   ]
  },
  "verworfen": {
@@ -154968,7 +155231,7 @@
    "url": "https://www.immowelt.de/expose/857caf97-c7bc-4fbd-a299-cdd7afdf39d6"
   }
  },
- "aktualisiert": "2026-12-26T17:01+00:00",
+ "aktualisiert": "2026-12-26T20:49+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -163563,9 +163826,9 @@
    },
    "alster": {
     "miete": {
-     "aktiv": 46,
-     "qm": 16.63,
-     "neu": 0,
+     "aktiv": 47,
+     "qm": 16.67,
+     "neu": 1,
      "weg": 10,
      "runter": 0,
      "hoch": 0
@@ -163581,17 +163844,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 778,
+     "aktiv": 783,
      "qm": 15.92,
-     "neu": 5,
+     "neu": 10,
      "weg": 79,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1659,
-     "qm": 5163.04,
-     "neu": 28,
+     "aktiv": 1660,
+     "qm": 5163.82,
+     "neu": 29,
      "weg": 119,
      "runter": 1,
      "hoch": 0
@@ -172917,7 +173180,22 @@
    "2026-12-26",
    1,
    2
+  ],
+  "3734777c636bf05f": [
+   "2026-12-26",
+   1,
+   2
+  ],
+  "1eb321233b899ea3": [
+   "2026-12-26",
+   3,
+   2
+  ],
+  "ad8ed253de2302d9": [
+   "2026-12-26",
+   2,
+   2
   ]
  },
- "letzte_mail": "2026-12-26T17:00+00:00"
+ "letzte_mail": "2026-12-26T20:48+00:00"
 }
