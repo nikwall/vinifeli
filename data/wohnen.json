@@ -150817,6 +150817,366 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400597484": {
+   "id": "immoscout24:400597484",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400597484",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1662.0,
+   "flaeche": 120.0,
+   "zimmer": 4.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Hoheluft-Ost",
+   "strasse": null,
+   "erstmals": "2026-12-27",
+   "zuletzt": "2026-12-27",
+   "lat": 53.58343,
+   "lon": 9.97522,
+   "lage": "stadtteil",
+   "stadtteil": "Hoheluft-Ost",
+   "bahn": {
+    "name": "Hoheluftbrücke",
+    "linien": [
+     "U3"
+    ],
+    "min": 11
+   },
+   "schule": {
+    "name": "Grund- und Stadtteilschule Eppendorf",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400595980": {
+   "id": "immoscout24:400595980",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400595980",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 795000.0,
+   "flaeche": 96.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Winterhude",
+   "strasse": null,
+   "erstmals": "2026-12-27",
+   "zuletzt": "2026-12-27",
+   "lat": 53.59639,
+   "lon": 10.00383,
+   "lage": "stadtteil",
+   "stadtteil": "Winterhude",
+   "bahn": {
+    "name": "Hudtwalckerstraße",
+    "linien": [
+     "U1"
+    ],
+    "min": 9
+   },
+   "schule": {
+    "name": "Schule Alsterdorfer Straße",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400599305": {
+   "id": "immoscout24:400599305",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400599305",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1890.0,
+   "flaeche": 98.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Bergstedt",
+   "strasse": "Wohldorfer Damm 1a",
+   "erstmals": "2026-12-27",
+   "zuletzt": "2026-12-27",
+   "lat": 53.67176,
+   "lon": 10.12507,
+   "lage": "adresse",
+   "stadtteil": "Bergstedt",
+   "bahn": {
+    "name": "Hoisbüttel",
+    "linien": [
+     "U1"
+    ],
+    "min": 27
+   },
+   "schule": {
+    "name": "Schule Bergstedt",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:170439967": {
+   "id": "immoscout24:170439967",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/170439967",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1900.0,
+   "flaeche": 80.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Stellingen",
+   "strasse": "Eschenholt 21a",
+   "erstmals": "2026-12-27",
+   "zuletzt": "2026-12-27",
+   "lat": 53.58815,
+   "lon": 9.92398,
+   "lage": "adresse",
+   "stadtteil": "Stellingen",
+   "bahn": {
+    "name": "Stellingen (Arenen)",
+    "linien": [
+     "S2",
+     "S3",
+     "S5"
+    ],
+    "min": 7
+   },
+   "schule": {
+    "name": "Schule Molkenbuhrstraße",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400598666": {
+   "id": "immoscout24:400598666",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400598666",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 997.0,
+   "flaeche": 85.0,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Winterhude",
+   "strasse": null,
+   "erstmals": "2026-12-27",
+   "zuletzt": "2026-12-27",
+   "lat": 53.59639,
+   "lon": 10.00383,
+   "lage": "stadtteil",
+   "stadtteil": "Winterhude",
+   "bahn": {
+    "name": "Hudtwalckerstraße",
+    "linien": [
+     "U1"
+    ],
+    "min": 9
+   },
+   "schule": {
+    "name": "Schule Alsterdorfer Straße",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:2562kdbsb1xi": {
+   "id": "immowelt:2562kdbsb1xi",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/2562kdbsb1xi",
+   "typ": "miete",
+   "art": "Stadthaus",
+   "preis": 2150.0,
+   "flaeche": 104.0,
+   "zimmer": 4.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "21077",
+   "stadtteil_text": "Eißendorf",
+   "strasse": null,
+   "erstmals": "2026-12-27",
+   "zuletzt": "2026-12-27",
+   "lat": 53.43569,
+   "lon": 9.95064,
+   "lage": "plz",
+   "stadtteil": "Eißendorf",
+   "bahn": {
+    "name": "Harburg Rathaus",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 55
+   },
+   "schule": {
+    "name": "Schule Marmstorf",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400601945": {
+   "id": "immoscout24:400601945",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400601945",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1930.0,
+   "flaeche": 107.32,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Dürrbachtal",
+   "strasse": null,
+   "erstmals": "2026-12-27",
+   "zuletzt": "2026-12-27",
+   "lat": 49.82262,
+   "lon": 9.90864,
+   "lage": "stadtteil",
+   "stadtteil": "Dürrbachtal",
+   "bahn": {
+    "name": "Würzburg-Zell",
+    "linien": [
+     "Bahn"
+    ],
+    "min": 43
+   },
+   "schule": {
+    "name": "Grundschule Dürrbachgrund",
+    "min": 25,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400602526": {
+   "id": "immoscout24:400602526",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400602526",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1330.0,
+   "flaeche": 93.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Sankt Pauli",
+   "strasse": null,
+   "erstmals": "2026-12-27",
+   "zuletzt": "2026-12-27",
+   "lat": 53.54587,
+   "lon": 9.9666,
+   "lage": "stadtteil",
+   "stadtteil": "Sankt Pauli",
+   "bahn": {
+    "name": "Landungsbrücken",
+    "linien": [
+     "S1",
+     "S2",
+     "S3",
+     "S5",
+     "S7",
+     "U3"
+    ],
+    "min": 4
+   },
+   "schule": {
+    "name": "Grundschule St.Pauli",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -153655,6 +154015,14 @@
   "Grotelertwiete 00,  Hamburg": [
    53.4534703,
    9.9389434
+  ],
+  "Wohldorfer Damm 1a,  Hamburg": [
+   53.6717573,
+   10.1250659
+  ],
+  "Eschenholt 21a,  Hamburg": [
+   53.5881518,
+   9.923975
   ]
  },
  "verworfen": {
@@ -156859,7 +157227,7 @@
    "url": "https://www.immowelt.de/expose/72483ba9-1585-43bf-84e2-ace91d6f78a0"
   }
  },
- "aktualisiert": "2026-12-27T18:01+00:00",
+ "aktualisiert": "2026-12-27T22:09+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -165600,9 +165968,9 @@
   "2026-12-27": {
    "scheideweg": {
     "miete": {
-     "aktiv": 17,
-     "qm": 17.46,
-     "neu": 0,
+     "aktiv": 18,
+     "qm": 16.76,
+     "neu": 1,
      "weg": 1,
      "runter": 0,
      "hoch": 0
@@ -165618,9 +165986,9 @@
    },
    "eimsbuettel": {
     "miete": {
-     "aktiv": 60,
+     "aktiv": 62,
      "qm": 16.62,
-     "neu": 1,
+     "neu": 3,
      "weg": 2,
      "runter": 0,
      "hoch": 0
@@ -165636,17 +166004,17 @@
    },
    "alster": {
     "miete": {
-     "aktiv": 45,
-     "qm": 16.67,
-     "neu": 0,
+     "aktiv": 46,
+     "qm": 16.63,
+     "neu": 1,
      "weg": 2,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 53,
-     "qm": 8625.0,
-     "neu": 0,
+     "aktiv": 54,
+     "qm": 8601.29,
+     "neu": 1,
      "weg": 2,
      "runter": 0,
      "hoch": 0
@@ -165654,17 +166022,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 771,
+     "aktiv": 777,
      "qm": 15.92,
-     "neu": 8,
+     "neu": 14,
      "weg": 20,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1641,
+     "aktiv": 1642,
      "qm": 5156.25,
-     "neu": 22,
+     "neu": 23,
      "weg": 42,
      "runter": 0,
      "hoch": 0
@@ -165708,9 +166076,9 @@
    },
    "w_alle": {
     "miete": {
-     "aktiv": 100,
-     "qm": 12.68,
-     "neu": 1,
+     "aktiv": 101,
+     "qm": 12.72,
+     "neu": 2,
      "weg": 1,
      "runter": 0,
      "hoch": 0
@@ -174895,7 +175263,37 @@
    "2026-12-27",
    2,
    2
+  ],
+  "d66267cfc76227a6": [
+   "2026-12-27",
+   1,
+   2
+  ],
+  "39f06ca9456b9351": [
+   "2026-12-27",
+   1,
+   2
+  ],
+  "a282b4fcebb9f3de": [
+   "2026-12-27",
+   3,
+   2
+  ],
+  "660e4f19ea8c2589": [
+   "2026-12-27",
+   1,
+   2
+  ],
+  "cde2c3025417ddaa": [
+   "2026-12-27",
+   1,
+   2
+  ],
+  "bda8380a7de7ed71": [
+   "2026-12-27",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-27T18:00+00:00"
+ "letzte_mail": "2026-12-27T22:07+00:00"
 }
