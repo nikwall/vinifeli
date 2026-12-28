@@ -152,7 +152,7 @@ def kitas(details: dict) -> list:
         zusatz = p.get("Zusatztextkita") or ""
         kinder = p.get("Anzahl_betreuter_Kinder")
         flaeche = p.get("Pädagogische_Fläche_in_qm")
-        name = re.sub(r"\s+", " ", re.sub(r"^KiTa\s+|^KiGa\s+", "", p["Name"])).strip()
+        name = re.sub(r"\s+", " ", re.sub(r"^KiTa\s+(?!und )|^KiGa\s+", "", p["Name"])).strip()
         aus.append({
             "id": f"k{kid}", "art": "kita", "name": name,
             "adresse": f"{p['Strasse']} {p['Hausnr']}", "plz": p["PLZ"], "stadtteil": d.get("stadtteil"),

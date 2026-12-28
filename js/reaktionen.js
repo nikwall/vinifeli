@@ -18,10 +18,18 @@ export async function ladeReaktionen() {
     abruf("fz_kommentare?select=id,angebot,name,text,erstellt&order=erstellt.asc").then(pruefen).then((r) => r.json()),
   ]);
   const likes = new Map();
-  for (const z of l) (likes.get(z.angebot) ?? likes.set(z.angebot, new Set()).get(z.angebot)).add(z.name);
+  const weg = new Map();
+  const da = new Map();
+  for (const z of l) {
+    const [, art, id] = z.angebot.match(/^(weg|da):(.+)$/) ?? [];
+    if (!art || !/^\d{4}-\d\d-\d\d$/.test(z.name)) continue;
+    const m = art === "weg" ? weg : da;
+    if (z.name > (m.get(id) ?? "")) m.set(id, z.name);
+  }
+  for (const z of l) if (!/^(weg|da):/.test(z.angebot)) (likes.get(z.angebot) ?? likes.set(z.angebot, new Set()).get(z.angebot)).add(z.name);
   const kommentare = new Map();
   for (const z of k) (kommentare.get(z.angebot) ?? kommentare.set(z.angebot, []).get(z.angebot)).push(z);
-  return { likes, kommentare, verfuegbar: true };
+  return { likes, kommentare, weg, da, verfuegbar: true };
 }
 
 export async function setzeLike(angebot, name, an) {
@@ -30,6 +38,23 @@ export async function setzeLike(angebot, name, an) {
   } else {
     await abruf(`fz_likes?angebot=eq.${encodeURIComponent(angebot)}&name=eq.${encodeURIComponent(name)}`, { method: "DELETE" }).then(pruefen);
   }
+}
+
+// Ist ein Inserat noch online? Die Antwort steht in derselben Tabelle wie die Likes, als
+// "weg:<Inserat>" oder "da:<Inserat>" mit dem Tag statt eines Namens. pipeline/meldungen.py liest sie.
+const loesche = (angebot) => abruf(`fz_likes?angebot=eq.${encodeURIComponent(angebot)}`, { method: "DELETE" }).then(pruefen);
+
+export async function meldeWeg(angebot, tag) {
+  await setzeLike(`weg:${angebot}`, tag, true);
+}
+
+export async function meldeDa(angebot, tag) {
+  await loesche(`weg:${angebot}`);
+  await setzeLike(`da:${angebot}`, tag, true);
+}
+
+export async function nimmWegZurueck(angebot) {
+  await loesche(`weg:${angebot}`);
 }
 
 export async function schreibeKommentar(angebot, name, text) {

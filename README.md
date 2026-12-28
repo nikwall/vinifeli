@@ -9,8 +9,8 @@ Private App mit mehreren Bereichen: Advent, Wohnen (Hamburg, Würzburg, Lünebur
 - `js/vergleich.js`: Umrechnung zwischen Miete und Kauf.
 - `js/einordnung.js`: größte Stärke und Schwäche je Inserat.
 - `js/markt.js`: Marktverlauf. `js/karte.js`: Karte Wohnen. `js/kartenbasis.js`: Parks und Gewässer für alle Karten. `js/vorschule.js`: Bereich Vorschule. `js/reaktionen.js`: Likes und Kommentare (Supabase, Tabellen in `tools/supabase.sql`).
-- `data/staedte.json`: die Städte. `data/<stadt>/`: öffentliche Daten (Stadtteile, Grundschulen, Haltestellen, Preise, Luft) und die Schnellauswahlen in `gebiete.json`. `data/hamburg/vorschule.json`: Kitas und Vorschulklassen.
-- `data/wohnen.json`: Angebote, Einstellungen und der tägliche Marktverlauf (`verlauf`), öffentlich lesbar.
+- `data/staedte.json`: die Städte. `data/<stadt>/`: öffentliche Daten (Stadtteile, Grundschulen, Haltestellen, Preise, Luft) und die Schnellauswahlen in `gebiete.json`. `data/hamburg/vorschule.json`: Kitas und Vorschulklassen. `data/hamburg/vorschulgruppen.json`: von Hand recherchiert, ob die Vorschulkinder einer Kita unter sich sind; `tools/vorschule_holen.py` fasst die Datei nicht an.
+- `data/wohnen.json`: Angebote, Einstellungen, Rückmeldungen (`meldungen`) und Tageszahlen (`verlauf`), öffentlich lesbar.
 - `pipeline/`: holt Suchauftrags-Mails ab, liest sie, reichert sie an, schreibt `data/wohnen.json`.
 - `tools/geodaten_holen.py`, `tools/staedte_holen.py`, `tools/vorschule_holen.py`: erneuern die öffentlichen Daten, etwa einmal im Jahr.
 - `.geheim/`: Startwerte, nicht im Repository.
@@ -22,14 +22,21 @@ Portale: Sie landen als Mail in einem eigenen Postfach, GitHub Actions liest es 
 
 GitHub Secrets: `FZ_IMAP_HOST`, `FZ_IMAP_USER`, `FZ_IMAP_PASSWORT`.
 
+## Wann ein Angebot verschwindet
+
+Ob ein Inserat noch online ist, darf die App nicht selbst prüfen. Es fällt heraus, sobald
+- jemand in der App „Nicht mehr online“ antippt (gilt für alle, `pipeline/meldungen.py`), oder
+- der letzte Hinweis zu lange her ist: Miete 21 Tage, Kauf und gemerkte Angebote 45 Tage (`GILT_TAGE` in `pipeline/aktualisieren.py`).
+
+Die Marktansicht zählt nur neu gemeldete Inserate der letzten 28 Tage mit ihrem ersten Preis. So hängt sie nicht davon ab, wann ein altes herausfällt.
+
 ## Morgennachricht
 
 Jeden Morgen gegen 7 Uhr schickt `pipeline/morgen.py` (Workflow `morgen.yml`) eine WhatsApp: neue und
-vom Markt genommene Angebote des Vortags in Nachbarschaft Scheideweg und Greater Eimsbüttel, dazu der Link zur App.
+als „nicht mehr online“ gemeldete Angebote des Vortags in Nachbarschaft Scheideweg und Greater Eimsbüttel, dazu der Link zur App.
 Versand über CallMeBot. Jede Person schickt dem Bot einmal „I allow callmebot to send me messages“ und
 bekommt einen Schlüssel. Secret `FZ_WHATSAPP`, eine Zeile je Person: `+491701234567 123456`.
 Probelauf ohne Versand: `python pipeline/morgen.py --zeigen`.
-„Vom Markt“ heißt: 45 Tage nicht mehr gemeldet. Die Portale sagen nicht, wann ein Inserat verschwindet.
 
 ## Lokal starten
 

@@ -23,6 +23,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).parent))
 from anreichern import ORTE, anreichern  # noqa: E402
 from lesen import URL, aufloesen, lies_mail  # noqa: E402
+import meldungen  # noqa: E402
 import privat  # noqa: E402
 from verlauf import tagesstand  # noqa: E402
 
@@ -30,7 +31,12 @@ WURZEL = Path(__file__).resolve().parent.parent
 STAND = WURZEL / "data" / "wohnen.json"
 START = WURZEL / ".geheim" / "einstellungen.json"
 PFLICHT = ("typ", "preis", "flaeche")
-INSERAT_GILT_TAGE = 45  # ohne neuen Hinweis gilt ein Inserat danach als weg
+# So lange gilt ein Inserat nach dem letzten Hinweis noch als online. Eine Schätzung, denn die Portale
+# melden nur neue Inserate und verbieten automatische Prüfungen.
+# Miete: 70 % der Hamburger Makler vermieten in bis zu drei Wochen (IVD Nord, September 2026).
+# Kauf: 2025 standen Wohnungen in Hamburg im Schnitt 83 Tage online, Häuser 64 (GeoMap, Von Poll).
+GILT_TAGE = {"miete": 21, "kauf": 45}
+GILT_TAGE_GEMERKT = 45  # was jemand gemerkt hat, verschwindet nicht so früh
 ZIMMER_HOECHSTENS = 12  # darüber sind es praktisch nur Zinshäuser
 LESER = 2  # Version des Einlesens: Steigt sie, werden Mails ohne Treffer noch einmal gelesen
 MAILS_TAGE = 14  # so weit zurück schaut jeder Lauf ins Postfach
@@ -162,15 +168,29 @@ def einordnen(stand: dict, neu: list[dict], quelle: str) -> tuple[int, dict]:
 
 
 def ablauf(stand: dict) -> None:
+    """Entscheidet je Inserat, ob es noch angezeigt wird, allein aus Hinweisen und Rückmeldungen.
+
+    `weg_am` ist der Tag der Meldung oder der Tag, an dem die Frist ablief; `weg_durch` sagt, was galt.
+    Nur „meldung“ ist eine Beobachtung, „frist“ ist eine Annahme und zählt in keiner Statistik.
+    """
     tag = heute_datum()
-    grenze = (tag - dt.timedelta(days=INSERAT_GILT_TAGE)).isoformat()
-    for a in stand["angebote"].values():
-        war_aktiv = a.get("aktiv", True)
-        a["aktiv"] = a["zuletzt"] >= grenze
-        if war_aktiv and not a["aktiv"]:
-            a["weg_am"] = tag.isoformat()
-        elif a["aktiv"]:
+    m = stand.get("meldungen") or {"weg": {}, "da": {}, "gemerkt": []}
+    gemerkt = set(m["gemerkt"])
+    for id_, a in stand["angebote"].items():
+        zuletzt = max(a["zuletzt"], m["da"].get(id_, ""))
+        gemeldet = m["weg"].get(id_)
+        tage = GILT_TAGE[a["typ"]]
+        if id_ in gemerkt:
+            tage = max(tage, GILT_TAGE_GEMERKT)
+        ende = dt.date.fromisoformat(zuletzt) + dt.timedelta(days=tage + 1)
+        if gemeldet and gemeldet >= zuletzt:
+            a.update(aktiv=False, weg_am=gemeldet, weg_durch="meldung")
+        elif ende <= tag:
+            a.update(aktiv=False, weg_am=ende.isoformat(), weg_durch="frist")
+        else:
+            a["aktiv"] = True
             a.pop("weg_am", None)
+            a.pop("weg_durch", None)
 
 
 def main() -> None:
@@ -189,6 +209,8 @@ def main() -> None:
             privat.lauf(privat_mails)
         except Exception as e:  # der private Bereich darf den Rest nie aufhalten
             print(f"Privater Bereich: Fehler ({type(e).__name__}).")
+    if (neu := meldungen.holen(stand["angebote"], heute())) is not None:
+        stand["meldungen"] = neu
     ablauf(stand)
     einst = stand["einstellungen"]
     stand.setdefault("verlauf", {})[heute()] = tagesstand(stand["angebote"], heute(), einst["muss"], einst.get("bestand_bis"))

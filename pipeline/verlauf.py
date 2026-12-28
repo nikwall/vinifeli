@@ -1,4 +1,8 @@
-"""Hält den Marktverlauf fest: je Tag, Gebiet und Art die Zahl der Angebote und den Preis.
+"""Hält je Tag, Gebiet und Art fest, was neu gemeldet und was als weg gemeldet wurde.
+
+Davon lebt die Morgennachricht. Die Marktansicht der App rechnet selbst, aus den neu gemeldeten
+Inseraten (js/markt.js). `aktiv` und `qm` hängen davon ab, wie lange ein Inserat als online gilt,
+sagen also wenig über den Markt; sie bleiben nur für ältere Fassungen der App stehen.
 
 Ein Tagesstand wird nicht nachträglich neu berechnet. Spätere Läufe am selben Tag
 überschreiben nur den Eintrag dieses Tages.
@@ -46,7 +50,7 @@ def tagesstand(angebote: dict, tag: str, muss: dict, bestand_bis: str | None = N
                     "aktiv": len(aktiv),
                     "qm": round(statistics.median(a["preis"] / a["flaeche"] for a in aktiv), 2) if aktiv else None,
                     "neu": sum(a.get("erstmals") == tag and tag > (bestand_bis or "") for a in menge),
-                    "weg": sum(a.get("weg_am") == tag for a in menge),
+                    "weg": sum(a.get("weg_am") == tag and a.get("weg_durch") == "meldung" for a in menge),
                     "runter": sum(x[0] for x in aenderung),
                     "hoch": sum(x[1] for x in aenderung),
                 }

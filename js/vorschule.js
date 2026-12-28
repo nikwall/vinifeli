@@ -17,6 +17,12 @@ const icon = (n) => `<svg viewBox="0 0 24 24" width="22" height="22" fill="none"
 const GANZTAG = { offen: "Offene Ganztagsschule (GBS)", "GTS teilweise gebunden": "Teilweise gebundener Ganztag", "GTS voll gebunden": "Gebundener Ganztag" };
 const km = (m) => (m < 1000 ? `${Math.round(m / 10) * 10} m` : `${zahl(m / 1000, 1)} km`);
 
+// Viele Nummern stehen im Kita-Infosystem ohne Vorwahl, am Handy ginge der Anruf dann ins Leere.
+function telLink(tel) {
+  const n = String(tel).replace(/[^\d+]/g, "");
+  return `tel:${/^[0+]/.test(n) ? n : `040${n}`}`;
+}
+
 function schwerpunkte(x) {
   const t = [];
   if (x.art === "kita") {
@@ -44,6 +50,16 @@ function zeile2(x) {
   if (x.schueler) t.push(`${zahl(x.schueler)} Kinder`);
   t.push(x.frei ? "Privatschule" : "staatlich");
   return t.join(" · ");
+}
+
+// Verbringen die Vorschulkinder den Tag unter sich? Recherche je Kita in data/hamburg/vorschulgruppen.json.
+const EIGEN = new Set(["eigen", "vermutlich"]);
+
+function unterSich(x, vg) {
+  if (x.art === "schule") return "<b>Eigene Vorschulklasse</b> von 8 bis 13 Uhr. Wie der Nachmittag läuft, sagt die Schule";
+  const g = vg.kitas[x.id];
+  if (!g) return "Dazu haben wir nichts gefunden, nachfragen";
+  return `<b>${esc(vg.stufen[g.stufe])}.</b> ${esc(g.text)} <a href="${esc(g.quelle)}" target="_blank" rel="noopener noreferrer">Quelle</a>`;
 }
 
 function gruppe(x) {
@@ -89,8 +105,10 @@ export async function zeigeVorschule(wurzel) {
   const r = await fetch("data/hamburg/vorschule.json");
   if (!r.ok) throw new Error(`vorschule.json: ${r.status}`);
   const d = await r.json();
+  // Fehlt die Recherche, bleibt der Bereich trotzdem benutzbar.
+  const vg = await fetch("data/hamburg/vorschulgruppen.json").then((x) => (x.ok ? x.json() : null)).catch(() => null) ?? { stufen: {}, kitas: {} };
   const alle = [...d.schulen, ...d.kitas];
-  const z = { art: "alle", weite: 3000, klein: false, profil: false, sort: "nah", offen: null, blatt: null, ansicht: "liste" };
+  const z = { art: "alle", weite: 3000, eigen: false, klein: false, profil: false, sort: "nah", offen: null, blatt: null, ansicht: "liste" };
   let karte = null;
   let karteLaedt = null;
   const tage = Math.ceil((FRIST - new Date()) / 864e5);
@@ -106,6 +124,7 @@ export async function zeigeVorschule(wurzel) {
           <table>
             <thead><tr><td></td><th>Kita</th><th>Vorschulklasse</th></tr></thead>
             <tbody>
+              <tr><th>Unter sich</th><td>selten den ganzen Tag, meist nur stundenweise</td><td>ja, von 8 bis 13 Uhr</td></tr>
               <tr><th>Gruppe</th><td>etwa 20–21 Kinder</td><td>etwa 19–23 Kinder</td></tr>
               <tr><th>Personal</th><td>eine Fachkraft für etwa 10 Kinder</td><td>eine Lehrkraft je Klasse, nachmittags eine Kraft für 12–14 Kinder</td></tr>
               <tr><th>Zeiten</th><td>wie im Kita-Gutschein</td><td>8–13 Uhr, Betreuung 6–18 Uhr möglich</td></tr>
@@ -128,6 +147,9 @@ export async function zeigeVorschule(wurzel) {
             <button data-weite="2000" aria-pressed="false">2 km</button>
             <button data-weite="3000" aria-pressed="true">3 km</button>
           </div>
+        </div>
+        <div class="filter zweite">
+          <button class="chip" data-schalter="eigen" aria-pressed="false">Eigene Vorschulgruppe</button>
           <button class="chip" data-schalter="klein" aria-pressed="false">Klein</button>
           <button class="chip" data-schalter="profil" aria-pressed="false">Mit Profil</button>
         </div>
@@ -139,8 +161,17 @@ export async function zeigeVorschule(wurzel) {
             <option value="platz">Meiste m² je Kind</option>
           </select>
         </div>
+        <details id="fragen" class="vergleich" hidden>
+          <summary>Vier Fragen für den Anruf</summary>
+          <ol>
+            <li>Haben die Vorschulkinder einen eigenen Raum und eigene Fachkräfte?</li>
+            <li>Von wann bis wann sind sie am Tag unter sich, auch beim Essen und draußen?</li>
+            <li>Wie viele Kinder sind in der Gruppe, und kommt sie im Sommer 2027 sicher zustande?</li>
+            <li>Nehmt ihr Kinder nur für das letzte Jahr auf, und bis wann melden wir uns an?</li>
+          </ol>
+        </details>
         <div id="liste" class="liste"></div>
-        <p class="m-grenzen">Kinderzahl, Fläche und Angebot: Geoportal Hamburg (Erhebung 1.3.2026), Träger und Website: Kita-Infosystem. Schwerpunkte und Gruppengrößen sind Stichworte von den Websites der Einrichtungen, also Selbstauskünfte. Fehlt etwas, stand dort nichts Eindeutiges. Laufzeit zu Fuß mit Kind, Luftlinie plus 30 %.</p>
+        <p class="m-grenzen">Ob die Vorschulkinder unter sich sind, steht so auf den Websites der Kitas (gelesen im Dezember 2026) und ist nicht telefonisch geprüft. Kinderzahl, Fläche und Angebot: Geoportal Hamburg (Erhebung 1.3.2026), Träger und Website: Kita-Infosystem. Schwerpunkte und Gruppengrößen sind Stichworte von den Websites der Einrichtungen, also Selbstauskünfte. Fehlt etwas, stand dort nichts Eindeutiges. Laufzeit zu Fuß mit Kind, Luftlinie plus 30 %.</p>
       </section>
       <section class="v-karte" aria-label="Karte">
         <div id="vs-karte"></div>
@@ -160,6 +191,7 @@ export async function zeigeVorschule(wurzel) {
     return alle.filter((x) => {
       if (z.art !== "alle" && x.art !== z.art) return false;
       if (x.m > z.weite) return false;
+      if (z.eigen && !EIGEN.has(vg.kitas[x.id]?.stufe)) return false;
       if (z.klein && !(x.art === "kita" && x.kinder && x.kinder <= KLEIN)) return false;
       if (z.profil && !schwerpunkte(x).length) return false;
       return true;
@@ -175,15 +207,18 @@ export async function zeigeVorschule(wurzel) {
   function kachel(x) {
     const offen = z.offen === x.id || z.blatt === x.id;
     const s = schwerpunkte(x);
+    const { stufe, tel = x.tel } = vg.kitas[x.id] ?? {};
     return `
     <article class="kand ${x.art}" data-id="${esc(x.id)}">
       <button class="kand-kopf" aria-expanded="${offen}">
         <span class="kand-name">${x.art === "schule" ? '<i class="s-marke">S</i>' : ""}${esc(x.name)}</span>
         <span class="kand-weg">${x.min} Min</span>
         <span class="kand-z2">${zeile2(x)}</span>
+        ${EIGEN.has(stufe) ? `<span class="kand-eigen">${esc(vg.stufen[stufe])}</span>` : ""}
         ${s.length ? `<span class="kand-z3">${esc(s.slice(0, 3).join(" · "))}</span>` : ""}
       </button>
       ${offen ? `<dl class="kand-detail">
+        <dt>Vorschulkinder unter sich?</dt><dd>${unterSich(x, vg)}</dd>
         <dt>Gruppengröße</dt><dd>${esc(gruppe(x))}</dd>
         <dt>Schwerpunkt</dt><dd>${s.length ? esc(s.join(" · ")) : "Nichts Eindeutiges gefunden"}</dd>
         <dt>Angebot</dt><dd>${angebot(x)}</dd>
@@ -193,7 +228,7 @@ export async function zeigeVorschule(wurzel) {
       </dl>
       <div class="kand-links">
         ${x.web ? `<a class="zum-inserat" href="${esc(x.web.startsWith("http") ? x.web : `https://${x.web}`)}" target="_blank" rel="noopener noreferrer">Website</a>` : ""}
-        ${x.tel ? `<a class="zum-inserat" href="tel:${esc(String(x.tel).replace(/[^\d+]/g, ""))}">Anrufen</a>` : ""}
+        ${tel ? `<a class="zum-inserat" href="${esc(telLink(tel))}">Anrufen</a>` : ""}
       </div>` : ""}
     </article>`;
   }
@@ -206,6 +241,7 @@ export async function zeigeVorschule(wurzel) {
     const liste = sichtbar().sort(SORT[z.sort]);
     const k = liste.filter((x) => x.art === "kita").length;
     el("#anzahl").textContent = `${k} Kitas, ${liste.length - k} Schulen`;
+    el("#fragen").hidden = !z.eigen;
     el("#liste").innerHTML = liste.length ? liste.map(kachel).join("") : `<p class="leer">Nichts mit dieser Auswahl.</p>`;
     karte?.getSource("orte")?.setData(punkte(liste));
     blatt();

@@ -3,8 +3,8 @@ import { STANDARD, bewerte, eichung, kostensatz } from "./vergleich.js";
 import { einordnen } from "./einordnung.js";
 import { baueKarte } from "./karte.js";
 import { zeigeMarkt } from "./markt.js";
-import { ladeReaktionen, loescheKommentar, schreibeKommentar, setzeLike } from "./reaktionen.js";
-import { esc, eur, merken, tausend, zahl } from "./format.js";
+import { ladeReaktionen, loescheKommentar, meldeDa, meldeWeg, nimmWegZurueck, schreibeKommentar, setzeLike } from "./reaktionen.js";
+import { esc, eur, merken, tagKurz, tausend, zahl } from "./format.js";
 
 const LAUT = 65; // ab hier: Niveau einer Hauptverkehrsstraße
 const NEU_TAGE = 3;
@@ -67,6 +67,13 @@ function vor(d) {
   return std < 24 ? `vor ${std} Std` : `vor ${Math.round(std / 24)} Tagen`;
 }
 
+const heuteIso = () => new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Berlin" });
+
+function vorTagen(iso) {
+  const n = Math.round((new Date(heuteIso()) - new Date(iso)) / 864e5);
+  return n <= 0 ? "heute" : n === 1 ? "gestern" : `vor ${n} Tagen`;
+}
+
 function standText(stand, geprueft) {
   if (!stand.letzte_mail) return { an: false, text: `Stand ${wann(new Date(stand.aktualisiert))} · einmalig erfasst` };
   const mail = new Date(stand.letzte_mail);
@@ -102,17 +109,20 @@ async function baueStadt(wurzel, stand, stadt, staedte, stadtWechseln, geprueft)
 
   const z = {
     typ: "alle", garten: false, ruhig: false, gemerkt: false, sort: "beste", offen: null, blatt: null, ansicht: "liste",
+    besucht: null, frage: null, // Inserat, das gerade geöffnet wurde, und Inserat, nach dem gefragt wird
     aktiv: gespeichert ? new Set(gespeichert) : mengeVon(gebiete.find((g) => g.id === stadt.standardGebiet)),
     name: merken.lesen("fz_name", ""),
     annahmen: { ...STANDARD, ...merken.lesen("fz_annahmen", {}), grest: stadt.grest },
   };
-  let r = { likes: new Map(), kommentare: new Map(), verfuegbar: false };
+  let r = { likes: new Map(), kommentare: new Map(), weg: new Map(), da: new Map(), verfuegbar: false };
   let karte = null;
   let karteLaedt = null;
   const einst = stand.einstellungen;
   // Bis zu diesem Tag gilt alles als Ausgangsbestand, nicht als neu (erste Lieferungen der Suchaufträge).
   const grundTag = stand.einstellungen.bestand_bis ?? Object.keys(stand.verlauf || {}).sort()[0];
-  const alle = Object.values(stand.angebote).filter((a) => a.aktiv && a.ort === stadt.name && a.lat != null && a.flaeche >= einst.muss.flaeche && (a.zimmer ?? 99) >= einst.muss.zimmer && !ohneDraussen(a));
+  // Für den Markt zählt alles, was je gemeldet wurde, für die Liste nur, was noch online sein dürfte.
+  const gemeldet = Object.values(stand.angebote).filter((a) => a.ort === stadt.name && a.flaeche >= einst.muss.flaeche && (a.zimmer ?? 99) >= einst.muss.zimmer);
+  const alle = gemeldet.filter((a) => a.aktiv && a.lat != null && !ohneDraussen(a));
   const eich = eichung(alle, preise.werte);
   let bewertet = [];
 
@@ -162,6 +172,7 @@ async function baueStadt(wurzel, stand, stadt, staedte, stadtWechseln, geprueft)
         <button data-ansicht="markt" aria-current="false">${icon("markt")}<span>Markt</span></button>
       </nav>
     </div>
+    <div id="leiste" class="ad-toast" role="status" hidden></div>
     <dialog id="annahmen" class="dialog"></dialog>
     <dialog id="namen" class="dialog klein">
       <form method="dialog" class="dlg">
@@ -181,8 +192,13 @@ async function baueStadt(wurzel, stand, stadt, staedte, stadtWechseln, geprueft)
     return gebiete.find((g) => { const m = mengeVon(g); return m.size === z.aktiv.size && [...m].every((n) => z.aktiv.has(n)); }) ?? null;
   }
 
+  // Letzter Hinweis, dass es das Inserat gibt: aus einer Mail oder von jemandem, der nachgesehen hat.
+  const zuletzt = (a) => { const d = r.da.get(a.id) ?? ""; return d > a.zuletzt ? d : a.zuletzt; };
+  const istWeg = (a) => (r.weg.get(a.id) ?? "") >= zuletzt(a);
+
   function sichtbar() {
     return bewertet.filter(({ a }) => {
+      if (istWeg(a)) return false;
       if (!z.aktiv.has(a.stadtteil)) return false;
       if (z.typ !== "alle" && a.typ !== z.typ) return false;
       if (z.garten && !a.garten) return false;
@@ -225,7 +241,7 @@ async function baueStadt(wurzel, stand, stadt, staedte, stadtWechseln, geprueft)
         <div class="z2">${merkmale.join(" · ")}</div>
         <div class="pro"><i aria-hidden="true">▲</i><span>${esc(o.staerke)}</span></div>
         <div class="contra"><i aria-hidden="true">▼</i><span>${esc(o.schwaeche)}</span></div>
-        <div class="z5"><span>${bezug}</span>${nk ? `<span class="nk">${nk} ${nk === 1 ? "Kommentar" : "Kommentare"}</span>` : ""}</div>
+        <div class="z5"><span>${bezug}</span><span class="alter">${vorTagen(zuletzt(a))}</span>${nk ? `<span class="nk">${nk} ${nk === 1 ? "Kommentar" : "Kommentare"}</span>` : ""}</div>
       </button>
       ${r.verfuegbar ? `<button class="herz ${ich ? "an" : ""}" aria-pressed="${ich}" aria-label="Gefällt mir">${HERZ}<span>${n || ""}</span></button>` : ""}
       ${offen ? `<div class="kachel-detail">${detail(x)}</div>` : ""}
@@ -258,8 +274,18 @@ async function baueStadt(wurzel, stand, stadt, staedte, stadtWechseln, geprueft)
       <dl>${zeilen.join("")}</dl>
       ${weitere.length ? `<ul class="weitere">${weitere.join("")}</ul>` : ""}
       <p class="klein">${fakten.join(" · ")}</p>
-      ${a.url ? `<a class="zum-inserat" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">Zum Inserat</a>` : ""}
+      <p class="klein">${r.da.get(a.id) && r.da.get(a.id) >= a.zuletzt ? "Von euch zuletzt online gesehen" : "Zuletzt vom Portal gemeldet"}: ${tagKurz(zuletzt(a))} (${vorTagen(zuletzt(a))})</p>
+      ${online(a)}
       ${kommentare(a)}`;
+  }
+
+  function online(a) {
+    const link = a.url ? `<a class="zum-inserat" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">Zum Inserat</a>` : "";
+    if (!r.verfuegbar) return link;
+    if (z.frage === a.id) {
+      return `<div class="online-frage" role="group" aria-label="War das Inserat noch online?"><b>War es noch online?</b><button class="zum-inserat" data-online="ja">Ja</button><button class="zum-inserat" data-online="nein">Nein</button></div>`;
+    }
+    return `<div class="online-zeile">${link}<button class="zum-inserat leise" data-online="nein">Nicht mehr online</button></div>`;
   }
 
   function kommentare(a) {
@@ -290,14 +316,17 @@ async function baueStadt(wurzel, stand, stadt, staedte, stadtWechseln, geprueft)
 
   function blattZeichnen() {
     const b = el("#blatt");
-    const x = z.blatt && bewertet.find((e) => e.a.id === z.blatt);
+    const x = z.blatt && bewertet.find((e) => e.a.id === z.blatt && !istWeg(e.a));
     b.hidden = !x;
     b.innerHTML = x ? `<button class="blatt-zu" aria-label="Schließen">×</button>${kachel(x)}` : "";
   }
 
   function marktZeichnen() {
     const g = gebietAktuell() ?? gebiete.find((x) => x.stadtteile === null);
-    zeigeMarkt(el("#markt"), stand.verlauf, g);
+    const menge = mengeVon(g);
+    zeigeMarkt(el("#markt"), g.stadtteile === null ? gemeldet : gemeldet.filter((a) => menge.has(a.stadtteil)), g, {
+      bestandBis: grundTag, heute: Object.keys(stand.verlauf).sort().at(-1), muss: einst.muss,
+    });
   }
 
   function allesZeichnen() {
@@ -433,7 +462,61 @@ async function baueStadt(wurzel, stand, stadt, staedte, stadtWechseln, geprueft)
     }
   }
 
+  // ---------------------------------------------------------------- Noch online?
+
+  // Die App darf die Portale nicht selbst abfragen. Wer von einem Inserat zurückkommt, weiß es aber.
+  function zurueckVomInserat() {
+    if (document.visibilityState !== "visible" || !z.besucht) return;
+    z.frage = z.besucht;
+    z.besucht = null;
+    listeZeichnen();
+    blattZeichnen();
+  }
+
+  let leisteUhr;
+  function leiste(text, zurueck) {
+    const l = el("#leiste");
+    l.innerHTML = `<span>${esc(text)}</span>${zurueck ? '<button class="link">Rückgängig</button>' : ""}`;
+    l.hidden = false;
+    l.querySelector("button")?.addEventListener("click", () => { l.hidden = true; zurueck(); });
+    clearTimeout(leisteUhr);
+    leisteUhr = setTimeout(() => { l.hidden = true; }, 7000);
+  }
+
+  // Ändert erst die Anzeige, dann die Datenbank, und nimmt die Anzeige bei einem Fehler zurück.
+  async function onlineAendern(id, aendern, speichern) {
+    const vorher = { weg: r.weg.get(id), da: r.da.get(id) };
+    aendern();
+    allesZeichnen();
+    try {
+      await speichern();
+      return true;
+    } catch (e) {
+      console.error(e);
+      for (const k of ["weg", "da"]) if (vorher[k] == null) r[k].delete(id); else r[k].set(id, vorher[k]);
+      allesZeichnen();
+      leiste("Konnte nicht gespeichert werden");
+      return false;
+    }
+  }
+
+  async function onlineAntwort(id, noch) {
+    const tag = heuteIso();
+    z.frage = null;
+    if (noch) {
+      await onlineAendern(id, () => { r.weg.delete(id); r.da.set(id, tag); }, () => meldeDa(id, tag));
+      return;
+    }
+    z.offen = null;
+    z.blatt = null;
+    if (await onlineAendern(id, () => r.weg.set(id, tag), () => meldeWeg(id, tag))) {
+      leiste("Für alle ausgeblendet", () => onlineAendern(id, () => r.weg.delete(id), () => nimmWegZurueck(id)));
+    }
+  }
+
   // ---------------------------------------------------------------- Bedienung
+
+  document.addEventListener("visibilitychange", zurueckVomInserat);
 
   wurzel.addEventListener("click", (e) => {
     const ziel = e.target;
@@ -473,6 +556,9 @@ async function baueStadt(wurzel, stand, stadt, staedte, stadtWechseln, geprueft)
     const weg = ziel.closest(".k-weg");
     if (weg) { kommentarWeg(id, Number(weg.dataset.k)); return; }
     if (ziel.closest(".herz")) { herz(id); return; }
+    if (ziel.closest("a.zum-inserat")) { z.besucht = id; return; }
+    const antwort = ziel.closest("[data-online]");
+    if (antwort) { onlineAntwort(id, antwort.dataset.online === "ja"); return; }
     if (ziel.closest(".kachel-kopf")) offenSetzen(id, false);
   });
   wurzel.addEventListener("submit", (e) => {
@@ -501,7 +587,7 @@ async function baueStadt(wurzel, stand, stadt, staedte, stadtWechseln, geprueft)
     el('[data-schalter="gemerkt"]').hidden = false;
     allesZeichnen();
   }).catch((e) => console.warn("Likes und Kommentare nicht erreichbar:", e.message));
-  return () => { karte?.entfernen(); karte = null; };
+  return () => { document.removeEventListener("visibilitychange", zurueckVomInserat); karte?.entfernen(); karte = null; };
 }
 
 // ------------------------------------------------------------------ Annahmen
@@ -525,6 +611,8 @@ function annahmenDialog(d, z, eich, stadt, preise, nachAenderung) {
       <button type="button" class="link" id="zurueck">Auf Standard zurücksetzen</button>
       <h3>So wird gerechnet</h3>
       <p>Ein Kaufpreis entspricht einer Miete, wenn beide im Jahr gleich viel kosten. Der Wertzuwachs ist der größte Hebel, deshalb steht bei jedem Inserat die Spanne für einen Punkt mehr oder weniger. Grunderwerbsteuer ${esc(stadt.name)}: ${zahl(stadt.grest, 1)} %.</p>
+      <h3>Noch online?</h3>
+      <p>Die Portale verbieten automatische Prüfungen. Ein Angebot verschwindet deshalb, wenn einer von euch „Nicht mehr online“ antippt, sonst nach einer Frist ohne neuen Hinweis: Miete 21 Tage, Kauf und gemerkte Angebote 45 Tage. In Hamburg sind die meisten Mietwohnungen nach drei Wochen vergeben (IVD Nord 2026), Kaufwohnungen standen 2025 im Schnitt 83 Tage online (GeoMap, Von Poll).</p>
       <h3>Grenzen</h3>
       <p>${preise.ebene === "stadt" ? `Für ${esc(stadt.name)} nennt die Quelle nur einen Wert für die ganze Stadt, „teuer“ und „günstig“ beziehen sich hier also auf den Stadtschnitt. ` : ""}Die Vergleichswerte stammen von immobilienpreise-2026.de (2026). Die Seite legt ihre Methode nicht offen und mittelt über alle Größen und Baujahre. Ihr Niveau ist deshalb auf die beobachteten Inserate geeicht (Miete × ${zahl(eich.miete, 2)}, Kauf × ${zahl(eich.kauf, 2)}). „Teuer“ und „günstig“ heißen: mehr als 10 % über oder unter diesem Wert.</p>
       <p class="klein">${stadt.laerm === "hamburg" ? "Lärm: Strategische Lärmkarte 2022, lauteste Klasse im Umkreis von 25 m" : "Lärm: Europäische Umweltagentur, nur kartierte Hauptstraßen"} · Luft: NO₂-Modell 2024 des Umweltbundesamts (1 km), Messstationen 2025 · Karte: OpenStreetMap, OpenFreeMap · Bauzins: Dr. Klein (9.10.2026), Interhyp (10.9.2026).</p>

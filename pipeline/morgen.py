@@ -10,8 +10,8 @@ einen eigenen Schlüssel. Die Empfänger stehen im GitHub Secret FZ_WHATSAPP, ei
 Das Protokoll von GitHub Actions ist öffentlich: Es nennt keine Nummer und keinen Schlüssel.
 
 Die Zahlen stammen aus dem Marktverlauf in data/wohnen.json (`verlauf`), also nur Angebote ab
-der Mindestgröße. „Vom Markt“ heißt: ein Inserat wurde 45 Tage lang nicht mehr gemeldet. Die
-Portale sagen nicht, wann eins wirklich verschwindet.
+der Mindestgröße. „Nicht mehr online“ steht nur da, wenn es jemand in der App gemeldet hat. Die
+Portale sagen nicht, wann ein Inserat verschwindet.
 """
 from __future__ import annotations
 
@@ -67,7 +67,8 @@ def nachricht(tag: dt.date) -> str:
         if not werte:
             bloecke.append(f"*{titel.get(g, g)}*\nkeine Daten")
             continue
-        bloecke.append(f"*{titel[g]}*\nneu: {zeile(werte, 'neu')}\nvom Markt: {zeile(werte, 'weg')}")
+        weg = zeile(werte, "weg")
+        bloecke.append(f"*{titel[g]}*\nneu: {zeile(werte, 'neu')}" + (f"\nnicht mehr online: {weg}" if weg != "0" else ""))
     return "\n\n".join([kopf, *bloecke, APP])
 
 
