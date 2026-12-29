@@ -156072,6 +156072,95 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:d4baff1f-b43f-4ee6-88a9-499d58b96591": {
+   "id": "immowelt:d4baff1f-b43f-4ee6-88a9-499d58b96591",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/d4baff1f-b43f-4ee6-88a9-499d58b96591",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 649700.0,
+   "flaeche": 140.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22119",
+   "stadtteil_text": "Horn",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.55632,
+   "lon": 10.10876,
+   "lage": "plz",
+   "stadtteil": "Horn",
+   "bahn": {
+    "name": "Legienstraße",
+    "linien": [
+     "U2",
+     "U4"
+    ],
+    "min": 22
+   },
+   "schule": {
+    "name": "Brüder-Grimm-Schule",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400675220": {
+   "id": "immoscout24:400675220",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400675220",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 849000.0,
+   "flaeche": 108.87,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Groß Borstel",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.6086,
+   "lon": 9.98694,
+   "lage": "stadtteil",
+   "stadtteil": "Groß Borstel",
+   "bahn": {
+    "name": "Lattenkamp (Sporthalle)",
+    "linien": [
+     "U1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Moderne Schule Hamburg (Grundschule)",
+    "min": 10,
+    "traeger": "frei"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -162223,9 +162312,14 @@
    "grund": "Katalog-Neubau",
    "tag": "2026-12-29",
    "url": "https://www.immowelt.de/expose/7637bbd1-2a86-4e40-81b9-c77762b237d1"
+  },
+  "immowelt:d8f22941-cbb0-4050-a619-978222f92bbf": {
+   "grund": "Tauschwohnung",
+   "tag": "2026-12-29",
+   "url": "https://www.immowelt.de/expose/d8f22941-cbb0-4050-a619-978222f92bbf"
   }
  },
- "aktualisiert": "2026-12-29T09:34+00:00",
+ "aktualisiert": "2026-12-29T10:02+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -171392,9 +171486,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1568,
+     "aktiv": 1570,
      "qm": 5144.75,
-     "neu": 8,
+     "neu": 10,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180350,9 +180444,29 @@
    "2026-12-29",
    0,
    2
+  ],
+  "fbc185a68ea9d40a": [
+   "2026-12-29",
+   0,
+   2
+  ],
+  "05870da4ff3cde35": [
+   "2026-12-29",
+   1,
+   2
+  ],
+  "8fb28a45a7ee4b0c": [
+   "2026-12-29",
+   1,
+   2
+  ],
+  "4131200d3e726bfa": [
+   "2026-12-29",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T09:34+00:00",
+ "letzte_mail": "2026-12-29T10:02+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
