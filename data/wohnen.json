@@ -161088,7 +161088,7 @@
   },
   "immowelt:1a86330d-7afb-42b0-8ebc-f50fcd70d41b": {
    "grund": "Mehrfamilienhaus",
-   "tag": "2026-12-04",
+   "tag": "2026-12-29",
    "url": "https://www.immowelt.de/expose/1a86330d-7afb-42b0-8ebc-f50fcd70d41b"
   },
   "immowelt:d437368f-7ce2-41ca-b9b6-7c45afdfc3fe": {
@@ -162405,9 +162405,14 @@
    "grund": "Tauschwohnung",
    "tag": "2026-12-29",
    "url": "https://www.immowelt.de/expose/d8f22941-cbb0-4050-a619-978222f92bbf"
+  },
+  "immowelt:8b3c067e-bf38-422f-ab3a-bd06d8ce4107": {
+   "grund": "Mehrfamilienhaus",
+   "tag": "2026-12-29",
+   "url": "https://www.immowelt.de/expose/8b3c067e-bf38-422f-ab3a-bd06d8ce4107"
   }
  },
- "aktualisiert": "2026-12-29T10:34+00:00",
+ "aktualisiert": "2026-12-29T11:05+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -180572,9 +180577,24 @@
    "2026-12-29",
    0,
    2
+  ],
+  "57b1b8cb4190b86d": [
+   "2026-12-29",
+   2,
+   2
+  ],
+  "8f103f6e051015a6": [
+   "2026-12-29",
+   0,
+   2
+  ],
+  "c558eb6ec501d752": [
+   "2026-12-29",
+   0,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T10:34+00:00",
+ "letzte_mail": "2026-12-29T11:05+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
