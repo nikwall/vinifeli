@@ -162080,9 +162080,14 @@
    "grund": "unvollständig",
    "tag": "2026-12-29",
    "url": "https://www.immobilienscout24.de/expose/400653984"
+  },
+  "immowelt:7637bbd1-2a86-4e40-81b9-c77762b237d1": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-29",
+   "url": "https://www.immowelt.de/expose/7637bbd1-2a86-4e40-81b9-c77762b237d1"
   }
  },
- "aktualisiert": "2026-12-29T07:02+00:00",
+ "aktualisiert": "2026-12-29T07:31+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -180172,9 +180177,14 @@
    "2026-12-29",
    1,
    2
+  ],
+  "748f80d55ddf5207": [
+   "2026-12-29",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T07:02+00:00",
+ "letzte_mail": "2026-12-29T07:31+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
