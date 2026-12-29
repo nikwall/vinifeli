@@ -157139,6 +157139,95 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:3ee50f0e-d9ee-4016-9441-8bd128732a3b": {
+   "id": "immowelt:3ee50f0e-d9ee-4016-9441-8bd128732a3b",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/3ee50f0e-d9ee-4016-9441-8bd128732a3b",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 948000.0,
+   "flaeche": 183.0,
+   "zimmer": 9.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "21147",
+   "stadtteil_text": "Hausbruch",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.48335,
+   "lon": 9.85374,
+   "lage": "plz",
+   "stadtteil": "Hausbruch",
+   "bahn": {
+    "name": "Neugraben",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 17
+   },
+   "schule": {
+    "name": "Ganztagsgrundschule Am Johannisland",
+    "min": 13,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:ba83c393-1067-4eac-9e29-f04d7d71201f": {
+   "id": "immowelt:ba83c393-1067-4eac-9e29-f04d7d71201f",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/ba83c393-1067-4eac-9e29-f04d7d71201f",
+   "typ": "kauf",
+   "art": null,
+   "preis": 668300.0,
+   "flaeche": 115.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22399",
+   "stadtteil_text": "Poppenbüttel",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.66478,
+   "lon": 10.07231,
+   "lage": "plz",
+   "stadtteil": "Poppenbüttel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 33
+   },
+   "schule": {
+    "name": "Grundschule Poppenbüttel",
+    "min": 14,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -163320,7 +163409,7 @@
    "url": "https://www.immowelt.de/expose/f89a7883-8c36-4120-9064-7e5d1f880af2"
   }
  },
- "aktualisiert": "2026-12-29T15:06+00:00",
+ "aktualisiert": "2026-12-29T15:41+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -172487,9 +172576,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1585,
-     "qm": 5145.27,
-     "neu": 25,
+     "aktiv": 1587,
+     "qm": 5154.49,
+     "neu": 27,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -181605,9 +181694,19 @@
    "2026-12-29",
    1,
    2
+  ],
+  "693cf2335bb47575": [
+   "2026-12-29",
+   0,
+   2
+  ],
+  "9f0967a2bef5cff0": [
+   "2026-12-29",
+   2,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T15:06+00:00",
+ "letzte_mail": "2026-12-29T15:41+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
