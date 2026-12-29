@@ -155846,6 +155846,94 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:26urtznmb9pa": {
+   "id": "immowelt:26urtznmb9pa",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/26urtznmb9pa",
+   "typ": "miete",
+   "art": null,
+   "preis": 995.0,
+   "flaeche": 88.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": "97072",
+   "stadtteil_text": "Sanderau",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 49.77852,
+   "lon": 9.94121,
+   "lage": "stadtteil",
+   "stadtteil": "Sanderau",
+   "bahn": {
+    "name": "Fechenbachstraße",
+    "linien": [
+     "Straba"
+    ],
+    "min": 5
+   },
+   "schule": {
+    "name": "Steinbachtal-Burkarder-Grundschule",
+    "min": 17,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400668345": {
+   "id": "immoscout24:400668345",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400668345",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1097.0,
+   "flaeche": 80.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Lokstedt",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.60163,
+   "lon": 9.96031,
+   "lage": "stadtteil",
+   "stadtteil": "Lokstedt",
+   "bahn": {
+    "name": "Hagendeel",
+    "linien": [
+     "U2"
+    ],
+    "min": 17
+   },
+   "schule": {
+    "name": "École Française de Hambourg",
+    "min": 6,
+    "traeger": "frei"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -161994,7 +162082,7 @@
    "url": "https://www.immobilienscout24.de/expose/400653984"
   }
  },
- "aktualisiert": "2026-12-29T05:43+00:00",
+ "aktualisiert": "2026-12-29T07:02+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -171117,9 +171205,9 @@
    },
    "eimsbuettel": {
     "miete": {
-     "aktiv": 19,
-     "qm": 16.67,
-     "neu": 0,
+     "aktiv": 20,
+     "qm": 16.65,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -171153,9 +171241,9 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 328,
+     "aktiv": 329,
      "qm": 16.05,
-     "neu": 7,
+     "neu": 8,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -171171,9 +171259,9 @@
    },
    "w_kern": {
     "miete": {
-     "aktiv": 22,
-     "qm": 13.81,
-     "neu": 0,
+     "aktiv": 23,
+     "qm": 13.5,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -171189,9 +171277,9 @@
    },
    "w_familie": {
     "miete": {
-     "aktiv": 22,
-     "qm": 13.61,
-     "neu": 0,
+     "aktiv": 23,
+     "qm": 13.59,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -171207,9 +171295,9 @@
    },
    "w_alle": {
     "miete": {
-     "aktiv": 47,
-     "qm": 13.5,
-     "neu": 0,
+     "aktiv": 48,
+     "qm": 13.33,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180074,9 +180162,19 @@
    "2026-12-29",
    1,
    2
+  ],
+  "d484ac784a1a18ad": [
+   "2026-12-29",
+   1,
+   2
+  ],
+  "1556b6382bdd2fbf": [
+   "2026-12-29",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T05:43+00:00",
+ "letzte_mail": "2026-12-29T07:02+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
