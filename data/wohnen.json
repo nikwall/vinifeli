@@ -101492,7 +101492,7 @@
    "quelle": "immowelt",
    "url": "https://www.immowelt.de/expose/87c71641-b372-40e5-8458-a45fd042cb0e",
    "typ": "kauf",
-   "art": null,
+   "art": "Haus",
    "preis": 799000.0,
    "flaeche": 92.33,
    "zimmer": 3.0,
@@ -101512,7 +101512,7 @@
    "stadtteil_text": "Eimsbüttel",
    "strasse": null,
    "erstmals": "2026-12-04",
-   "zuletzt": "2026-12-04",
+   "zuletzt": "2026-12-29",
    "lat": 53.57179,
    "lon": 9.95825,
    "lage": "plz",
@@ -156249,6 +156249,94 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400675604": {
+   "id": "immoscout24:400675604",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400675604",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 400000.0,
+   "flaeche": 126.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Farmsen-Berne",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.61244,
+   "lon": 10.11577,
+   "lage": "stadtteil",
+   "stadtteil": "Farmsen-Berne",
+   "bahn": {
+    "name": "Farmsen",
+    "linien": [
+     "U1"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "August-Hermann-Francke-Schule Farmsen",
+    "min": 5,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immowelt:0a773ed2-7ff8-4323-a148-1ff1dded505b": {
+   "id": "immowelt:0a773ed2-7ff8-4323-a148-1ff1dded505b",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/0a773ed2-7ff8-4323-a148-1ff1dded505b",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 995000.0,
+   "flaeche": 174.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22397",
+   "stadtteil_text": "Lemsahl-Mellingstedt",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.70391,
+   "lon": 10.12512,
+   "lage": "plz",
+   "stadtteil": "Lemsahl-Mellingstedt",
+   "bahn": {
+    "name": "Ohlstedt",
+    "linien": [
+     "U1"
+    ],
+    "min": 21
+   },
+   "schule": {
+    "name": "Schule am Walde",
+    "min": 17,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -162412,7 +162500,7 @@
    "url": "https://www.immowelt.de/expose/8b3c067e-bf38-422f-ab3a-bd06d8ce4107"
   }
  },
- "aktualisiert": "2026-12-29T11:05+00:00",
+ "aktualisiert": "2026-12-29T11:35+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -171579,9 +171667,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1571,
+     "aktiv": 1573,
      "qm": 5144.23,
-     "neu": 11,
+     "neu": 13,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180592,9 +180680,19 @@
    "2026-12-29",
    0,
    2
+  ],
+  "f73b018f2e56f49f": [
+   "2026-12-29",
+   1,
+   2
+  ],
+  "771b0e6af916378b": [
+   "2026-12-29",
+   2,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T11:05+00:00",
+ "letzte_mail": "2026-12-29T11:35+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
