@@ -155980,6 +155980,98 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:ebe8d90f-95ee-43c0-b74c-1f8935598c6e": {
+   "id": "immowelt:ebe8d90f-95ee-43c0-b74c-1f8935598c6e",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/ebe8d90f-95ee-43c0-b74c-1f8935598c6e",
+   "typ": "miete",
+   "art": null,
+   "preis": 650.0,
+   "flaeche": 167.0,
+   "zimmer": 7.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": "21335",
+   "stadtteil_text": "Oedeme",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.23001,
+   "lon": 10.37035,
+   "lage": "stadtteil",
+   "stadtteil": "Oedeme",
+   "bahn": {
+    "name": "Rehrweg",
+    "linien": [
+     "5017",
+     "5062",
+     "5073",
+     "5203"
+    ],
+    "min": 7,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "Grundschule Hasenburger Berg",
+    "min": 32,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:093118da-7774-4024-a781-fe8a9475db9d": {
+   "id": "immowelt:093118da-7774-4024-a781-fe8a9475db9d",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/093118da-7774-4024-a781-fe8a9475db9d",
+   "typ": "kauf",
+   "art": null,
+   "preis": 379000.0,
+   "flaeche": 100.5,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22159",
+   "stadtteil_text": "Farmsen-Berne",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.61374,
+   "lon": 10.11875,
+   "lage": "plz",
+   "stadtteil": "Farmsen-Berne",
+   "bahn": {
+    "name": "Farmsen",
+    "linien": [
+     "U1"
+    ],
+    "min": 12
+   },
+   "schule": {
+    "name": "Erich Kästner Schule",
+    "min": 1,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -162133,7 +162225,7 @@
    "url": "https://www.immowelt.de/expose/7637bbd1-2a86-4e40-81b9-c77762b237d1"
   }
  },
- "aktualisiert": "2026-12-29T09:04+00:00",
+ "aktualisiert": "2026-12-29T09:34+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -171300,9 +171392,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1567,
-     "qm": 5145.27,
-     "neu": 7,
+     "aktiv": 1568,
+     "qm": 5144.75,
+     "neu": 8,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -171382,9 +171474,9 @@
    },
    "l_gruen": {
     "miete": {
-     "aktiv": 8,
+     "aktiv": 9,
      "qm": 11.25,
-     "neu": 0,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -171400,9 +171492,9 @@
    },
    "l_alle": {
     "miete": {
-     "aktiv": 20,
+     "aktiv": 21,
      "qm": 11.25,
-     "neu": 0,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180238,9 +180330,29 @@
    "2026-12-29",
    1,
    2
+  ],
+  "19034590bfad09bf": [
+   "2026-12-29",
+   1,
+   2
+  ],
+  "a01108b6eb41e5e1": [
+   "2026-12-29",
+   1,
+   2
+  ],
+  "2cede1c9ebfb0158": [
+   "2026-12-29",
+   0,
+   2
+  ],
+  "98f76692bf1e5e4b": [
+   "2026-12-29",
+   0,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T09:04+00:00",
+ "letzte_mail": "2026-12-29T09:34+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
