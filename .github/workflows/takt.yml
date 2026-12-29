@@ -38,6 +38,7 @@ jobs:
       - name: Abruf starten, tagsüber von 6 bis 23 Uhr
         run: |
           stunde=$(TZ=Europe/Berlin date +%-H)
+          echo "In Berlin ist es $(TZ=Europe/Berlin date +%H:%M), Stunde $stunde."
           if [ "$stunde" -ge 6 ] && [ "$stunde" -lt 23 ]; then
             gh workflow run aktualisieren.yml
           else
