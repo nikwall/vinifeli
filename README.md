@@ -18,7 +18,7 @@ Private App mit mehreren Bereichen: Advent, Wohnen (Hamburg, Würzburg, Lünebur
 ## Automatik
 
 Die Portale verbieten automatische Abrufe. Darum kommen die Angebote über die Suchaufträge der
-Portale: Sie landen als Mail in einem eigenen Postfach, GitHub Actions liest es alle 30 Minuten von früh bis spät. Mails ohne erkanntes Angebot bleiben ungelesen.
+Portale: Sie landen als Mail in einem eigenen Postfach, GitHub Actions liest es alle 30 Minuten von 6 bis 23 Uhr. Den Takt gibt `takt.yml` vor, weil GitHub eigene Zeitpläne oft auslässt: Der Ablauf wartet mit dem Timer der Umgebung `takt`, startet den Abruf und dann sich selbst neu. Mails ohne erkanntes Angebot bleiben ungelesen.
 
 GitHub Secrets: `FZ_IMAP_HOST`, `FZ_IMAP_USER`, `FZ_IMAP_PASSWORT`.
 

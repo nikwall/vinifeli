@@ -1,0 +1,64 @@
+name: Takt
+
+# Startet den Abruf neuer Inserate alle 30 Minuten.
+#
+# GitHub lässt eigene Zeitpläne oft aus (November und Dezember 2026: im Mittel alle 9 Stunden ein Lauf).
+# Darum hält sich dieser Ablauf selbst am Leben: warten, den Abruf starten, den nächsten Takt starten.
+# Gewartet wird mit dem Timer der Umgebung „takt“ (Settings, Environments). Das belegt keinen Rechner.
+# Der Zeitplan unten ist nur das Sicherheitsnetz, falls die Kette einmal reißt.
+#
+# Anhalten: Actions, Takt, „Disable workflow“. Von Hand anstoßen: „Run workflow“.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 1,5,9,13,17,21 * * *"
+
+permissions:
+  actions: write
+
+# Es gibt immer nur eine Kette. Läufe des Zeitplans stehen für sich und brechen sie nicht ab.
+concurrency:
+  group: takt-${{ github.event_name == 'schedule' && github.run_id || 'kette' }}
+  cancel-in-progress: false
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+
+jobs:
+  takt:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment:
+      name: takt
+      deployment: false
+    steps:
+      - name: Abruf starten, tagsüber von 6 bis 23 Uhr
+        run: |
+          stunde=$(TZ=Europe/Berlin date +%-H)
+          if [ "$stunde" -ge 6 ] && [ "$stunde" -lt 23 ]; then
+            gh workflow run aktualisieren.yml
+          else
+            echo "Nachts kein Abruf."
+          fi
+      - name: Nächsten Takt starten
+        if: always()
+        run: |
+          for versuch in 1 2 3 4 5; do
+            gh workflow run takt.yml && exit 0
+            sleep 15
+          done
+          exit 1
+
+  wecken:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Kette neu starten, falls sie steht
+        run: |
+          offen=$(gh run list --workflow takt.yml --event workflow_dispatch --limit 10 --json status --jq '[.[] | select(.status != "completed")] | length')
+          echo "Offene Takte: $offen"
+          if [ "$offen" -eq 0 ]; then gh workflow run takt.yml; fi
