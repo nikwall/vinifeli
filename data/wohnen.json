@@ -156161,6 +156161,94 @@
     "traeger": "frei"
    },
    "aktiv": true
+  },
+  "immoscout24:400672466": {
+   "id": "immoscout24:400672466",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400672466",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 931.0,
+   "flaeche": 91.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Othmarschen",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.55506,
+   "lon": 9.88786,
+   "lage": "stadtteil",
+   "stadtteil": "Othmarschen",
+   "bahn": {
+    "name": "Othmarschen",
+    "linien": [
+     "S1"
+    ],
+    "min": 8
+   },
+   "schule": {
+    "name": "Schule Klein Flottbeker Weg",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:d08c199c-5b23-47be-a1fe-a26a5b7723d3": {
+   "id": "immowelt:d08c199c-5b23-47be-a1fe-a26a5b7723d3",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/d08c199c-5b23-47be-a1fe-a26a5b7723d3",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 400000.0,
+   "flaeche": 126.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22159",
+   "stadtteil_text": "Farmsen-Berne",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.61374,
+   "lon": 10.11875,
+   "lage": "plz",
+   "stadtteil": "Farmsen-Berne",
+   "bahn": {
+    "name": "Farmsen",
+    "linien": [
+     "U1"
+    ],
+    "min": 12
+   },
+   "schule": {
+    "name": "Erich Kästner Schule",
+    "min": 1,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -162319,7 +162407,7 @@
    "url": "https://www.immowelt.de/expose/d8f22941-cbb0-4050-a619-978222f92bbf"
   }
  },
- "aktualisiert": "2026-12-29T10:02+00:00",
+ "aktualisiert": "2026-12-29T10:34+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -171478,17 +171566,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 330,
-     "qm": 16.02,
-     "neu": 8,
+     "aktiv": 331,
+     "qm": 16.0,
+     "neu": 9,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1570,
-     "qm": 5144.75,
-     "neu": 10,
+     "aktiv": 1571,
+     "qm": 5144.23,
+     "neu": 11,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180464,9 +180552,29 @@
    "2026-12-29",
    1,
    2
+  ],
+  "8bfcf9495d88ae1a": [
+   "2026-12-29",
+   0,
+   2
+  ],
+  "b3fa9de150a05fcc": [
+   "2026-12-29",
+   1,
+   2
+  ],
+  "3d76d6329e70292c": [
+   "2026-12-29",
+   1,
+   2
+  ],
+  "d79413ebbb81f407": [
+   "2026-12-29",
+   0,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T10:02+00:00",
+ "letzte_mail": "2026-12-29T10:34+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
