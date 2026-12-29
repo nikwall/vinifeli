@@ -100611,7 +100611,7 @@
    "stadtteil_text": "Poppenbüttel",
    "strasse": null,
    "erstmals": "2026-12-04",
-   "zuletzt": "2026-12-04",
+   "zuletzt": "2026-12-29",
    "lat": 53.66478,
    "lon": 10.07231,
    "lage": "plz",
@@ -100628,9 +100628,7 @@
     "min": 14,
     "traeger": "staatlich"
    },
-   "aktiv": false,
-   "weg_am": "2026-12-26",
-   "weg_durch": "frist"
+   "aktiv": true
   },
   "immowelt:k16ce60adb7fd": {
    "id": "immowelt:k16ce60adb7fd",
@@ -162087,7 +162085,7 @@
    "url": "https://www.immowelt.de/expose/7637bbd1-2a86-4e40-81b9-c77762b237d1"
   }
  },
- "aktualisiert": "2026-12-29T07:31+00:00",
+ "aktualisiert": "2026-12-29T08:02+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -171246,8 +171244,8 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 329,
-     "qm": 16.05,
+     "aktiv": 330,
+     "qm": 16.02,
      "neu": 8,
      "weg": 0,
      "runter": 0,
@@ -180182,9 +180180,14 @@
    "2026-12-29",
    1,
    2
+  ],
+  "c892cd0db594b9b1": [
+   "2026-12-29",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T07:31+00:00",
+ "letzte_mail": "2026-12-29T08:02+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
