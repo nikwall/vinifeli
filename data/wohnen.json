@@ -155753,6 +155753,55 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400658425": {
+   "id": "immoscout24:400658425",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400658425",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 798.0,
+   "flaeche": 95.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Sankt Pauli",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.54587,
+   "lon": 9.9666,
+   "lage": "stadtteil",
+   "stadtteil": "Sankt Pauli",
+   "bahn": {
+    "name": "Landungsbrücken",
+    "linien": [
+     "S1",
+     "S2",
+     "S3",
+     "S5",
+     "S7",
+     "U3"
+    ],
+    "min": 4
+   },
+   "schule": {
+    "name": "Grundschule St.Pauli",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -161901,7 +161950,7 @@
    "url": "https://www.immobilienscout24.de/expose/400653984"
   }
  },
- "aktualisiert": "2026-12-28T23:51+00:00",
+ "aktualisiert": "2026-12-29T05:13+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -171060,9 +171109,9 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 327,
+     "aktiv": 328,
      "qm": 16.05,
-     "neu": 6,
+     "neu": 7,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -179971,9 +180020,14 @@
    "2026-12-29",
    1,
    2
+  ],
+  "0a92c749b65d519c": [
+   "2026-12-29",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-28T23:48+00:00",
+ "letzte_mail": "2026-12-29T05:13+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
