@@ -157585,6 +157585,94 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400693544": {
+   "id": "immoscout24:400693544",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400693544",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1033.07,
+   "flaeche": 118.2,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Neuenfelde",
+   "strasse": "Hasselwerder Str. 146",
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.52171,
+   "lon": 9.80288,
+   "lage": "adresse",
+   "stadtteil": "Neuenfelde",
+   "bahn": {
+    "name": "Blankenese",
+    "linien": [
+     "S1"
+    ],
+    "min": 78
+   },
+   "schule": {
+    "name": "Schule Arp-Schnitger-Stieg",
+    "min": 13,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400683381": {
+   "id": "immoscout24:400683381",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400683381",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1600.0,
+   "flaeche": 112.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Altstadt",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 49.79277,
+   "lon": 9.93144,
+   "lage": "stadtteil",
+   "stadtteil": "Altstadt",
+   "bahn": {
+    "name": "Dom",
+    "linien": [
+     "Straba"
+    ],
+    "min": 3
+   },
+   "schule": {
+    "name": "Grundschule Stadtmitte",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -160479,6 +160567,10 @@
   "Andreas-Grieser-Straße 28 b,  Würzburg": [
    49.7665869,
    9.9416992
+  ],
+  "Hasselwerder Str. 146,  Hamburg": [
+   53.5217069,
+   9.8028849
   ]
  },
  "verworfen": {
@@ -163778,7 +163870,7 @@
    "url": "https://www.immowelt.de/expose/f89a7883-8c36-4120-9064-7e5d1f880af2"
   }
  },
- "aktualisiert": "2026-12-29T18:39+00:00",
+ "aktualisiert": "2026-12-29T19:10+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -172937,9 +173029,9 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 338,
+     "aktiv": 339,
      "qm": 16.05,
-     "neu": 16,
+     "neu": 17,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -172955,9 +173047,9 @@
    },
    "w_kern": {
     "miete": {
-     "aktiv": 23,
-     "qm": 13.5,
-     "neu": 1,
+     "aktiv": 24,
+     "qm": 13.81,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -172991,9 +173083,9 @@
    },
    "w_alle": {
     "miete": {
-     "aktiv": 50,
-     "qm": 13.33,
-     "neu": 2,
+     "aktiv": 51,
+     "qm": 13.5,
+     "neu": 3,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -182118,9 +182210,19 @@
    "2026-12-29",
    1,
    2
+  ],
+  "c5da895cf16ff4ed": [
+   "2026-12-29",
+   1,
+   2
+  ],
+  "87428dd134aefcda": [
+   "2026-12-29",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T18:39+00:00",
+ "letzte_mail": "2026-12-29T19:09+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
