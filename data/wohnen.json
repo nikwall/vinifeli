@@ -4018,7 +4018,7 @@
    "stadtteil_text": "Lengfeld",
    "strasse": "Dr.-Georg-Teichtweier-Straße 7",
    "erstmals": "2026-11-09",
-   "zuletzt": "2026-11-09",
+   "zuletzt": "2026-12-29",
    "lat": 49.80454,
    "lon": 9.98826,
    "lage": "adresse",
@@ -4036,9 +4036,7 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": false,
-   "weg_am": "2026-12-01",
-   "weg_durch": "frist"
+   "aktiv": true
   },
   "immowelt:d3f2c4d9-87c0-4ff6-b31f-67597fcfa329": {
    "id": "immowelt:d3f2c4d9-87c0-4ff6-b31f-67597fcfa329",
@@ -157234,6 +157232,270 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400687725": {
+   "id": "immoscout24:400687725",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400687725",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2150.0,
+   "flaeche": 123.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Rahlstedt",
+   "strasse": "Alte Berner Straße 3",
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.62621,
+   "lon": 10.14046,
+   "lage": "adresse",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Berne",
+    "linien": [
+     "U1"
+    ],
+    "min": 2
+   },
+   "schule": {
+    "name": "August-Hermann-Francke-Schule Berne",
+    "min": 9,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400686008": {
+   "id": "immoscout24:400686008",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400686008",
+   "typ": "miete",
+   "art": "Maisonette",
+   "preis": 1900.0,
+   "flaeche": 110.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Groß Flottbek",
+   "strasse": "Strassweg 4",
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.56124,
+   "lon": 9.88051,
+   "lage": "adresse",
+   "stadtteil": "Groß Flottbek",
+   "bahn": {
+    "name": "Othmarschen",
+    "linien": [
+     "S1"
+    ],
+    "min": 6
+   },
+   "schule": {
+    "name": "Schule Windmühlenweg",
+    "min": 14,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400688780": {
+   "id": "immoscout24:400688780",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400688780",
+   "typ": "kauf",
+   "art": "Maisonette",
+   "preis": 889000.0,
+   "flaeche": 118.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Hohenfelde",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.56188,
+   "lon": 10.02119,
+   "lage": "stadtteil",
+   "stadtteil": "Hohenfelde",
+   "bahn": {
+    "name": "Uhlandstraße",
+    "linien": [
+     "U3"
+    ],
+    "min": 8
+   },
+   "schule": {
+    "name": "Heinrich-Wolgast-Schule",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:487a45a8-5558-40cb-923a-212917178e32": {
+   "id": "immowelt:487a45a8-5558-40cb-923a-212917178e32",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/487a45a8-5558-40cb-923a-212917178e32",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 986200.0,
+   "flaeche": 135.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22143",
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.60625,
+   "lon": 10.17001,
+   "lage": "plz",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Oldenfelde",
+    "linien": [
+     "U1"
+    ],
+    "min": 49
+   },
+   "schule": {
+    "name": "Grundschule Neurahlstedt",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:fd2df04b-5a5c-4b7a-b859-07f8823b1c83": {
+   "id": "immowelt:fd2df04b-5a5c-4b7a-b859-07f8823b1c83",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/fd2df04b-5a5c-4b7a-b859-07f8823b1c83",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 445000.0,
+   "flaeche": 99.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22453",
+   "stadtteil_text": "Niendorf",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.61835,
+   "lon": 9.96558,
+   "lage": "plz",
+   "stadtteil": "Niendorf",
+   "bahn": {
+    "name": "Niendorf Markt",
+    "linien": [
+     "U2"
+    ],
+    "min": 15
+   },
+   "schule": {
+    "name": "Schule Burgunderweg",
+    "min": 18,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400690322": {
+   "id": "immoscout24:400690322",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400690322",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1250.0,
+   "flaeche": 87.5,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Heidingsfeld",
+   "strasse": "Andreas-Grieser-Straße 28 b",
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 49.76659,
+   "lon": 9.9417,
+   "lage": "adresse",
+   "stadtteil": "Heidingsfeld",
+   "bahn": {
+    "name": "Andreas-Grieser-Straße",
+    "linien": [
+     "Straba"
+    ],
+    "min": 2
+   },
+   "schule": {
+    "name": "Walther-Volksschule",
+    "min": 16,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -160116,6 +160378,18 @@
   "Mützendorpsteed 30,  Hamburg": [
    53.6157015,
    10.0821694
+  ],
+  "Alte Berner Straße 3,  Hamburg": [
+   53.6262149,
+   10.1404591
+  ],
+  "Strassweg 4,  Hamburg": [
+   53.5612395,
+   9.8805073
+  ],
+  "Andreas-Grieser-Straße 28 b,  Würzburg": [
+   49.7665869,
+   9.9416992
   ]
  },
  "verworfen": {
@@ -163415,7 +163689,7 @@
    "url": "https://www.immowelt.de/expose/f89a7883-8c36-4120-9064-7e5d1f880af2"
   }
  },
- "aktualisiert": "2026-12-29T16:09+00:00",
+ "aktualisiert": "2026-12-29T16:39+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -172564,9 +172838,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 51,
-     "qm": 8625.0,
-     "neu": 0,
+     "aktiv": 52,
+     "qm": 8601.29,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -172574,17 +172848,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 335,
-     "qm": 16.0,
-     "neu": 13,
+     "aktiv": 337,
+     "qm": 16.05,
+     "neu": 15,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1587,
-     "qm": 5154.49,
-     "neu": 27,
+     "aktiv": 1590,
+     "qm": 5154.57,
+     "neu": 30,
      "weg": 0,
      "runter": 1,
      "hoch": 0
@@ -172610,8 +172884,8 @@
    },
    "w_familie": {
     "miete": {
-     "aktiv": 23,
-     "qm": 13.59,
+     "aktiv": 24,
+     "qm": 13.36,
      "neu": 1,
      "weg": 0,
      "runter": 0,
@@ -172628,9 +172902,9 @@
    },
    "w_alle": {
     "miete": {
-     "aktiv": 48,
+     "aktiv": 50,
      "qm": 13.33,
-     "neu": 1,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -181720,9 +181994,34 @@
    "2026-12-29",
    1,
    2
+  ],
+  "2357be7b7aa542dd": [
+   "2026-12-29",
+   1,
+   2
+  ],
+  "0f94231e01effae8": [
+   "2026-12-29",
+   2,
+   2
+  ],
+  "de1ee435fa85975f": [
+   "2026-12-29",
+   1,
+   2
+  ],
+  "945712563e4c22a6": [
+   "2026-12-29",
+   2,
+   2
+  ],
+  "7b9e84bda73e4551": [
+   "2026-12-29",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T16:08+00:00",
+ "letzte_mail": "2026-12-29T16:37+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
