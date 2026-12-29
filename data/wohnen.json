@@ -157673,6 +157673,141 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400696069": {
+   "id": "immoscout24:400696069",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400696069",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 679000.0,
+   "flaeche": 150.0,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Tonndorf",
+   "strasse": "Brunnenkoppel 18",
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.57833,
+   "lon": 10.10747,
+   "lage": "adresse",
+   "stadtteil": "Tonndorf",
+   "bahn": {
+    "name": "Trabrennbahn",
+    "linien": [
+     "U1"
+    ],
+    "min": 37
+   },
+   "schule": {
+    "name": "Grundschule Marienthal",
+    "min": 14,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400697153": {
+   "id": "immoscout24:400697153",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400697153",
+   "typ": "miete",
+   "art": "Maisonette",
+   "preis": 2000.0,
+   "flaeche": 126.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Bergedorf (Ortsteil)",
+   "strasse": "Vierlandenstraße 34",
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.48613,
+   "lon": 10.20971,
+   "lage": "adresse",
+   "stadtteil": "Bergedorf",
+   "bahn": {
+    "name": "Bergedorf",
+    "linien": [
+     "RE1",
+     "S2",
+     "S7"
+    ],
+    "min": 8
+   },
+   "schule": {
+    "name": "Rudolf-Steiner-Schule Bergedorf",
+    "min": 8,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400696609": {
+   "id": "immoscout24:400696609",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400696609",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1995.0,
+   "flaeche": 155.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Steilshoop",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.61068,
+   "lon": 10.05873,
+   "lage": "stadtteil",
+   "stadtteil": "Steilshoop",
+   "bahn": {
+    "name": "Rübenkamp (City Nord)",
+    "linien": [
+     "S1",
+     "S5"
+    ],
+    "min": 29
+   },
+   "schule": {
+    "name": "Schule Appelhoff",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -160571,6 +160706,10 @@
   "Hasselwerder Str. 146,  Hamburg": [
    53.5217069,
    9.8028849
+  ],
+  "Brunnenkoppel 18,  Hamburg": [
+   53.5783321,
+   10.1074736
   ]
  },
  "verworfen": {
@@ -163870,7 +164009,7 @@
    "url": "https://www.immowelt.de/expose/f89a7883-8c36-4120-9064-7e5d1f880af2"
   }
  },
- "aktualisiert": "2026-12-29T19:10+00:00",
+ "aktualisiert": "2026-12-29T20:43+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -173029,17 +173168,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 339,
-     "qm": 16.05,
-     "neu": 17,
+     "aktiv": 341,
+     "qm": 16.0,
+     "neu": 19,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1591,
-     "qm": 5154.49,
-     "neu": 31,
+     "aktiv": 1592,
+     "qm": 5149.88,
+     "neu": 32,
      "weg": 0,
      "runter": 1,
      "hoch": 0
@@ -182220,9 +182359,19 @@
    "2026-12-29",
    1,
    2
+  ],
+  "c6690c41a496463c": [
+   "2026-12-29",
+   1,
+   2
+  ],
+  "9edfd2a4be79e600": [
+   "2026-12-29",
+   2,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T19:09+00:00",
+ "letzte_mail": "2026-12-29T20:42+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
