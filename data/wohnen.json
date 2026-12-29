@@ -102184,7 +102184,7 @@
    "stadtteil_text": "Schützenplatz",
    "strasse": null,
    "erstmals": "2026-12-04",
-   "zuletzt": "2026-12-04",
+   "zuletzt": "2026-12-29",
    "lat": 53.2509,
    "lon": 10.42482,
    "lage": "stadtteil",
@@ -156518,6 +156518,50 @@
     "traeger": "frei"
    },
    "aktiv": true
+  },
+  "immowelt:45a04767-d0d9-47ab-bc36-e99140b6a3bd": {
+   "id": "immowelt:45a04767-d0d9-47ab-bc36-e99140b6a3bd",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/45a04767-d0d9-47ab-bc36-e99140b6a3bd",
+   "typ": "kauf",
+   "art": "Reihenhaus",
+   "preis": 525000.0,
+   "flaeche": 83.6,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22359",
+   "stadtteil_text": "Volksdorf",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.6531,
+   "lon": 10.16369,
+   "lage": "plz",
+   "stadtteil": "Volksdorf",
+   "bahn": {
+    "name": "Volksdorf",
+    "linien": [
+     "U1"
+    ],
+    "min": 4
+   },
+   "schule": {
+    "name": "Schule Ahrensburger Weg",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -162686,7 +162730,7 @@
    "url": "https://www.immowelt.de/expose/dfac3061-86d1-4d40-9a79-8c4449efd04d"
   }
  },
- "aktualisiert": "2026-12-29T12:35+00:00",
+ "aktualisiert": "2026-12-29T13:06+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -171853,9 +171897,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1575,
-     "qm": 5145.27,
-     "neu": 15,
+     "aktiv": 1576,
+     "qm": 5149.88,
+     "neu": 16,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180901,9 +180945,19 @@
    "2026-12-29",
    0,
    2
+  ],
+  "c6c83a891d06eafb": [
+   "2026-12-29",
+   1,
+   2
+  ],
+  "0658d1ca3961859f": [
+   "2026-12-29",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T12:05+00:00",
+ "letzte_mail": "2026-12-29T13:06+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
