@@ -155932,6 +155932,54 @@
     "traeger": "frei"
    },
    "aktiv": true
+  },
+  "immoscout24:400672223": {
+   "id": "immoscout24:400672223",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400672223",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 650.0,
+   "flaeche": 167.0,
+   "zimmer": 7.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": null,
+   "stadtteil_text": "Oedeme",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.23001,
+   "lon": 10.37035,
+   "lage": "stadtteil",
+   "stadtteil": "Oedeme",
+   "bahn": {
+    "name": "Rehrweg",
+    "linien": [
+     "5017",
+     "5062",
+     "5073",
+     "5203"
+    ],
+    "min": 7,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "Grundschule Hasenburger Berg",
+    "min": 32,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -162085,7 +162133,7 @@
    "url": "https://www.immowelt.de/expose/7637bbd1-2a86-4e40-81b9-c77762b237d1"
   }
  },
- "aktualisiert": "2026-12-29T08:02+00:00",
+ "aktualisiert": "2026-12-29T09:04+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -171342,9 +171390,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 25,
-     "qm": 4503.76,
-     "neu": 1,
+     "aktiv": 26,
+     "qm": 4374.22,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -171360,9 +171408,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 101,
-     "qm": 3708.33,
-     "neu": 1,
+     "aktiv": 102,
+     "qm": 3698.61,
+     "neu": 2,
      "weg": 0,
      "runter": 1,
      "hoch": 0
@@ -180185,9 +180233,14 @@
    "2026-12-29",
    1,
    2
+  ],
+  "83885c0f448e73f0": [
+   "2026-12-29",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T08:02+00:00",
+ "letzte_mail": "2026-12-29T09:04+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
