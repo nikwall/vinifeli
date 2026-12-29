@@ -157496,6 +157496,95 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400693448": {
+   "id": "immoscout24:400693448",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400693448",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 569000.0,
+   "flaeche": 138.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Lohbrügge",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.50769,
+   "lon": 10.17542,
+   "lage": "stadtteil",
+   "stadtteil": "Lohbrügge",
+   "bahn": {
+    "name": "Allermöhe",
+    "linien": [
+     "S2",
+     "S7"
+    ],
+    "min": 36
+   },
+   "schule": {
+    "name": "Grundschule Heidhorst",
+    "min": 17,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400651047": {
+   "id": "immoscout24:400651047",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400651047",
+   "typ": "miete",
+   "art": "Reihenhaus",
+   "preis": 2013.0,
+   "flaeche": 122.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Bramfeld",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.61683,
+   "lon": 10.07892,
+   "lage": "stadtteil",
+   "stadtteil": "Bramfeld",
+   "bahn": {
+    "name": "Hoheneichen",
+    "linien": [
+     "S1"
+    ],
+    "min": 36
+   },
+   "schule": {
+    "name": "Grundschule Bramfeld",
+    "min": 20,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -163689,7 +163778,7 @@
    "url": "https://www.immowelt.de/expose/f89a7883-8c36-4120-9064-7e5d1f880af2"
   }
  },
- "aktualisiert": "2026-12-29T16:39+00:00",
+ "aktualisiert": "2026-12-29T18:39+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -172848,17 +172937,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 337,
+     "aktiv": 338,
      "qm": 16.05,
-     "neu": 15,
+     "neu": 16,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1590,
-     "qm": 5154.57,
-     "neu": 30,
+     "aktiv": 1591,
+     "qm": 5154.49,
+     "neu": 31,
      "weg": 0,
      "runter": 1,
      "hoch": 0
@@ -182019,9 +182108,19 @@
    "2026-12-29",
    1,
    2
+  ],
+  "9d1324eebfb07e23": [
+   "2026-12-29",
+   1,
+   2
+  ],
+  "87a10e5fe2792c85": [
+   "2026-12-29",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T16:37+00:00",
+ "letzte_mail": "2026-12-29T18:39+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
