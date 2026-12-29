@@ -66509,7 +66509,7 @@
    "url": "https://www.immowelt.de/expose/87b5ab06-1a71-4a14-8f54-42d7e35ad581",
    "typ": "kauf",
    "art": "Reihenhaus",
-   "preis": 299000.0,
+   "preis": 269000.0,
    "flaeche": 91.7,
    "zimmer": 4.0,
    "etage": null,
@@ -66528,7 +66528,7 @@
    "stadtteil_text": "Heimfeld",
    "strasse": null,
    "erstmals": "2026-11-22",
-   "zuletzt": "2026-11-22",
+   "zuletzt": "2026-12-29",
    "lat": 53.46152,
    "lon": 9.93336,
    "lage": "plz",
@@ -66546,7 +66546,13 @@
     "min": 23,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": true,
+   "preis_verlauf": [
+    [
+     "2026-12-29",
+     299000.0
+    ]
+   ]
   },
   "immowelt:38432e82-aa28-487e-b68e-7d086a9030ff": {
    "id": "immowelt:38432e82-aa28-487e-b68e-7d086a9030ff",
@@ -163409,7 +163415,7 @@
    "url": "https://www.immowelt.de/expose/f89a7883-8c36-4120-9064-7e5d1f880af2"
   }
  },
- "aktualisiert": "2026-12-29T15:41+00:00",
+ "aktualisiert": "2026-12-29T16:09+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -172580,7 +172586,7 @@
      "qm": 5154.49,
      "neu": 27,
      "weg": 0,
-     "runter": 0,
+     "runter": 1,
      "hoch": 0
     }
    },
@@ -181704,9 +181710,19 @@
    "2026-12-29",
    2,
    2
+  ],
+  "25ffd3f413bf7205": [
+   "2026-12-29",
+   0,
+   2
+  ],
+  "467d6fe1394d8e7b": [
+   "2026-12-29",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T15:41+00:00",
+ "letzte_mail": "2026-12-29T16:08+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
