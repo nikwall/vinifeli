@@ -156562,6 +156562,183 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:e1c182f3-1ad2-4da7-be3f-6b87959912cb": {
+   "id": "immowelt:e1c182f3-1ad2-4da7-be3f-6b87959912cb",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/e1c182f3-1ad2-4da7-be3f-6b87959912cb",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 699000.0,
+   "flaeche": 134.77,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22143",
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.60625,
+   "lon": 10.17001,
+   "lage": "plz",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Oldenfelde",
+    "linien": [
+     "U1"
+    ],
+    "min": 49
+   },
+   "schule": {
+    "name": "Grundschule Neurahlstedt",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:ce770c99-a7c9-4b32-bfe3-d1785b11d75b": {
+   "id": "immowelt:ce770c99-a7c9-4b32-bfe3-d1785b11d75b",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/ce770c99-a7c9-4b32-bfe3-d1785b11d75b",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 298000.0,
+   "flaeche": 129.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22145",
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.55017,
+   "lon": 10.00132,
+   "lage": "plz",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Mönckebergstraße",
+    "linien": [
+     "U3"
+    ],
+    "min": 2
+   },
+   "schule": {
+    "name": "Heinrich-Wolgast-Schule",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400682028": {
+   "id": "immoscout24:400682028",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400682028",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 298000.0,
+   "flaeche": 129.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.60388,
+   "lon": 10.15815,
+   "lage": "stadtteil",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Oldenfelde",
+    "linien": [
+     "U1"
+    ],
+    "min": 40
+   },
+   "schule": {
+    "name": "Grundschule Neurahlstedt",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400681443": {
+   "id": "immoscout24:400681443",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400681443",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 798000.0,
+   "flaeche": 206.51,
+   "zimmer": 8.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Marmstorf",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.43776,
+   "lon": 9.96948,
+   "lage": "stadtteil",
+   "stadtteil": "Marmstorf",
+   "bahn": {
+    "name": "Harburg",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 42
+   },
+   "schule": {
+    "name": "Schule Marmstorf",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -162730,7 +162907,7 @@
    "url": "https://www.immowelt.de/expose/dfac3061-86d1-4d40-9a79-8c4449efd04d"
   }
  },
- "aktualisiert": "2026-12-29T13:06+00:00",
+ "aktualisiert": "2026-12-29T13:28+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -171897,9 +172074,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1576,
-     "qm": 5149.88,
-     "neu": 16,
+     "aktiv": 1580,
+     "qm": 5144.75,
+     "neu": 20,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180955,9 +181132,19 @@
    "2026-12-29",
    1,
    2
+  ],
+  "ed0fcdc85bd2c38b": [
+   "2026-12-29",
+   2,
+   2
+  ],
+  "fc278f473e1b122a": [
+   "2026-12-29",
+   2,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T13:06+00:00",
+ "letzte_mail": "2026-12-29T13:28+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
