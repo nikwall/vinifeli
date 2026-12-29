@@ -155802,6 +155802,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:f000df68-4928-44bc-8dfc-907efdefbb02": {
+   "id": "immowelt:f000df68-4928-44bc-8dfc-907efdefbb02",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/f000df68-4928-44bc-8dfc-907efdefbb02",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 695000.0,
+   "flaeche": 140.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22457",
+   "stadtteil_text": "Schnelsen",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.6418,
+   "lon": 9.91784,
+   "lage": "plz",
+   "stadtteil": "Schnelsen",
+   "bahn": {
+    "name": "Burgwedel",
+    "linien": [
+     "A1"
+    ],
+    "min": 14
+   },
+   "schule": {
+    "name": "Schule Anna-Susanna-Stieg",
+    "min": 2,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -161950,7 +161994,7 @@
    "url": "https://www.immobilienscout24.de/expose/400653984"
   }
  },
- "aktualisiert": "2026-12-29T05:13+00:00",
+ "aktualisiert": "2026-12-29T05:43+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -171117,9 +171161,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1566,
-     "qm": 5149.88,
-     "neu": 6,
+     "aktiv": 1567,
+     "qm": 5145.27,
+     "neu": 7,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180025,9 +180069,14 @@
    "2026-12-29",
    1,
    2
+  ],
+  "a4cec7211462ca46": [
+   "2026-12-29",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T05:13+00:00",
+ "letzte_mail": "2026-12-29T05:43+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
