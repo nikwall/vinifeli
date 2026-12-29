@@ -157051,6 +157051,94 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:28bfd062-763f-4b48-85f8-3eb3f4ee79d8": {
+   "id": "immowelt:28bfd062-763f-4b48-85f8-3eb3f4ee79d8",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/28bfd062-763f-4b48-85f8-3eb3f4ee79d8",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 595000.0,
+   "flaeche": 124.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22359",
+   "stadtteil_text": "Volksdorf",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 53.6531,
+   "lon": 10.16369,
+   "lage": "plz",
+   "stadtteil": "Volksdorf",
+   "bahn": {
+    "name": "Volksdorf",
+    "linien": [
+     "U1"
+    ],
+    "min": 4
+   },
+   "schule": {
+    "name": "Schule Ahrensburger Weg",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400687681": {
+   "id": "immoscout24:400687681",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400687681",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 299000.0,
+   "flaeche": 120.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Sanderau",
+   "strasse": null,
+   "erstmals": "2026-12-29",
+   "zuletzt": "2026-12-29",
+   "lat": 49.77852,
+   "lon": 9.94121,
+   "lage": "stadtteil",
+   "stadtteil": "Sanderau",
+   "bahn": {
+    "name": "Fechenbachstraße",
+    "linien": [
+     "Straba"
+    ],
+    "min": 5
+   },
+   "schule": {
+    "name": "Steinbachtal-Burkarder-Grundschule",
+    "min": 17,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -163232,7 +163320,7 @@
    "url": "https://www.immowelt.de/expose/f89a7883-8c36-4120-9064-7e5d1f880af2"
   }
  },
- "aktualisiert": "2026-12-29T14:38+00:00",
+ "aktualisiert": "2026-12-29T15:06+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -172399,9 +172487,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1584,
-     "qm": 5149.88,
-     "neu": 24,
+     "aktiv": 1585,
+     "qm": 5145.27,
+     "neu": 25,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -172417,9 +172505,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 49,
-     "qm": 4463.69,
-     "neu": 0,
+     "aktiv": 50,
+     "qm": 4386.25,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -172435,9 +172523,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 76,
-     "qm": 3768.8,
-     "neu": 0,
+     "aktiv": 77,
+     "qm": 3751.88,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -172453,9 +172541,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 135,
-     "qm": 3720.93,
-     "neu": 0,
+     "aktiv": 136,
+     "qm": 3708.44,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -181507,9 +181595,19 @@
    "2026-12-29",
    2,
    2
+  ],
+  "11dab5d2439db8d5": [
+   "2026-12-29",
+   1,
+   2
+  ],
+  "bd75111619234332": [
+   "2026-12-29",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-29T14:37+00:00",
+ "letzte_mail": "2026-12-29T15:06+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
