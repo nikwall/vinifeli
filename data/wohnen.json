@@ -159654,6 +159654,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:d2e54a33-3d2b-4f34-a840-e020ff9ca9f6": {
+   "id": "immowelt:d2e54a33-3d2b-4f34-a840-e020ff9ca9f6",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/d2e54a33-3d2b-4f34-a840-e020ff9ca9f6",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1300.0,
+   "flaeche": 82.13,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22041",
+   "stadtteil_text": "Wandsbek",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.57547,
+   "lon": 10.07881,
+   "lage": "plz",
+   "stadtteil": "Wandsbek",
+   "bahn": {
+    "name": "Wandsbek Markt",
+    "linien": [
+     "U1"
+    ],
+    "min": 15
+   },
+   "schule": {
+    "name": "Katholische Schule St. Joseph - Wandsbek",
+    "min": 4,
+    "traeger": "frei"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -165886,9 +165930,14 @@
    "grund": "außerhalb der Suchgebiete",
    "tag": "2026-12-30",
    "url": "https://www.immowelt.de/expose/f471ac97-4610-4709-8901-68f4e7011093"
+  },
+  "immowelt:bb22a53b-a33a-4975-8256-3b1398e006a9": {
+   "grund": "Tauschwohnung",
+   "tag": "2026-12-30",
+   "url": "https://www.immowelt.de/expose/bb22a53b-a33a-4975-8256-3b1398e006a9"
   }
  },
- "aktualisiert": "2026-12-30T14:49+00:00",
+ "aktualisiert": "2026-12-30T15:20+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -175229,9 +175278,9 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 329,
-     "qm": 15.96,
-     "neu": 11,
+     "aktiv": 330,
+     "qm": 15.94,
+     "neu": 12,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -184345,9 +184394,19 @@
    "2026-12-30",
    1,
    2
+  ],
+  "2a11eadeb09f4bde": [
+   "2026-12-30",
+   0,
+   2
+  ],
+  "9c6ad226651f3efc": [
+   "2026-12-30",
+   2,
+   2
   ]
  },
- "letzte_mail": "2026-12-30T14:49+00:00",
+ "letzte_mail": "2026-12-30T15:20+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
