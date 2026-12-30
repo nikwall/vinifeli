@@ -105074,7 +105074,7 @@
    "url": "https://www.immowelt.de/expose/d97e0e09-5a69-4ec6-9162-aa61ae37bed1",
    "typ": "kauf",
    "art": "Reihenhaus",
-   "preis": 552000.0,
+   "preis": 550000.0,
    "flaeche": 100.0,
    "zimmer": 5.0,
    "etage": null,
@@ -105093,7 +105093,7 @@
    "stadtteil_text": "Sasel",
    "strasse": null,
    "erstmals": "2026-12-05",
-   "zuletzt": "2026-12-05",
+   "zuletzt": "2026-12-30",
    "lat": 53.64719,
    "lon": 10.11819,
    "lage": "plz",
@@ -105110,7 +105110,13 @@
     "min": 12,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": true,
+   "preis_verlauf": [
+    [
+     "2026-12-30",
+     552000.0
+    ]
+   ]
   },
   "immowelt:143d5904-bc75-433e-94ce-b3bbb506b01a": {
    "id": "immowelt:143d5904-bc75-433e-94ce-b3bbb506b01a",
@@ -158669,6 +158675,499 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400724806": {
+   "id": "immoscout24:400724806",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400724806",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2399.0,
+   "flaeche": 117.23,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Winterhude",
+   "strasse": "Sydneystraße 22",
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.60408,
+   "lon": 10.01549,
+   "lage": "adresse",
+   "stadtteil": "Winterhude",
+   "bahn": {
+    "name": "Alsterdorf",
+    "linien": [
+     "U1"
+    ],
+    "min": 6
+   },
+   "schule": {
+    "name": "Carl-Cohn-Schule",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400720566": {
+   "id": "immoscout24:400720566",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400720566",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1559.0,
+   "flaeche": 84.28,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Farmsen-Berne",
+   "strasse": "Charlie-Mills-Straße 3",
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.59159,
+   "lon": 10.10648,
+   "lage": "adresse",
+   "stadtteil": "Farmsen-Berne",
+   "bahn": {
+    "name": "Trabrennbahn",
+    "linien": [
+     "U1"
+    ],
+    "min": 13
+   },
+   "schule": {
+    "name": "Schule Traberweg",
+    "min": 12,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400719128": {
+   "id": "immoscout24:400719128",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400719128",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 898.8,
+   "flaeche": 85.6,
+   "zimmer": 4.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Lurup",
+   "strasse": "Dahmeweg 30",
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.60397,
+   "lon": 9.88388,
+   "lage": "adresse",
+   "stadtteil": "Lurup",
+   "bahn": {
+    "name": "Elbgaustraße",
+    "linien": [
+     "S2",
+     "S3",
+     "S5"
+    ],
+    "min": 11
+   },
+   "schule": {
+    "name": "Schule Langbargheide",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400726110": {
+   "id": "immoscout24:400726110",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400726110",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1064.0,
+   "flaeche": 105.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Neuallermöhe",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.48321,
+   "lon": 10.16141,
+   "lage": "stadtteil",
+   "stadtteil": "Neuallermöhe",
+   "bahn": {
+    "name": "Allermöhe",
+    "linien": [
+     "S2",
+     "S7"
+    ],
+    "min": 14
+   },
+   "schule": {
+    "name": "Clara-Grunwald-Schule",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400725475": {
+   "id": "immoscout24:400725475",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400725475",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1064.0,
+   "flaeche": 80.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Rothenburgsort",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.53466,
+   "lon": 10.03601,
+   "lage": "stadtteil",
+   "stadtteil": "Rothenburgsort",
+   "bahn": {
+    "name": "Rothenburgsort",
+    "linien": [
+     "S2",
+     "S7"
+    ],
+    "min": 11
+   },
+   "schule": {
+    "name": "Fritz-Köhne-Schule",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400721942": {
+   "id": "immoscout24:400721942",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400721942",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 665.0,
+   "flaeche": 82.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Steilshoop",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.61068,
+   "lon": 10.05873,
+   "lage": "stadtteil",
+   "stadtteil": "Steilshoop",
+   "bahn": {
+    "name": "Rübenkamp (City Nord)",
+    "linien": [
+     "S1",
+     "S5"
+    ],
+    "min": 29
+   },
+   "schule": {
+    "name": "Schule Appelhoff",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:7a9c5681-316d-424f-98e4-8456a87e3c93": {
+   "id": "immowelt:7a9c5681-316d-424f-98e4-8456a87e3c93",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/7a9c5681-316d-424f-98e4-8456a87e3c93",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 729000.0,
+   "flaeche": 165.5,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "21149",
+   "stadtteil_text": "Neugraben-Fischbek",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.46045,
+   "lon": 9.85766,
+   "lage": "plz",
+   "stadtteil": "Neugraben-Fischbek",
+   "bahn": {
+    "name": "Neugraben",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 25
+   },
+   "schule": {
+    "name": "Stadtteilschule Fischbek-Falkenberg",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:165895090": {
+   "id": "immoscout24:165895090",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/165895090",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 475000.0,
+   "flaeche": 91.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Lurup",
+   "strasse": "Luruper Hauptstraße 212",
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.59661,
+   "lon": 9.86707,
+   "lage": "adresse",
+   "stadtteil": "Lurup",
+   "bahn": {
+    "name": "Elbgaustraße",
+    "linien": [
+     "S2",
+     "S3",
+     "S5"
+    ],
+    "min": 30
+   },
+   "schule": {
+    "name": "Fridtjof-Nansen-Schule",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:173429572": {
+   "id": "immoscout24:173429572",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/173429572",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 998000.0,
+   "flaeche": 137.2,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.60388,
+   "lon": 10.15815,
+   "lage": "stadtteil",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Oldenfelde",
+    "linien": [
+     "U1"
+    ],
+    "min": 40
+   },
+   "schule": {
+    "name": "Grundschule Neurahlstedt",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400714946": {
+   "id": "immoscout24:400714946",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400714946",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 849000.0,
+   "flaeche": 121.52,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Nienstedten",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.55242,
+   "lon": 9.84435,
+   "lage": "stadtteil",
+   "stadtteil": "Nienstedten",
+   "bahn": {
+    "name": "Hochkamp",
+    "linien": [
+     "S1"
+    ],
+    "min": 17
+   },
+   "schule": {
+    "name": "Schule Schulkamp",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400727065": {
+   "id": "immoscout24:400727065",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400727065",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 729000.0,
+   "flaeche": 165.5,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Neugraben-Fischbek",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.47396,
+   "lon": 9.84265,
+   "lage": "stadtteil",
+   "stadtteil": "Neugraben-Fischbek",
+   "bahn": {
+    "name": "Neugraben",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Grundschule Alte Weiden",
+    "min": 4,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -161583,6 +162082,18 @@
   "Pflugschmiedweg 16b,  Hamburg": [
    53.6691655,
    10.0107053
+  ],
+  "Sydneystraße 22,  Hamburg": [
+   53.6040823,
+   10.0154884
+  ],
+  "Charlie-Mills-Straße 3,  Hamburg": [
+   53.5915915,
+   10.1064822
+  ],
+  "Dahmeweg 30,  Hamburg": [
+   53.6039713,
+   9.8838813
   ]
  },
  "verworfen": {
@@ -163608,7 +164119,7 @@
   },
   "immowelt:26j7ahgs2b14": {
    "grund": "unvollständig",
-   "tag": "2026-12-13",
+   "tag": "2026-12-30",
    "url": "https://www.immowelt.de/expose/26j7ahgs2b14"
   },
   "immowelt:f610a7a2-2ec4-4e95-92e2-8acfb6906834": {
@@ -164887,7 +165398,7 @@
    "url": "https://www.immowelt.de/expose/f471ac97-4610-4709-8901-68f4e7011093"
   }
  },
- "aktualisiert": "2026-12-30T12:18+00:00",
+ "aktualisiert": "2026-12-30T12:48+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -174210,9 +174721,9 @@
    },
    "alster": {
     "miete": {
-     "aktiv": 17,
-     "qm": 17.69,
-     "neu": 0,
+     "aktiv": 18,
+     "qm": 18.21,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -174228,19 +174739,19 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 323,
-     "qm": 16.0,
-     "neu": 5,
+     "aktiv": 329,
+     "qm": 15.96,
+     "neu": 11,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1557,
-     "qm": 5128.44,
-     "neu": 7,
+     "aktiv": 1562,
+     "qm": 5128.74,
+     "neu": 12,
      "weg": 0,
-     "runter": 0,
+     "runter": 1,
      "hoch": 0
     }
    },
@@ -183269,9 +183780,34 @@
    "2026-12-30",
    1,
    2
+  ],
+  "da82ec9eb64451a1": [
+   "2026-12-30",
+   0,
+   2
+  ],
+  "fef1be5c01ec2366": [
+   "2026-12-30",
+   6,
+   2
+  ],
+  "f889699dd26217fe": [
+   "2026-12-30",
+   3,
+   2
+  ],
+  "ea04eca5daf6b099": [
+   "2026-12-30",
+   3,
+   2
+  ],
+  "bcf0072447e49a42": [
+   "2026-12-30",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-30T12:18+00:00",
+ "letzte_mail": "2026-12-30T12:45+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
