@@ -104277,7 +104277,7 @@
    "stadtteil_text": "Bergedorf",
    "strasse": null,
    "erstmals": "2026-12-05",
-   "zuletzt": "2026-12-05",
+   "zuletzt": "2026-12-30",
    "lat": 53.48298,
    "lon": 10.22684,
    "lage": "plz",
@@ -164339,7 +164339,7 @@
    "url": "https://www.immowelt.de/expose/f89a7883-8c36-4120-9064-7e5d1f880af2"
   }
  },
- "aktualisiert": "2026-12-30T07:45+00:00",
+ "aktualisiert": "2026-12-30T09:16+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -182646,9 +182646,19 @@
    "2026-12-30",
    0,
    2
+  ],
+  "14031c203bd780eb": [
+   "2026-12-30",
+   0,
+   2
+  ],
+  "bc8325ee8bd97fb6": [
+   "2026-12-30",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-30T05:44+00:00",
+ "letzte_mail": "2026-12-30T09:16+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
