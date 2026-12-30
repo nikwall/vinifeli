@@ -158090,6 +158090,54 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:15c92772-e832-4869-8354-574423c9cecb": {
+   "id": "immowelt:15c92772-e832-4869-8354-574423c9cecb",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/15c92772-e832-4869-8354-574423c9cecb",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 695000.0,
+   "flaeche": 135.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": "21335",
+   "stadtteil_text": "Häcklingen",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.2089,
+   "lon": 10.39571,
+   "lage": "stadtteil",
+   "stadtteil": "Häcklingen",
+   "bahn": {
+    "name": "Am Wischfeld",
+    "linien": [
+     "5071",
+     "5072",
+     "5073",
+     "5203"
+    ],
+    "min": 9,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "Grundschule Häcklingen",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -164291,7 +164339,7 @@
    "url": "https://www.immowelt.de/expose/f89a7883-8c36-4120-9064-7e5d1f880af2"
   }
  },
- "aktualisiert": "2026-12-30T05:14+00:00",
+ "aktualisiert": "2026-12-30T05:44+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -173730,9 +173778,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 27,
-     "qm": 4503.76,
-     "neu": 0,
+     "aktiv": 28,
+     "qm": 4701.88,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -173748,9 +173796,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 104,
-     "qm": 3698.61,
-     "neu": 0,
+     "aktiv": 105,
+     "qm": 3708.33,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -182583,9 +182631,14 @@
    "2026-12-30",
    1,
    2
+  ],
+  "4dc5c7918c1276c3": [
+   "2026-12-30",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-30T05:14+00:00",
+ "letzte_mail": "2026-12-30T05:44+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
