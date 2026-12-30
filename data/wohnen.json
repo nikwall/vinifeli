@@ -158405,6 +158405,226 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400724804": {
+   "id": "immoscout24:400724804",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400724804",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 778.0,
+   "flaeche": 113.0,
+   "zimmer": 4.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Grombühl",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 49.80625,
+   "lon": 9.95366,
+   "lage": "stadtteil",
+   "stadtteil": "Grombühl",
+   "bahn": {
+    "name": "Pestalozzistraße",
+    "linien": [
+     "Straba"
+    ],
+    "min": 7
+   },
+   "schule": {
+    "name": "Private Katholische Volksschule Vinzentinum",
+    "min": 8,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immowelt:kd17b1e331fe7": {
+   "id": "immowelt:kd17b1e331fe7",
+   "quelle": "immowelt",
+   "url": null,
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 530000.0,
+   "flaeche": 134.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22149",
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.59018,
+   "lon": 10.16636,
+   "lage": "plz",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Farmsen",
+    "linien": [
+     "U1"
+    ],
+    "min": 60
+   },
+   "schule": {
+    "name": "Grund- und Stadtteilschule Altrahlstedt",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:62c1d1be-458b-4b7d-a1ef-86679ab7ab55": {
+   "id": "immowelt:62c1d1be-458b-4b7d-a1ef-86679ab7ab55",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/62c1d1be-458b-4b7d-a1ef-86679ab7ab55",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 709000.0,
+   "flaeche": 132.7,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22149",
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.59018,
+   "lon": 10.16636,
+   "lage": "plz",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Farmsen",
+    "linien": [
+     "U1"
+    ],
+    "min": 60
+   },
+   "schule": {
+    "name": "Grund- und Stadtteilschule Altrahlstedt",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:8259613d-245b-4c9b-9bb3-6776538deb65": {
+   "id": "immowelt:8259613d-245b-4c9b-9bb3-6776538deb65",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/8259613d-245b-4c9b-9bb3-6776538deb65",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 469000.0,
+   "flaeche": 120.0,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22143",
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.60625,
+   "lon": 10.17001,
+   "lage": "plz",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Oldenfelde",
+    "linien": [
+     "U1"
+    ],
+    "min": 49
+   },
+   "schule": {
+    "name": "Grundschule Neurahlstedt",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:2b82221e-4749-40c7-a43b-5e8525a384f8": {
+   "id": "immowelt:2b82221e-4749-40c7-a43b-5e8525a384f8",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/2b82221e-4749-40c7-a43b-5e8525a384f8",
+   "typ": "kauf",
+   "art": "Reihenhaus",
+   "preis": 469000.0,
+   "flaeche": 335.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22149",
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.59018,
+   "lon": 10.16636,
+   "lage": "plz",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Farmsen",
+    "linien": [
+     "U1"
+    ],
+    "min": 60
+   },
+   "schule": {
+    "name": "Grund- und Stadtteilschule Altrahlstedt",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -164616,9 +164836,14 @@
    "grund": "zu groß",
    "tag": "2026-12-29",
    "url": "https://www.immowelt.de/expose/f89a7883-8c36-4120-9064-7e5d1f880af2"
+  },
+  "immowelt:f471ac97-4610-4709-8901-68f4e7011093": {
+   "grund": "außerhalb der Suchgebiete",
+   "tag": "2026-12-30",
+   "url": "https://www.immowelt.de/expose/f471ac97-4610-4709-8901-68f4e7011093"
   }
  },
- "aktualisiert": "2026-12-30T11:18+00:00",
+ "aktualisiert": "2026-12-30T11:48+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -173967,9 +174192,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1553,
-     "qm": 5129.03,
-     "neu": 3,
+     "aktiv": 1557,
+     "qm": 5128.44,
+     "neu": 7,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -173977,9 +174202,9 @@
    },
    "w_kern": {
     "miete": {
-     "aktiv": 24,
-     "qm": 13.81,
-     "neu": 0,
+     "aktiv": 25,
+     "qm": 13.5,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -174013,9 +174238,9 @@
    },
    "w_alle": {
     "miete": {
-     "aktiv": 50,
-     "qm": 13.52,
-     "neu": 0,
+     "aktiv": 51,
+     "qm": 13.5,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -182980,9 +183205,24 @@
    "2026-12-30",
    0,
    2
+  ],
+  "156fe3d62fdd57bd": [
+   "2026-12-30",
+   1,
+   2
+  ],
+  "f69edd6363a2b00d": [
+   "2026-12-30",
+   4,
+   2
+  ],
+  "a315f7e3754fd726": [
+   "2026-12-30",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-30T10:47+00:00",
+ "letzte_mail": "2026-12-30T11:47+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
