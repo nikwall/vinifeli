@@ -160363,6 +160363,51 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400676631": {
+   "id": "immoscout24:400676631",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400676631",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1899.0,
+   "flaeche": 86.9,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Rothenburgsort",
+   "strasse": "Billhorner Kanalstraße 56",
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.53812,
+   "lon": 10.03553,
+   "lage": "adresse",
+   "stadtteil": "Rothenburgsort",
+   "bahn": {
+    "name": "Rothenburgsort",
+    "linien": [
+     "S2",
+     "S7"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Fritz-Köhne-Schule",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -166639,7 +166684,7 @@
    "url": "https://www.immobilienscout24.de/expose/400737945"
   }
  },
- "aktualisiert": "2026-12-30T18:53+00:00",
+ "aktualisiert": "2026-12-30T20:12+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -175980,9 +176025,9 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 335,
+     "aktiv": 336,
      "qm": 16.0,
-     "neu": 17,
+     "neu": 18,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -185161,9 +185206,14 @@
    "2026-12-30",
    7,
    2
+  ],
+  "03cb27b549a801f1": [
+   "2026-12-30",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-30T18:52+00:00",
+ "letzte_mail": "2026-12-30T20:11+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
