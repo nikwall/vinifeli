@@ -159920,6 +159920,227 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:267cyp7a98rf": {
+   "id": "immowelt:267cyp7a98rf",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/267cyp7a98rf",
+   "typ": "miete",
+   "art": null,
+   "preis": 1800.0,
+   "flaeche": 100.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "20535",
+   "stadtteil_text": "Hamm",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.55912,
+   "lon": 10.05011,
+   "lage": "plz",
+   "stadtteil": "Hamm",
+   "bahn": {
+    "name": "Hammer Kirche",
+    "linien": [
+     "U2",
+     "U4"
+    ],
+    "min": 9
+   },
+   "schule": {
+    "name": "Katholische Schule Hammer Kirche",
+    "min": 7,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400732612": {
+   "id": "immoscout24:400732612",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400732612",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 962000.0,
+   "flaeche": 110.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Bramfeld",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.61683,
+   "lon": 10.07892,
+   "lage": "stadtteil",
+   "stadtteil": "Bramfeld",
+   "bahn": {
+    "name": "Hoheneichen",
+    "linien": [
+     "S1"
+    ],
+    "min": 36
+   },
+   "schule": {
+    "name": "Grundschule Bramfeld",
+    "min": 20,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400732673": {
+   "id": "immoscout24:400732673",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400732673",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 984000.0,
+   "flaeche": 153.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.60388,
+   "lon": 10.15815,
+   "lage": "stadtteil",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Oldenfelde",
+    "linien": [
+     "U1"
+    ],
+    "min": 40
+   },
+   "schule": {
+    "name": "Grundschule Neurahlstedt",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400733000": {
+   "id": "immoscout24:400733000",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400733000",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 986200.0,
+   "flaeche": 135.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.60388,
+   "lon": 10.15815,
+   "lage": "stadtteil",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Oldenfelde",
+    "linien": [
+     "U1"
+    ],
+    "min": 40
+   },
+   "schule": {
+    "name": "Grundschule Neurahlstedt",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:6c7b34eb-c690-4a57-afdf-ed3416919d04": {
+   "id": "immowelt:6c7b34eb-c690-4a57-afdf-ed3416919d04",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/6c7b34eb-c690-4a57-afdf-ed3416919d04",
+   "typ": "kauf",
+   "art": "Maisonette",
+   "preis": 485000.0,
+   "flaeche": 93.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22589",
+   "stadtteil_text": "Sülldorf",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.5831,
+   "lon": 9.80716,
+   "lage": "plz",
+   "stadtteil": "Sülldorf",
+   "bahn": {
+    "name": "Sülldorf",
+    "linien": [
+     "S1"
+    ],
+    "min": 11
+   },
+   "schule": {
+    "name": "Schule Iserbrook",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -166163,7 +166384,7 @@
    "url": "https://www.immowelt.de/expose/bb22a53b-a33a-4975-8256-3b1398e006a9"
   }
  },
- "aktualisiert": "2026-12-30T16:20+00:00",
+ "aktualisiert": "2026-12-30T16:51+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -175504,17 +175725,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 331,
-     "qm": 15.96,
-     "neu": 13,
+     "aktiv": 332,
+     "qm": 15.98,
+     "neu": 14,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1573,
-     "qm": 5131.54,
-     "neu": 23,
+     "aktiv": 1577,
+     "qm": 5135.71,
+     "neu": 27,
      "weg": 0,
      "runter": 1,
      "hoch": 0
@@ -184660,9 +184881,24 @@
    "2026-12-30",
    1,
    2
+  ],
+  "3d907b333762e82b": [
+   "2026-12-30",
+   1,
+   2
+  ],
+  "d7c98f841c0ed449": [
+   "2026-12-30",
+   3,
+   2
+  ],
+  "1ab2a45125101214": [
+   "2026-12-30",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-30T16:20+00:00",
+ "letzte_mail": "2026-12-30T16:50+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
