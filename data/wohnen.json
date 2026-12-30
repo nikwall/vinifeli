@@ -160141,6 +160141,138 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400737447": {
+   "id": "immoscout24:400737447",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400737447",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 701.0,
+   "flaeche": 82.45,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Jenfeld",
+   "strasse": "Glatzer Straße 3",
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.57924,
+   "lon": 10.14627,
+   "lage": "adresse",
+   "stadtteil": "Jenfeld",
+   "bahn": {
+    "name": "Trabrennbahn",
+    "linien": [
+     "U1"
+    ],
+    "min": 58
+   },
+   "schule": {
+    "name": "Schule Potsdamer Straße",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400737608": {
+   "id": "immoscout24:400737608",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400737608",
+   "typ": "miete",
+   "art": "Penthouse",
+   "preis": 2500.0,
+   "flaeche": 109.0,
+   "zimmer": 3.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Sülldorf",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.58141,
+   "lon": 9.79634,
+   "lage": "stadtteil",
+   "stadtteil": "Sülldorf",
+   "bahn": {
+    "name": "Sülldorf",
+    "linien": [
+     "S1"
+    ],
+    "min": 2
+   },
+   "schule": {
+    "name": "Schule Lehmkuhlenweg",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400737467": {
+   "id": "immoscout24:400737467",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400737467",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1950.0,
+   "flaeche": 91.4,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Poppenbüttel",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.6564,
+   "lon": 10.0742,
+   "lage": "stadtteil",
+   "stadtteil": "Poppenbüttel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 22
+   },
+   "schule": {
+    "name": "Grundschule Poppenbüttel",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -163075,6 +163207,10 @@
   "Frankfurter Str. 19a,  Würzburg": [
    49.7939962,
    9.9142798
+  ],
+  "Glatzer Straße 3,  Hamburg": [
+   53.5792415,
+   10.1462659
   ]
  },
  "verworfen": {
@@ -166384,7 +166520,7 @@
    "url": "https://www.immowelt.de/expose/bb22a53b-a33a-4975-8256-3b1398e006a9"
   }
  },
- "aktualisiert": "2026-12-30T16:51+00:00",
+ "aktualisiert": "2026-12-30T18:22+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -175725,9 +175861,9 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 332,
-     "qm": 15.98,
-     "neu": 14,
+     "aktiv": 335,
+     "qm": 16.0,
+     "neu": 17,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -184896,9 +185032,14 @@
    "2026-12-30",
    1,
    2
+  ],
+  "e113f6142fad9ea2": [
+   "2026-12-30",
+   3,
+   2
   ]
  },
- "letzte_mail": "2026-12-30T16:50+00:00",
+ "letzte_mail": "2026-12-30T18:21+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
