@@ -159168,6 +159168,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:140044198": {
+   "id": "immoscout24:140044198",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/140044198",
+   "typ": "miete",
+   "art": "Reihenhaus",
+   "preis": 1480.0,
+   "flaeche": 108.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Heidingsfeld",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 49.75215,
+   "lon": 9.95898,
+   "lage": "stadtteil",
+   "stadtteil": "Heidingsfeld",
+   "bahn": {
+    "name": "Berner Straße",
+    "linien": [
+     "Straba"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Grundschule Würzburg-Heuchelhof",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -165398,7 +165442,7 @@
    "url": "https://www.immowelt.de/expose/f471ac97-4610-4709-8901-68f4e7011093"
   }
  },
- "aktualisiert": "2026-12-30T12:48+00:00",
+ "aktualisiert": "2026-12-30T13:19+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -174793,9 +174837,9 @@
    },
    "w_alle": {
     "miete": {
-     "aktiv": 51,
-     "qm": 13.5,
-     "neu": 1,
+     "aktiv": 52,
+     "qm": 13.52,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -183805,9 +183849,19 @@
    "2026-12-30",
    1,
    2
+  ],
+  "d76124658ea3606d": [
+   "2026-12-30",
+   1,
+   2
+  ],
+  "eb2ec8d4dbb6241f": [
+   "2026-12-30",
+   0,
+   2
   ]
  },
- "letzte_mail": "2026-12-30T12:45+00:00",
+ "letzte_mail": "2026-12-30T13:19+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
