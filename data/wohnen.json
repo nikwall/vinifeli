@@ -160408,6 +160408,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400742194": {
+   "id": "immoscout24:400742194",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400742194",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 949000.0,
+   "flaeche": 158.6,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Poppenbüttel",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.6564,
+   "lon": 10.0742,
+   "lage": "stadtteil",
+   "stadtteil": "Poppenbüttel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 22
+   },
+   "schule": {
+    "name": "Grundschule Poppenbüttel",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -166684,7 +166728,7 @@
    "url": "https://www.immobilienscout24.de/expose/400737945"
   }
  },
- "aktualisiert": "2026-12-30T20:12+00:00",
+ "aktualisiert": "2026-12-30T21:02+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -176033,9 +176077,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1579,
+     "aktiv": 1580,
      "qm": 5135.71,
-     "neu": 29,
+     "neu": 30,
      "weg": 0,
      "runter": 1,
      "hoch": 0
@@ -185211,9 +185255,14 @@
    "2026-12-30",
    1,
    2
+  ],
+  "8be74af8a64650d7": [
+   "2026-12-30",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-30T20:11+00:00",
+ "letzte_mail": "2026-12-30T21:02+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
