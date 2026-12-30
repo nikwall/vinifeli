@@ -104597,7 +104597,7 @@
    "stadtteil_text": "Eißendorf",
    "strasse": null,
    "erstmals": "2026-12-05",
-   "zuletzt": "2026-12-05",
+   "zuletzt": "2026-12-30",
    "lat": 53.46152,
    "lon": 9.93336,
    "lage": "plz",
@@ -151007,7 +151007,7 @@
    "stadtteil_text": "Lokstedt",
    "strasse": null,
    "erstmals": "2026-12-26",
-   "zuletzt": "2026-12-26",
+   "zuletzt": "2026-12-30",
    "lat": 53.60163,
    "lon": 9.96031,
    "lage": "stadtteil",
@@ -158138,6 +158138,273 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:52b69c7e-db56-413f-b913-e67a49503cf3": {
+   "id": "immowelt:52b69c7e-db56-413f-b913-e67a49503cf3",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/52b69c7e-db56-413f-b913-e67a49503cf3",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 579000.0,
+   "flaeche": 263.12,
+   "zimmer": 8.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "21073",
+   "stadtteil_text": "Eißendorf",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.45707,
+   "lon": 9.97182,
+   "lage": "plz",
+   "stadtteil": "Eißendorf",
+   "bahn": {
+    "name": "Harburg Rathaus",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 11
+   },
+   "schule": {
+    "name": "Georg-Kerschensteiner-Grundschule",
+    "min": 2,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400716113": {
+   "id": "immoscout24:400716113",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400716113",
+   "typ": "miete",
+   "art": "Haus",
+   "preis": 2492.32,
+   "flaeche": 155.77,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Langenhorn",
+   "strasse": "Sporerstieg 26a",
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.66803,
+   "lon": 10.01052,
+   "lage": "adresse",
+   "stadtteil": "Langenhorn",
+   "bahn": {
+    "name": "Kiwittsmoor",
+    "linien": [
+     "U1"
+    ],
+    "min": 14
+   },
+   "schule": {
+    "name": "Schule Neubergerweg",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400716347": {
+   "id": "immoscout24:400716347",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400716347",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2447.68,
+   "flaeche": 152.98,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Langenhorn",
+   "strasse": "Sporerstieg 9",
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.66888,
+   "lon": 10.01015,
+   "lage": "adresse",
+   "stadtteil": "Langenhorn",
+   "bahn": {
+    "name": "Kiwittsmoor",
+    "linien": [
+     "U1"
+    ],
+    "min": 13
+   },
+   "schule": {
+    "name": "Schule Neubergerweg",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400716367": {
+   "id": "immoscout24:400716367",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400716367",
+   "typ": "miete",
+   "art": "Maisonette",
+   "preis": 1571.11,
+   "flaeche": 91.61,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Langenhorn",
+   "strasse": "Pflugschmiedweg 16b",
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.66917,
+   "lon": 10.01071,
+   "lage": "adresse",
+   "stadtteil": "Langenhorn",
+   "bahn": {
+    "name": "Kiwittsmoor",
+    "linien": [
+     "U1"
+    ],
+    "min": 12
+   },
+   "schule": {
+    "name": "Schule Neubergerweg",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:168297507": {
+   "id": "immoscout24:168297507",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/168297507",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 799000.0,
+   "flaeche": 163.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Sasel",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.6522,
+   "lon": 10.1169,
+   "lage": "stadtteil",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 25
+   },
+   "schule": {
+    "name": "Schule Redder",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400718004": {
+   "id": "immoscout24:400718004",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400718004",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 313000.0,
+   "flaeche": 107.05,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": true,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Neuengamme",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.4379,
+   "lon": 10.22609,
+   "lage": "stadtteil",
+   "stadtteil": "Neuengamme",
+   "bahn": {
+    "name": "Bergedorf",
+    "linien": [
+     "RE1",
+     "S2",
+     "S7"
+    ],
+    "min": 96
+   },
+   "schule": {
+    "name": "Schule Curslack-Neuengamme",
+    "min": 20,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -161040,6 +161307,18 @@
   "Brunnenkoppel 18,  Hamburg": [
    53.5783321,
    10.1074736
+  ],
+  "Sporerstieg 26a,  Hamburg": [
+   53.6680326,
+   10.0105196
+  ],
+  "Sporerstieg 9,  Hamburg": [
+   53.6688839,
+   10.0101455
+  ],
+  "Pflugschmiedweg 16b,  Hamburg": [
+   53.6691655,
+   10.0107053
   ]
  },
  "verworfen": {
@@ -164339,7 +164618,7 @@
    "url": "https://www.immowelt.de/expose/f89a7883-8c36-4120-9064-7e5d1f880af2"
   }
  },
- "aktualisiert": "2026-12-30T10:16+00:00",
+ "aktualisiert": "2026-12-30T10:49+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -173680,17 +173959,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 320,
-     "qm": 15.94,
-     "neu": 2,
+     "aktiv": 323,
+     "qm": 16.0,
+     "neu": 5,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1550,
-     "qm": 5132.68,
-     "neu": 0,
+     "aktiv": 1553,
+     "qm": 5129.03,
+     "neu": 3,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -182661,9 +182940,44 @@
    "2026-12-30",
    0,
    2
+  ],
+  "6ad29c8dbdf5fa67": [
+   "2026-12-30",
+   1,
+   2
+  ],
+  "7b50506209c44397": [
+   "2026-12-30",
+   1,
+   2
+  ],
+  "6bc3f137a34b2238": [
+   "2026-12-30",
+   2,
+   2
+  ],
+  "9685fdb807cc56eb": [
+   "2026-12-30",
+   2,
+   2
+  ],
+  "9f693aaf8ccbb922": [
+   "2026-12-30",
+   1,
+   2
+  ],
+  "33c876cbeb73a993": [
+   "2026-12-30",
+   0,
+   2
+  ],
+  "fa30ea313b901e4b": [
+   "2026-12-30",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-30T09:16+00:00",
+ "letzte_mail": "2026-12-30T10:47+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
