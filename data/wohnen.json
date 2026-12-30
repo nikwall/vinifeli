@@ -159698,6 +159698,228 @@
     "traeger": "frei"
    },
    "aktiv": true
+  },
+  "immowelt:82d58d07-6400-4ea2-9ca8-d87981c677ca": {
+   "id": "immowelt:82d58d07-6400-4ea2-9ca8-d87981c677ca",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/82d58d07-6400-4ea2-9ca8-d87981c677ca",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 995000.0,
+   "flaeche": 136.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22393",
+   "stadtteil_text": "Sasel",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.64719,
+   "lon": 10.11819,
+   "lage": "plz",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 28
+   },
+   "schule": {
+    "name": "Schule Redder",
+    "min": 12,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:be5f1a52-c75b-450a-b19f-9eb9ac7e59da": {
+   "id": "immowelt:be5f1a52-c75b-450a-b19f-9eb9ac7e59da",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/be5f1a52-c75b-450a-b19f-9eb9ac7e59da",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 870000.0,
+   "flaeche": 215.0,
+   "zimmer": 8.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22607",
+   "stadtteil_text": "Othmarschen",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.56867,
+   "lon": 9.87995,
+   "lage": "plz",
+   "stadtteil": "Othmarschen",
+   "bahn": {
+    "name": "Othmarschen",
+    "linien": [
+     "S1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Schule Windmühlenweg",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400731876": {
+   "id": "immoscout24:400731876",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400731876",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1850.0,
+   "flaeche": 94.3,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Barmbek-Nord",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.59889,
+   "lon": 10.0481,
+   "lage": "stadtteil",
+   "stadtteil": "Barmbek-Nord",
+   "bahn": {
+    "name": "Habichtstraße",
+    "linien": [
+     "U3"
+    ],
+    "min": 11
+   },
+   "schule": {
+    "name": "Schule Heinrich-Helbing-Straße",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:d50acf16-ca73-48fd-8da9-584de93e24e5": {
+   "id": "immowelt:d50acf16-ca73-48fd-8da9-584de93e24e5",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/d50acf16-ca73-48fd-8da9-584de93e24e5",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 299000.0,
+   "flaeche": 145.0,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": "21339",
+   "stadtteil_text": "Kreideberg",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.25905,
+   "lon": 10.39449,
+   "lage": "stadtteil",
+   "stadtteil": "Kreideberg",
+   "bahn": {
+    "name": "Thorner Straße (West)",
+    "linien": [
+     "5008",
+     "5063"
+    ],
+    "min": 1,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "Grundschule Kreideberg",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400718848": {
+   "id": "immoscout24:400718848",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400718848",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1790.0,
+   "flaeche": 100.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Zellerau",
+   "strasse": "Frankfurter Str. 19a",
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 49.794,
+   "lon": 9.91428,
+   "lage": "adresse",
+   "stadtteil": "Zellerau",
+   "bahn": {
+    "name": "Wörthstraße",
+    "linien": [
+     "Straba"
+    ],
+    "min": 2
+   },
+   "schule": {
+    "name": "Fanny-Koenig-Grundschule",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -162628,6 +162850,10 @@
   "Steinheilstraße 31,  Würzburg": [
    49.8036168,
    9.9466645
+  ],
+  "Frankfurter Str. 19a,  Würzburg": [
+   49.7939962,
+   9.9142798
   ]
  },
  "verworfen": {
@@ -165937,7 +166163,7 @@
    "url": "https://www.immowelt.de/expose/bb22a53b-a33a-4975-8256-3b1398e006a9"
   }
  },
- "aktualisiert": "2026-12-30T15:49+00:00",
+ "aktualisiert": "2026-12-30T16:20+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -175278,17 +175504,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 330,
-     "qm": 15.94,
-     "neu": 12,
+     "aktiv": 331,
+     "qm": 15.96,
+     "neu": 13,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1571,
+     "aktiv": 1573,
      "qm": 5131.54,
-     "neu": 21,
+     "neu": 23,
      "weg": 0,
      "runter": 1,
      "hoch": 0
@@ -175332,9 +175558,9 @@
    },
    "w_alle": {
     "miete": {
-     "aktiv": 53,
-     "qm": 13.54,
-     "neu": 3,
+     "aktiv": 54,
+     "qm": 13.56,
+     "neu": 4,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -175394,9 +175620,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 105,
-     "qm": 3708.33,
-     "neu": 1,
+     "aktiv": 106,
+     "qm": 3698.61,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -184409,9 +184635,34 @@
    "2026-12-30",
    0,
    2
+  ],
+  "64b35abdfe9ee9bc": [
+   "2026-12-30",
+   0,
+   2
+  ],
+  "6c1af89512a6e957": [
+   "2026-12-30",
+   2,
+   2
+  ],
+  "f52569c05b5a11c6": [
+   "2026-12-30",
+   1,
+   2
+  ],
+  "4caf3a6857b5f339": [
+   "2026-12-30",
+   1,
+   2
+  ],
+  "926893b6533785f8": [
+   "2026-12-30",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-30T15:20+00:00",
+ "letzte_mail": "2026-12-30T16:20+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
