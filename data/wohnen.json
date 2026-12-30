@@ -159564,6 +159564,96 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400724675": {
+   "id": "immoscout24:400724675",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400724675",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 670000.0,
+   "flaeche": 170.17,
+   "zimmer": 7.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": true,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Lurup",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.59295,
+   "lon": 9.87456,
+   "lage": "stadtteil",
+   "stadtteil": "Lurup",
+   "bahn": {
+    "name": "Elbgaustraße",
+    "linien": [
+     "S2",
+     "S3",
+     "S5"
+    ],
+    "min": 27
+   },
+   "schule": {
+    "name": "Grundschule Luruper Hauptstraße",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:8de41e47-1649-4e06-9142-0f2bb5cfa3e2": {
+   "id": "immowelt:8de41e47-1649-4e06-9142-0f2bb5cfa3e2",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/8de41e47-1649-4e06-9142-0f2bb5cfa3e2",
+   "typ": "kauf",
+   "art": null,
+   "preis": 999000.0,
+   "flaeche": 147.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22179",
+   "stadtteil_text": "Bramfeld",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.60611,
+   "lon": 10.08365,
+   "lage": "plz",
+   "stadtteil": "Bramfeld",
+   "bahn": {
+    "name": "Trabrennbahn",
+    "linien": [
+     "U1"
+    ],
+    "min": 25
+   },
+   "schule": {
+    "name": "Grundschule Bramfeld",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -165798,7 +165888,7 @@
    "url": "https://www.immowelt.de/expose/f471ac97-4610-4709-8901-68f4e7011093"
   }
  },
- "aktualisiert": "2026-12-30T14:19+00:00",
+ "aktualisiert": "2026-12-30T14:49+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -175147,9 +175237,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1569,
+     "aktiv": 1571,
      "qm": 5131.54,
-     "neu": 19,
+     "neu": 21,
      "weg": 0,
      "runter": 1,
      "hoch": 0
@@ -184240,9 +184330,24 @@
    "2026-12-30",
    3,
    2
+  ],
+  "3b7e416bd34c9bde": [
+   "2026-12-30",
+   0,
+   2
+  ],
+  "a5cc2e43981b1632": [
+   "2026-12-30",
+   1,
+   2
+  ],
+  "b814e8430611b7ca": [
+   "2026-12-30",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-30T14:19+00:00",
+ "letzte_mail": "2026-12-30T14:49+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
