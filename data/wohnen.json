@@ -159212,6 +159212,182 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400717742": {
+   "id": "immoscout24:400717742",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400717742",
+   "typ": "miete",
+   "art": "Penthouse",
+   "preis": 2400.0,
+   "flaeche": 124.0,
+   "zimmer": 3.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Grombühl",
+   "strasse": "Steinheilstraße 31",
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 49.80362,
+   "lon": 9.94666,
+   "lage": "adresse",
+   "stadtteil": "Grombühl",
+   "bahn": {
+    "name": "Josefskirche",
+    "linien": [
+     "Straba"
+    ],
+    "min": 2
+   },
+   "schule": {
+    "name": "Josef-Grundschule",
+    "min": 1,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:a72d15e4-a1c9-4f9b-82c6-03c338b071f1": {
+   "id": "immowelt:a72d15e4-a1c9-4f9b-82c6-03c338b071f1",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/a72d15e4-a1c9-4f9b-82c6-03c338b071f1",
+   "typ": "kauf",
+   "art": null,
+   "preis": 855000.0,
+   "flaeche": 147.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22395",
+   "stadtteil_text": "Bergstedt",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.67008,
+   "lon": 10.11915,
+   "lage": "plz",
+   "stadtteil": "Bergstedt",
+   "bahn": {
+    "name": "Hoisbüttel",
+    "linien": [
+     "U1"
+    ],
+    "min": 34
+   },
+   "schule": {
+    "name": "Schule Bergstedt",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:f35f7ce7-eb7a-4dc3-8e3e-78f2771ab1e3": {
+   "id": "immowelt:f35f7ce7-eb7a-4dc3-8e3e-78f2771ab1e3",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/f35f7ce7-eb7a-4dc3-8e3e-78f2771ab1e3",
+   "typ": "kauf",
+   "art": null,
+   "preis": 525000.0,
+   "flaeche": 111.71,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22559",
+   "stadtteil_text": "Rissen",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.58755,
+   "lon": 9.76098,
+   "lage": "plz",
+   "stadtteil": "Rissen",
+   "bahn": {
+    "name": "Rissen",
+    "linien": [
+     "S1"
+    ],
+    "min": 9
+   },
+   "schule": {
+    "name": "Schule Marschweg",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:60c096a5-42c7-446f-aeea-9da1cc1397cc": {
+   "id": "immowelt:60c096a5-42c7-446f-aeea-9da1cc1397cc",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/60c096a5-42c7-446f-aeea-9da1cc1397cc",
+   "typ": "kauf",
+   "art": null,
+   "preis": 890000.0,
+   "flaeche": 101.57,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "20359",
+   "stadtteil_text": "St. Pauli",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.5503,
+   "lon": 9.9644,
+   "lage": "plz",
+   "stadtteil": "St. Pauli",
+   "bahn": {
+    "name": "St.Pauli",
+    "linien": [
+     "U3"
+    ],
+    "min": 6
+   },
+   "schule": {
+    "name": "Grundschule St.Pauli",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -162138,6 +162314,10 @@
   "Dahmeweg 30,  Hamburg": [
    53.6039713,
    9.8838813
+  ],
+  "Steinheilstraße 31,  Würzburg": [
+   49.8036168,
+   9.9466645
   ]
  },
  "verworfen": {
@@ -165442,7 +165622,7 @@
    "url": "https://www.immowelt.de/expose/f471ac97-4610-4709-8901-68f4e7011093"
   }
  },
- "aktualisiert": "2026-12-30T13:19+00:00",
+ "aktualisiert": "2026-12-30T13:49+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -174791,9 +174971,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1562,
-     "qm": 5128.74,
-     "neu": 12,
+     "aktiv": 1565,
+     "qm": 5129.03,
+     "neu": 15,
      "weg": 0,
      "runter": 1,
      "hoch": 0
@@ -174801,9 +174981,9 @@
    },
    "w_kern": {
     "miete": {
-     "aktiv": 25,
-     "qm": 13.5,
-     "neu": 1,
+     "aktiv": 26,
+     "qm": 13.81,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -174837,9 +175017,9 @@
    },
    "w_alle": {
     "miete": {
-     "aktiv": 52,
-     "qm": 13.52,
-     "neu": 2,
+     "aktiv": 53,
+     "qm": 13.54,
+     "neu": 3,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -183859,9 +184039,19 @@
    "2026-12-30",
    0,
    2
+  ],
+  "f6189966ad3f0706": [
+   "2026-12-30",
+   1,
+   2
+  ],
+  "c81c53ba7428131c": [
+   "2026-12-30",
+   3,
+   2
   ]
  },
- "letzte_mail": "2026-12-30T13:19+00:00",
+ "letzte_mail": "2026-12-30T13:49+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
