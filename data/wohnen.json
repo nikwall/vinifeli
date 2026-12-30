@@ -159388,6 +159388,182 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:d3ed576f-24c1-4d2f-afe3-ef10bd83ab74": {
+   "id": "immowelt:d3ed576f-24c1-4d2f-afe3-ef10bd83ab74",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/d3ed576f-24c1-4d2f-afe3-ef10bd83ab74",
+   "typ": "kauf",
+   "art": null,
+   "preis": 395000.0,
+   "flaeche": 123.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22179",
+   "stadtteil_text": "Bramfeld",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.60611,
+   "lon": 10.08365,
+   "lage": "plz",
+   "stadtteil": "Bramfeld",
+   "bahn": {
+    "name": "Trabrennbahn",
+    "linien": [
+     "U1"
+    ],
+    "min": 25
+   },
+   "schule": {
+    "name": "Grundschule Bramfeld",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:f3b90f7e-c46f-4007-aadc-b0f000910011": {
+   "id": "immowelt:f3b90f7e-c46f-4007-aadc-b0f000910011",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/f3b90f7e-c46f-4007-aadc-b0f000910011",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 900000.0,
+   "flaeche": 84.5,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22301",
+   "stadtteil_text": "Winterhude",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.58362,
+   "lon": 10.00573,
+   "lage": "plz",
+   "stadtteil": "Winterhude",
+   "bahn": {
+    "name": "Sierichstraße",
+    "linien": [
+     "U3"
+    ],
+    "min": 13
+   },
+   "schule": {
+    "name": "Goldbek-Schule",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:680f2ac2-253a-47cf-b98a-f94a0cce5741": {
+   "id": "immowelt:680f2ac2-253a-47cf-b98a-f94a0cce5741",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/680f2ac2-253a-47cf-b98a-f94a0cce5741",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 930000.0,
+   "flaeche": 84.7,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22301",
+   "stadtteil_text": "Winterhude",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.58362,
+   "lon": 10.00573,
+   "lage": "plz",
+   "stadtteil": "Winterhude",
+   "bahn": {
+    "name": "Sierichstraße",
+    "linien": [
+     "U3"
+    ],
+    "min": 13
+   },
+   "schule": {
+    "name": "Goldbek-Schule",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:4e4b73eb-9ccb-4b3f-9160-3d5e4701d400": {
+   "id": "immowelt:4e4b73eb-9ccb-4b3f-9160-3d5e4701d400",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/4e4b73eb-9ccb-4b3f-9160-3d5e4701d400",
+   "typ": "kauf",
+   "art": null,
+   "preis": 695000.0,
+   "flaeche": 98.62,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22589",
+   "stadtteil_text": "Iserbrook",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.5831,
+   "lon": 9.80716,
+   "lage": "plz",
+   "stadtteil": "Iserbrook",
+   "bahn": {
+    "name": "Sülldorf",
+    "linien": [
+     "S1"
+    ],
+    "min": 11
+   },
+   "schule": {
+    "name": "Schule Iserbrook",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -165622,7 +165798,7 @@
    "url": "https://www.immowelt.de/expose/f471ac97-4610-4709-8901-68f4e7011093"
   }
  },
- "aktualisiert": "2026-12-30T13:49+00:00",
+ "aktualisiert": "2026-12-30T14:19+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -174953,9 +175129,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 52,
-     "qm": 8601.29,
-     "neu": 0,
+     "aktiv": 54,
+     "qm": 8718.38,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -174971,9 +175147,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1565,
-     "qm": 5129.03,
-     "neu": 15,
+     "aktiv": 1569,
+     "qm": 5131.54,
+     "neu": 19,
      "weg": 0,
      "runter": 1,
      "hoch": 0
@@ -184049,9 +184225,24 @@
    "2026-12-30",
    3,
    2
+  ],
+  "3ff2c504d2da8a69": [
+   "2026-12-30",
+   0,
+   2
+  ],
+  "21be26d2cd56daf9": [
+   "2026-12-30",
+   1,
+   2
+  ],
+  "6f02f8e3e70095c0": [
+   "2026-12-30",
+   3,
+   2
   ]
  },
- "letzte_mail": "2026-12-30T13:49+00:00",
+ "letzte_mail": "2026-12-30T14:19+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
