@@ -160273,6 +160273,96 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400738871": {
+   "id": "immoscout24:400738871",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400738871",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 528000.0,
+   "flaeche": 100.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": true,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Lurup",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.59295,
+   "lon": 9.87456,
+   "lage": "stadtteil",
+   "stadtteil": "Lurup",
+   "bahn": {
+    "name": "Elbgaustraße",
+    "linien": [
+     "S2",
+     "S3",
+     "S5"
+    ],
+    "min": 27
+   },
+   "schule": {
+    "name": "Grundschule Luruper Hauptstraße",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400737940": {
+   "id": "immoscout24:400737940",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400737940",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 949000.0,
+   "flaeche": 249.5,
+   "zimmer": 7.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Rahlstedt",
+   "strasse": "Berner Straße 52",
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.61835,
+   "lon": 10.15094,
+   "lage": "adresse",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Berne",
+    "linien": [
+     "U1"
+    ],
+    "min": 20
+   },
+   "schule": {
+    "name": "Grundschule Nydamer Weg",
+    "min": 4,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -163211,6 +163301,10 @@
   "Glatzer Straße 3,  Hamburg": [
    53.5792415,
    10.1462659
+  ],
+  "Berner Straße 52,  Hamburg": [
+   53.6183522,
+   10.1509448
   ]
  },
  "verworfen": {
@@ -166518,9 +166612,34 @@
    "grund": "Tauschwohnung",
    "tag": "2026-12-30",
    "url": "https://www.immowelt.de/expose/bb22a53b-a33a-4975-8256-3b1398e006a9"
+  },
+  "immoscout24:400739968": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-30",
+   "url": "https://www.immobilienscout24.de/expose/400739968"
+  },
+  "immoscout24:400739282": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-30",
+   "url": "https://www.immobilienscout24.de/expose/400739282"
+  },
+  "immoscout24:400738915": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-30",
+   "url": "https://www.immobilienscout24.de/expose/400738915"
+  },
+  "immoscout24:400738443": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-30",
+   "url": "https://www.immobilienscout24.de/expose/400738443"
+  },
+  "immoscout24:400737945": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-30",
+   "url": "https://www.immobilienscout24.de/expose/400737945"
   }
  },
- "aktualisiert": "2026-12-30T18:22+00:00",
+ "aktualisiert": "2026-12-30T18:53+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -175869,9 +175988,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1577,
+     "aktiv": 1579,
      "qm": 5135.71,
-     "neu": 27,
+     "neu": 29,
      "weg": 0,
      "runter": 1,
      "hoch": 0
@@ -185037,9 +185156,14 @@
    "2026-12-30",
    3,
    2
+  ],
+  "cb7a473fd3c5ecff": [
+   "2026-12-30",
+   7,
+   2
   ]
  },
- "letzte_mail": "2026-12-30T18:21+00:00",
+ "letzte_mail": "2026-12-30T18:52+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
