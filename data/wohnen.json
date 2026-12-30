@@ -158046,6 +158046,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400706482": {
+   "id": "immoscout24:400706482",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400706482",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 665.0,
+   "flaeche": 90.0,
+   "zimmer": 3.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Sasel",
+   "strasse": null,
+   "erstmals": "2026-12-30",
+   "zuletzt": "2026-12-30",
+   "lat": 53.6522,
+   "lon": 10.1169,
+   "lage": "stadtteil",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 25
+   },
+   "schule": {
+    "name": "Schule Redder",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -164247,7 +164291,7 @@
    "url": "https://www.immowelt.de/expose/f89a7883-8c36-4120-9064-7e5d1f880af2"
   }
  },
- "aktualisiert": "2026-12-30T01:51+00:00",
+ "aktualisiert": "2026-12-30T05:14+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -173588,9 +173632,9 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 319,
-     "qm": 15.96,
-     "neu": 1,
+     "aktiv": 320,
+     "qm": 15.94,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -182534,9 +182578,14 @@
    "2026-12-30",
    2,
    2
+  ],
+  "0f83afb402cc881c": [
+   "2026-12-30",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-30T01:50+00:00",
+ "letzte_mail": "2026-12-30T05:14+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
