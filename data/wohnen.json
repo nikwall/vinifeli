@@ -161840,6 +161840,139 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:26i3bzknrf8z": {
+   "id": "immowelt:26i3bzknrf8z",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/26i3bzknrf8z",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2000.0,
+   "flaeche": 85.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "20146",
+   "stadtteil_text": "Rotherbaum",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.56775,
+   "lon": 9.98144,
+   "lage": "plz",
+   "stadtteil": "Rotherbaum",
+   "bahn": {
+    "name": "Schlump",
+    "linien": [
+     "U2",
+     "U3"
+    ],
+    "min": 12
+   },
+   "schule": {
+    "name": "Joseph-Carlebach-Schule (Grundschule)",
+    "min": 3,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immowelt:26snxe2ih2wl": {
+   "id": "immowelt:26snxe2ih2wl",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/26snxe2ih2wl",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1125.0,
+   "flaeche": 82.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22147",
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.61121,
+   "lon": 10.13723,
+   "lage": "plz",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Oldenfelde",
+    "linien": [
+     "U1"
+    ],
+    "min": 15
+   },
+   "schule": {
+    "name": "Schule Bekassinenau",
+    "min": 2,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400740181": {
+   "id": "immoscout24:400740181",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400740181",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 920.0,
+   "flaeche": 82.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Sanderau",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 49.77852,
+   "lon": 9.94121,
+   "lage": "stadtteil",
+   "stadtteil": "Sanderau",
+   "bahn": {
+    "name": "Fechenbachstraße",
+    "linien": [
+     "Straba"
+    ],
+    "min": 5
+   },
+   "schule": {
+    "name": "Steinbachtal-Burkarder-Grundschule",
+    "min": 17,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -164790,6 +164923,10 @@
   "Gerberstraße 12,  Würzburg": [
    49.7975366,
    9.9263986
+  ],
+  "20146 Hamburg": [
+   53.5677508,
+   9.9814415
   ]
  },
  "verworfen": {
@@ -168174,7 +168311,7 @@
    "url": "https://www.immowelt.de/expose/a4b803d6-31ca-4773-92dd-611372ce6987"
   }
  },
- "aktualisiert": "2026-12-31T17:34+00:00",
+ "aktualisiert": "2026-12-31T18:04+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -177661,9 +177798,9 @@
    },
    "eimsbuettel": {
     "miete": {
-     "aktiv": 20,
-     "qm": 16.53,
-     "neu": 1,
+     "aktiv": 21,
+     "qm": 16.63,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -177679,9 +177816,9 @@
    },
    "alster": {
     "miete": {
-     "aktiv": 18,
-     "qm": 17.18,
-     "neu": 1,
+     "aktiv": 19,
+     "qm": 17.69,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -177697,9 +177834,9 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 325,
+     "aktiv": 327,
      "qm": 15.96,
-     "neu": 6,
+     "neu": 8,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -177715,9 +177852,9 @@
    },
    "w_kern": {
     "miete": {
-     "aktiv": 26,
-     "qm": 14.23,
-     "neu": 2,
+     "aktiv": 27,
+     "qm": 14.17,
+     "neu": 3,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -177733,9 +177870,9 @@
    },
    "w_familie": {
     "miete": {
-     "aktiv": 22,
-     "qm": 13.28,
-     "neu": 0,
+     "aktiv": 23,
+     "qm": 12.97,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -177751,9 +177888,9 @@
    },
    "w_alle": {
     "miete": {
-     "aktiv": 51,
-     "qm": 13.59,
-     "neu": 3,
+     "aktiv": 52,
+     "qm": 13.56,
+     "neu": 4,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -186838,9 +186975,19 @@
    "2026-12-31",
    1,
    2
+  ],
+  "afa88e4e1a023537": [
+   "2026-12-31",
+   2,
+   2
+  ],
+  "651f13e4651fa766": [
+   "2026-12-31",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T17:34+00:00",
+ "letzte_mail": "2026-12-31T18:03+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
