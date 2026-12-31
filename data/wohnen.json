@@ -161316,6 +161316,138 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400771721": {
+   "id": "immoscout24:400771721",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400771721",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1125.0,
+   "flaeche": 83.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.60388,
+   "lon": 10.15815,
+   "lage": "stadtteil",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Oldenfelde",
+    "linien": [
+     "U1"
+    ],
+    "min": 40
+   },
+   "schule": {
+    "name": "Grundschule Neurahlstedt",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400770981": {
+   "id": "immoscout24:400770981",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400770981",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1995.0,
+   "flaeche": 147.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Wohldorf-Ohlstedt",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.7019,
+   "lon": 10.1306,
+   "lage": "stadtteil",
+   "stadtteil": "Wohldorf-Ohlstedt",
+   "bahn": {
+    "name": "Ohlstedt",
+    "linien": [
+     "U1"
+    ],
+    "min": 15
+   },
+   "schule": {
+    "name": "Schule am Walde",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400770385": {
+   "id": "immoscout24:400770385",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400770385",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 997.0,
+   "flaeche": 96.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Barmbek-Süd",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.57989,
+   "lon": 10.04325,
+   "lage": "stadtteil",
+   "stadtteil": "Barmbek-Süd",
+   "bahn": {
+    "name": "Dehnhaide",
+    "linien": [
+     "U3"
+    ],
+    "min": 3
+   },
+   "schule": {
+    "name": "Adolph-Schönfelder-Schule",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -167640,7 +167772,7 @@
    "url": "https://www.immowelt.de/expose/17f7f0f8-d2a4-4f70-ba5e-db55a7b27aa9"
   }
  },
- "aktualisiert": "2026-12-31T15:33+00:00",
+ "aktualisiert": "2026-12-31T16:03+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -177163,9 +177295,9 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 321,
-     "qm": 16.0,
-     "neu": 2,
+     "aktiv": 324,
+     "qm": 15.98,
+     "neu": 5,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -186239,9 +186371,14 @@
    "2026-12-31",
    1,
    2
+  ],
+  "edd083047801c29e": [
+   "2026-12-31",
+   3,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T15:33+00:00",
+ "letzte_mail": "2026-12-31T16:02+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
