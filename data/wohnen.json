@@ -161973,6 +161973,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400777743": {
+   "id": "immoscout24:400777743",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400777743",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 700.0,
+   "flaeche": 80.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Jenfeld",
+   "strasse": "Wilsonstraße 61",
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.58243,
+   "lon": 10.13301,
+   "lage": "adresse",
+   "stadtteil": "Jenfeld",
+   "bahn": {
+    "name": "Trabrennbahn",
+    "linien": [
+     "U1"
+    ],
+    "min": 44
+   },
+   "schule": {
+    "name": "Grundschule Tonndorf",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -164927,6 +164971,10 @@
   "20146 Hamburg": [
    53.5677508,
    9.9814415
+  ],
+  "Wilsonstraße 61,  Hamburg": [
+   53.5824282,
+   10.1330109
   ]
  },
  "verworfen": {
@@ -168309,9 +168357,14 @@
    "grund": "Katalog-Neubau",
    "tag": "2026-12-31",
    "url": "https://www.immowelt.de/expose/a4b803d6-31ca-4773-92dd-611372ce6987"
+  },
+  "immoscout24:400778224": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-31",
+   "url": "https://www.immobilienscout24.de/expose/400778224"
   }
  },
- "aktualisiert": "2026-12-31T18:04+00:00",
+ "aktualisiert": "2026-12-31T20:06+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -177834,9 +177887,9 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 327,
-     "qm": 15.96,
-     "neu": 8,
+     "aktiv": 328,
+     "qm": 15.94,
+     "neu": 9,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -186985,9 +187038,19 @@
    "2026-12-31",
    1,
    2
+  ],
+  "c8b19423dcf100a3": [
+   "2026-12-31",
+   1,
+   2
+  ],
+  "5058b06f8c44745b": [
+   "2026-12-31",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T18:03+00:00",
+ "letzte_mail": "2026-12-31T20:05+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
