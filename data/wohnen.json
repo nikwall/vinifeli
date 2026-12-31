@@ -106619,7 +106619,7 @@
    "stadtteil_text": "Rissen",
    "strasse": null,
    "erstmals": "2026-12-06",
-   "zuletzt": "2026-12-06",
+   "zuletzt": "2026-12-31",
    "lat": 53.58755,
    "lon": 9.76098,
    "lage": "plz",
@@ -160697,6 +160697,94 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:fa50ae94-3ab6-49fc-9212-d8f7784f15b6": {
+   "id": "immowelt:fa50ae94-3ab6-49fc-9212-d8f7784f15b6",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/fa50ae94-3ab6-49fc-9212-d8f7784f15b6",
+   "typ": "kauf",
+   "art": null,
+   "preis": 385000.0,
+   "flaeche": 91.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22395",
+   "stadtteil_text": "Sasel",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.67008,
+   "lon": 10.11915,
+   "lage": "plz",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Hoisbüttel",
+    "linien": [
+     "U1"
+    ],
+    "min": 34
+   },
+   "schule": {
+    "name": "Schule Bergstedt",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400763170": {
+   "id": "immoscout24:400763170",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400763170",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1990.0,
+   "flaeche": 97.04,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Altstadt",
+   "strasse": "Gerberstraße 12",
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 49.79754,
+   "lon": 9.9264,
+   "lage": "adresse",
+   "stadtteil": "Altstadt",
+   "bahn": {
+    "name": "Congress-Centrum",
+    "linien": [
+     "Straba"
+    ],
+    "min": 2
+   },
+   "schule": {
+    "name": "Grundschule im ElisabethenHeim",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -163643,6 +163731,10 @@
   "Beim Schlump,  Hamburg": [
    53.5689992,
    9.9736346
+  ],
+  "Gerberstraße 12,  Würzburg": [
+   49.7975366,
+   9.9263986
   ]
  },
  "verworfen": {
@@ -166987,7 +167079,7 @@
    "url": "https://www.immowelt.de/expose/b189e367-d094-4b65-8cb1-9783d8910d69"
   }
  },
- "aktualisiert": "2026-12-31T10:01+00:00",
+ "aktualisiert": "2026-12-31T10:30+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -176518,9 +176610,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1556,
-     "qm": 5132.68,
-     "neu": 2,
+     "aktiv": 1557,
+     "qm": 5131.54,
+     "neu": 3,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -176528,9 +176620,9 @@
    },
    "w_kern": {
     "miete": {
-     "aktiv": 24,
-     "qm": 13.83,
-     "neu": 0,
+     "aktiv": 25,
+     "qm": 14.17,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -176564,9 +176656,9 @@
    },
    "w_alle": {
     "miete": {
-     "aktiv": 48,
-     "qm": 13.56,
-     "neu": 0,
+     "aktiv": 49,
+     "qm": 13.59,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -185456,9 +185548,24 @@
    "2026-12-31",
    1,
    2
+  ],
+  "7ec561927780034f": [
+   "2026-12-31",
+   1,
+   2
+  ],
+  "8a5744b527849015": [
+   "2026-12-31",
+   1,
+   2
+  ],
+  "279c4518a4151e52": [
+   "2026-12-31",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T10:00+00:00",
+ "letzte_mail": "2026-12-31T10:30+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
