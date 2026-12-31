@@ -161624,6 +161624,140 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:524b248a-d1f9-464b-8a3a-0689588acc32": {
+   "id": "immowelt:524b248a-d1f9-464b-8a3a-0689588acc32",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/524b248a-d1f9-464b-8a3a-0689588acc32",
+   "typ": "kauf",
+   "art": null,
+   "preis": 755000.0,
+   "flaeche": 130.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "21031",
+   "stadtteil_text": "Lohbrügge",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.50825,
+   "lon": 10.19666,
+   "lage": "plz",
+   "stadtteil": "Lohbrügge",
+   "bahn": {
+    "name": "Bergedorf",
+    "linien": [
+     "RE1",
+     "S2",
+     "S7"
+    ],
+    "min": 35
+   },
+   "schule": {
+    "name": "Grundschule Mendelstraße",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:475c9453-f3d1-4fdb-bae7-c366ad8f8abb": {
+   "id": "immowelt:475c9453-f3d1-4fdb-bae7-c366ad8f8abb",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/475c9453-f3d1-4fdb-bae7-c366ad8f8abb",
+   "typ": "kauf",
+   "art": null,
+   "preis": 520000.0,
+   "flaeche": 94.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22419",
+   "stadtteil_text": "Langenhorn",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.66614,
+   "lon": 10.00372,
+   "lage": "plz",
+   "stadtteil": "Langenhorn",
+   "bahn": {
+    "name": "Langenhorn Nord",
+    "linien": [
+     "U1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Schule Neubergerweg",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:15d1e838-7598-49cb-825b-b46134b4fcbf": {
+   "id": "immowelt:15d1e838-7598-49cb-825b-b46134b4fcbf",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/15d1e838-7598-49cb-825b-b46134b4fcbf",
+   "typ": "kauf",
+   "art": null,
+   "preis": 420000.0,
+   "flaeche": 125.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": "97082",
+   "stadtteil_text": "Steinbachtal",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 49.76858,
+   "lon": 9.90043,
+   "lage": "stadtteil",
+   "stadtteil": "Steinbachtal",
+   "bahn": {
+    "name": "Steinbachtal",
+    "linien": [
+     "Straba"
+    ],
+    "min": 35
+   },
+   "schule": {
+    "name": "Steinbachtal-Burkarder-Grundschule",
+    "min": 34,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -167946,9 +168080,19 @@
    "grund": "Tauschwohnung",
    "tag": "2026-12-31",
    "url": "https://www.immowelt.de/expose/17f7f0f8-d2a4-4f70-ba5e-db55a7b27aa9"
+  },
+  "immowelt:ab98f561-c244-449f-ad03-ceff9e90c336": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-31",
+   "url": "https://www.immowelt.de/expose/ab98f561-c244-449f-ad03-ceff9e90c336"
+  },
+  "immowelt:a4b803d6-31ca-4773-92dd-611372ce6987": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-31",
+   "url": "https://www.immowelt.de/expose/a4b803d6-31ca-4773-92dd-611372ce6987"
   }
  },
- "aktualisiert": "2026-12-31T16:33+00:00",
+ "aktualisiert": "2026-12-31T17:03+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -177479,9 +177623,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1568,
-     "qm": 5128.74,
-     "neu": 14,
+     "aktiv": 1570,
+     "qm": 5130.29,
+     "neu": 16,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -177515,9 +177659,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 76,
-     "qm": 3723.91,
-     "neu": 2,
+     "aktiv": 77,
+     "qm": 3695.94,
+     "neu": 3,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -177533,9 +177677,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 135,
-     "qm": 3695.94,
-     "neu": 2,
+     "aktiv": 136,
+     "qm": 3688.12,
+     "neu": 3,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -186577,9 +186721,19 @@
    "2026-12-31",
    0,
    2
+  ],
+  "09b42c5cb1404814": [
+   "2026-12-31",
+   4,
+   2
+  ],
+  "732f7f8fcc68975e": [
+   "2026-12-31",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T16:33+00:00",
+ "letzte_mail": "2026-12-31T17:03+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
