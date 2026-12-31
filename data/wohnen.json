@@ -161095,6 +161095,94 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:21e040ad-d5a3-4bba-9c70-a2117fb57c61": {
+   "id": "immowelt:21e040ad-d5a3-4bba-9c70-a2117fb57c61",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/21e040ad-d5a3-4bba-9c70-a2117fb57c61",
+   "typ": "kauf",
+   "art": null,
+   "preis": 449000.0,
+   "flaeche": 130.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22457",
+   "stadtteil_text": "Schnelsen",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.6418,
+   "lon": 9.91784,
+   "lage": "plz",
+   "stadtteil": "Schnelsen",
+   "bahn": {
+    "name": "Burgwedel",
+    "linien": [
+     "A1"
+    ],
+    "min": 14
+   },
+   "schule": {
+    "name": "Schule Anna-Susanna-Stieg",
+    "min": 2,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:231fdff4-54f4-4a26-af31-7a4e4fa25a93": {
+   "id": "immowelt:231fdff4-54f4-4a26-af31-7a4e4fa25a93",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/231fdff4-54f4-4a26-af31-7a4e4fa25a93",
+   "typ": "kauf",
+   "art": null,
+   "preis": 770000.0,
+   "flaeche": 83.0,
+   "zimmer": 3.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "20149",
+   "stadtteil_text": "Harvestehude",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.57824,
+   "lon": 9.99251,
+   "lage": "plz",
+   "stadtteil": "Harvestehude",
+   "bahn": {
+    "name": "Klosterstern",
+    "linien": [
+     "U1"
+    ],
+    "min": 8
+   },
+   "schule": {
+    "name": "Grundschule Isestraße",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -167414,7 +167502,7 @@
    "url": "https://www.immowelt.de/expose/2d719edd-c897-4fc5-b176-e7300188ac74"
   }
  },
- "aktualisiert": "2026-12-31T14:03+00:00",
+ "aktualisiert": "2026-12-31T14:32+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -176891,9 +176979,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 25,
-     "qm": 8546.26,
-     "neu": 0,
+     "aktiv": 26,
+     "qm": 8576.02,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -176909,9 +176997,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 75,
-     "qm": 7344.83,
-     "neu": 0,
+     "aktiv": 76,
+     "qm": 7408.96,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -176927,9 +177015,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 53,
-     "qm": 8625.0,
-     "neu": 0,
+     "aktiv": 54,
+     "qm": 8718.38,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -176945,9 +177033,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1562,
+     "aktiv": 1564,
      "qm": 5130.29,
-     "neu": 8,
+     "neu": 10,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -185978,9 +186066,19 @@
    "2026-12-31",
    1,
    2
+  ],
+  "f5fb1a3efe7ff816": [
+   "2026-12-31",
+   1,
+   2
+  ],
+  "d6b45cf572c3223f": [
+   "2026-12-31",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T14:03+00:00",
+ "letzte_mail": "2026-12-31T14:32+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
