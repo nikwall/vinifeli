@@ -166843,9 +166843,14 @@
    "grund": "Tauschwohnung",
    "tag": "2026-12-31",
    "url": "https://www.immowelt.de/expose/261c82da-9214-42ec-8fdc-68534631335b"
+  },
+  "immowelt:b189e367-d094-4b65-8cb1-9783d8910d69": {
+   "grund": "Tauschwohnung",
+   "tag": "2026-12-31",
+   "url": "https://www.immowelt.de/expose/b189e367-d094-4b65-8cb1-9783d8910d69"
   }
  },
- "aktualisiert": "2026-12-31T05:58+00:00",
+ "aktualisiert": "2026-12-31T06:28+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -185274,9 +185279,14 @@
    "2026-12-31",
    1,
    2
+  ],
+  "31fe43156567fb3a": [
+   "2026-12-31",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T05:58+00:00",
+ "letzte_mail": "2026-12-31T06:28+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
