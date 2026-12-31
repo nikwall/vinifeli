@@ -160608,6 +160608,95 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400761704": {
+   "id": "immoscout24:400761704",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400761704",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 699000.0,
+   "flaeche": 233.0,
+   "zimmer": 8.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Billstedt",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.5489,
+   "lon": 10.12262,
+   "lage": "stadtteil",
+   "stadtteil": "Billstedt",
+   "bahn": {
+    "name": "Merkenstraße",
+    "linien": [
+     "U2"
+    ],
+    "min": 19
+   },
+   "schule": {
+    "name": "Grundschule Archenholzstraße",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:147956614": {
+   "id": "immoscout24:147956614",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/147956614",
+   "typ": "miete",
+   "art": "Souterrain",
+   "preis": 1700.0,
+   "flaeche": 117.0,
+   "zimmer": 6.0,
+   "etage": "EG",
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Eimsbüttel (Ortsteil)",
+   "strasse": "Beim Schlump",
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.569,
+   "lon": 9.97363,
+   "lage": "strasse",
+   "stadtteil": "Rotherbaum",
+   "bahn": {
+    "name": "Schlump",
+    "linien": [
+     "U2",
+     "U3"
+    ],
+    "min": 5
+   },
+   "schule": {
+    "name": "Schule Kielortallee",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -163550,6 +163639,10 @@
   "Berner Straße 52,  Hamburg": [
    53.6183522,
    10.1509448
+  ],
+  "Beim Schlump,  Hamburg": [
+   53.5689992,
+   9.9736346
   ]
  },
  "verworfen": {
@@ -165600,7 +165693,7 @@
   },
   "immowelt:25ry2rbzbene": {
    "grund": "unvollständig",
-   "tag": "2026-12-06",
+   "tag": "2026-12-31",
    "url": "https://www.immowelt.de/expose/25ry2rbzbene"
   },
   "immowelt:7a50ef73-1663-4c0f-adcd-91719a603071": {
@@ -166894,7 +166987,7 @@
    "url": "https://www.immowelt.de/expose/b189e367-d094-4b65-8cb1-9783d8910d69"
   }
  },
- "aktualisiert": "2026-12-31T09:30+00:00",
+ "aktualisiert": "2026-12-31T10:01+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -176381,9 +176474,9 @@
    },
    "eimsbuettel": {
     "miete": {
-     "aktiv": 19,
-     "qm": 16.63,
-     "neu": 0,
+     "aktiv": 20,
+     "qm": 16.53,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -176399,9 +176492,9 @@
    },
    "alster": {
     "miete": {
-     "aktiv": 17,
-     "qm": 17.69,
-     "neu": 0,
+     "aktiv": 18,
+     "qm": 17.18,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -176417,17 +176510,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 319,
+     "aktiv": 320,
      "qm": 16.0,
-     "neu": 0,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1555,
-     "qm": 5133.83,
-     "neu": 1,
+     "aktiv": 1556,
+     "qm": 5132.68,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -185343,9 +185436,29 @@
    "2026-12-31",
    1,
    2
+  ],
+  "eb2b216310bdd267": [
+   "2026-12-31",
+   1,
+   2
+  ],
+  "e9fe97f1c15f7140": [
+   "2026-12-31",
+   1,
+   2
+  ],
+  "03c268e9c7660762": [
+   "2026-12-31",
+   0,
+   2
+  ],
+  "a3a048d53721f639": [
+   "2026-12-31",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T09:30+00:00",
+ "letzte_mail": "2026-12-31T10:00+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
