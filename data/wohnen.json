@@ -106797,7 +106797,7 @@
    "stadtteil_text": "Bramfeld",
    "strasse": null,
    "erstmals": "2026-12-06",
-   "zuletzt": "2026-12-06",
+   "zuletzt": "2026-12-31",
    "lat": 53.60605,
    "lon": 10.06755,
    "lage": "plz",
@@ -160829,6 +160829,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:632c5afd-7801-4c7d-8533-a3c6397938a5": {
+   "id": "immowelt:632c5afd-7801-4c7d-8533-a3c6397938a5",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/632c5afd-7801-4c7d-8533-a3c6397938a5",
+   "typ": "kauf",
+   "art": "Terrassenwohnung",
+   "preis": 780000.0,
+   "flaeche": 1296.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": true,
+   "balkon": null,
+   "terrasse": true,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22419",
+   "stadtteil_text": "Langenhorn",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.66614,
+   "lon": 10.00372,
+   "lage": "plz",
+   "stadtteil": "Langenhorn",
+   "bahn": {
+    "name": "Langenhorn Nord",
+    "linien": [
+     "U1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Schule Neubergerweg",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -167131,9 +167175,14 @@
    "grund": "Tauschwohnung",
    "tag": "2026-12-31",
    "url": "https://www.immobilienscout24.de/expose/400764446"
+  },
+  "immowelt:3cda5341-084e-4514-8135-7e33b001ea5d": {
+   "grund": "Tauschwohnung",
+   "tag": "2026-12-31",
+   "url": "https://www.immowelt.de/expose/3cda5341-084e-4514-8135-7e33b001ea5d"
   }
  },
- "aktualisiert": "2026-12-31T11:01+00:00",
+ "aktualisiert": "2026-12-31T11:30+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -176664,9 +176713,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1557,
-     "qm": 5131.54,
-     "neu": 3,
+     "aktiv": 1558,
+     "qm": 5130.29,
+     "neu": 4,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -185642,9 +185691,19 @@
    "2026-12-31",
    1,
    2
+  ],
+  "595ef5590986aced": [
+   "2026-12-31",
+   2,
+   2
+  ],
+  "af87b31f8bd222b2": [
+   "2026-12-31",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T11:01+00:00",
+ "letzte_mail": "2026-12-31T11:30+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
