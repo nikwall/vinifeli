@@ -160564,6 +160564,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:5fe706e8-2665-4125-8863-37c1ff11971f": {
+   "id": "immowelt:5fe706e8-2665-4125-8863-37c1ff11971f",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/5fe706e8-2665-4125-8863-37c1ff11971f",
+   "typ": "kauf",
+   "art": "Reihenhaus",
+   "preis": 449000.0,
+   "flaeche": 94.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22459",
+   "stadtteil_text": "Niendorf",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.62648,
+   "lon": 9.93681,
+   "lage": "plz",
+   "stadtteil": "Niendorf",
+   "bahn": {
+    "name": "Joachim-Mähl-Straße",
+    "linien": [
+     "U2"
+    ],
+    "min": 15
+   },
+   "schule": {
+    "name": "Grundschule Bindfeldweg",
+    "min": 12,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -166850,7 +166894,7 @@
    "url": "https://www.immowelt.de/expose/b189e367-d094-4b65-8cb1-9783d8910d69"
   }
  },
- "aktualisiert": "2026-12-31T06:28+00:00",
+ "aktualisiert": "2026-12-31T07:29+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -176381,9 +176425,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1554,
-     "qm": 5134.77,
-     "neu": 0,
+     "aktiv": 1555,
+     "qm": 5133.83,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -185284,9 +185328,14 @@
    "2026-12-31",
    1,
    2
+  ],
+  "9cf8518c971f4875": [
+   "2026-12-31",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T06:28+00:00",
+ "letzte_mail": "2026-12-31T07:29+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
