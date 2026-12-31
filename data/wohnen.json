@@ -166838,9 +166838,14 @@
    "grund": "Katalog-Neubau",
    "tag": "2026-12-30",
    "url": "https://www.immobilienscout24.de/expose/400737945"
+  },
+  "immowelt:261c82da-9214-42ec-8fdc-68534631335b": {
+   "grund": "Tauschwohnung",
+   "tag": "2026-12-31",
+   "url": "https://www.immowelt.de/expose/261c82da-9214-42ec-8fdc-68534631335b"
   }
  },
- "aktualisiert": "2026-12-31T01:18+00:00",
+ "aktualisiert": "2026-12-31T05:58+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -185264,9 +185269,14 @@
    "2026-12-30",
    1,
    2
+  ],
+  "66c10af31771ede8": [
+   "2026-12-31",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-30T21:02+00:00",
+ "letzte_mail": "2026-12-31T05:58+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
