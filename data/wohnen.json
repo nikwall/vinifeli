@@ -161228,6 +161228,94 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400733746": {
+   "id": "immoscout24:400733746",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400733746",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1350.0,
+   "flaeche": 130.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Dürrbachtal",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 49.82262,
+   "lon": 9.90864,
+   "lage": "stadtteil",
+   "stadtteil": "Dürrbachtal",
+   "bahn": {
+    "name": "Würzburg-Zell",
+    "linien": [
+     "Bahn"
+    ],
+    "min": 43
+   },
+   "schule": {
+    "name": "Grundschule Dürrbachgrund",
+    "min": 25,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:906fbef2-b65a-4446-861a-5750e74c44f1": {
+   "id": "immowelt:906fbef2-b65a-4446-861a-5750e74c44f1",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/906fbef2-b65a-4446-861a-5750e74c44f1",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 749000.0,
+   "flaeche": 193.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22395",
+   "stadtteil_text": "Bergstedt",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.67008,
+   "lon": 10.11915,
+   "lage": "plz",
+   "stadtteil": "Bergstedt",
+   "bahn": {
+    "name": "Hoisbüttel",
+    "linien": [
+     "U1"
+    ],
+    "min": 34
+   },
+   "schule": {
+    "name": "Schule Bergstedt",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -167545,9 +167633,14 @@
    "grund": "Katalog-Neubau",
    "tag": "2026-12-31",
    "url": "https://www.immowelt.de/expose/2d719edd-c897-4fc5-b176-e7300188ac74"
+  },
+  "immowelt:17f7f0f8-d2a4-4f70-ba5e-db55a7b27aa9": {
+   "grund": "Tauschwohnung",
+   "tag": "2026-12-31",
+   "url": "https://www.immowelt.de/expose/17f7f0f8-d2a4-4f70-ba5e-db55a7b27aa9"
   }
  },
- "aktualisiert": "2026-12-31T15:03+00:00",
+ "aktualisiert": "2026-12-31T15:33+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -177078,9 +177171,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1565,
-     "qm": 5129.03,
-     "neu": 11,
+     "aktiv": 1566,
+     "qm": 5128.74,
+     "neu": 12,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -177124,9 +177217,9 @@
    },
    "w_alle": {
     "miete": {
-     "aktiv": 50,
-     "qm": 13.61,
-     "neu": 2,
+     "aktiv": 51,
+     "qm": 13.59,
+     "neu": 3,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -186131,9 +186224,24 @@
    "2026-12-31",
    1,
    2
+  ],
+  "6d58e18385f81f98": [
+   "2026-12-31",
+   1,
+   2
+  ],
+  "ab2c301a8fec0ee9": [
+   "2026-12-31",
+   1,
+   2
+  ],
+  "8f6caccf3f9c0cdc": [
+   "2026-12-31",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T15:03+00:00",
+ "letzte_mail": "2026-12-31T15:33+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
