@@ -106441,7 +106441,7 @@
    "stadtteil_text": "Lohbrügge",
    "strasse": null,
    "erstmals": "2026-12-06",
-   "zuletzt": "2026-12-06",
+   "zuletzt": "2026-12-31",
    "lat": 53.50825,
    "lon": 10.19666,
    "lage": "plz",
@@ -166894,7 +166894,7 @@
    "url": "https://www.immowelt.de/expose/b189e367-d094-4b65-8cb1-9783d8910d69"
   }
  },
- "aktualisiert": "2026-12-31T08:32+00:00",
+ "aktualisiert": "2026-12-31T09:30+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -185338,9 +185338,14 @@
    "2026-12-31",
    1,
    2
+  ],
+  "c824a62782338b0e": [
+   "2026-12-31",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T08:32+00:00",
+ "letzte_mail": "2026-12-31T09:30+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
