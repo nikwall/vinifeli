@@ -28804,7 +28804,7 @@
    "stadtteil_text": "Marienthal",
    "strasse": null,
    "erstmals": "2026-11-11",
-   "zuletzt": "2026-11-11",
+   "zuletzt": "2026-12-31",
    "lat": 53.56923,
    "lon": 10.10493,
    "lage": "plz",
@@ -28822,9 +28822,7 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": false,
-   "weg_am": "2026-12-27",
-   "weg_durch": "frist"
+   "aktiv": true
   },
   "immowelt:cb778520-57f9-4ba4-a710-3a69a8ba1f1a": {
    "id": "immowelt:cb778520-57f9-4ba4-a710-3a69a8ba1f1a",
@@ -28943,7 +28941,7 @@
    "stadtteil_text": "Poppenbüttel",
    "strasse": null,
    "erstmals": "2026-11-11",
-   "zuletzt": "2026-11-11",
+   "zuletzt": "2026-12-31",
    "lat": 53.66478,
    "lon": 10.07231,
    "lage": "plz",
@@ -28960,9 +28958,7 @@
     "min": 14,
     "traeger": "staatlich"
    },
-   "aktiv": false,
-   "weg_am": "2026-12-27",
-   "weg_durch": "frist"
+   "aktiv": true
   },
   "immowelt:e5e84a85-f9fc-4cd5-b8c2-40ead931187e": {
    "id": "immowelt:e5e84a85-f9fc-4cd5-b8c2-40ead931187e",
@@ -28989,7 +28985,7 @@
    "stadtteil_text": "Poppenbüttel",
    "strasse": null,
    "erstmals": "2026-11-11",
-   "zuletzt": "2026-11-11",
+   "zuletzt": "2026-12-31",
    "lat": 53.66478,
    "lon": 10.07231,
    "lage": "plz",
@@ -29006,9 +29002,7 @@
     "min": 14,
     "traeger": "staatlich"
    },
-   "aktiv": false,
-   "weg_am": "2026-12-27",
-   "weg_durch": "frist"
+   "aktiv": true
   },
   "immowelt:8046bdda-0015-488d-83a6-ed7956aa08d1": {
    "id": "immowelt:8046bdda-0015-488d-83a6-ed7956aa08d1",
@@ -161758,6 +161752,94 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:26pi7vf4qlbg": {
+   "id": "immowelt:26pi7vf4qlbg",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/26pi7vf4qlbg",
+   "typ": "miete",
+   "art": null,
+   "preis": 1950.0,
+   "flaeche": 125.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22415",
+   "stadtteil_text": "Langenhorn",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.64751,
+   "lon": 10.00856,
+   "lage": "plz",
+   "stadtteil": "Langenhorn",
+   "bahn": {
+    "name": "Langenhorn Markt",
+    "linien": [
+     "U1"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Astrid Lindgren Grundschule",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:26wiwmkc9jub": {
+   "id": "immowelt:26wiwmkc9jub",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/26wiwmkc9jub",
+   "typ": "kauf",
+   "art": null,
+   "preis": 540000.0,
+   "flaeche": 95.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": "97082",
+   "stadtteil_text": "Zellerau",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 49.79562,
+   "lon": 9.89215,
+   "lage": "stadtteil",
+   "stadtteil": "Zellerau",
+   "bahn": {
+    "name": "Bürgerbräu",
+    "linien": [
+     "Straba"
+    ],
+    "min": 1
+   },
+   "schule": {
+    "name": "Fanny-Koenig-Grundschule",
+    "min": 26,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -168092,7 +168174,7 @@
    "url": "https://www.immowelt.de/expose/a4b803d6-31ca-4773-92dd-611372ce6987"
   }
  },
- "aktualisiert": "2026-12-31T17:03+00:00",
+ "aktualisiert": "2026-12-31T17:34+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -177615,16 +177697,16 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 324,
-     "qm": 15.98,
-     "neu": 5,
+     "aktiv": 325,
+     "qm": 15.96,
+     "neu": 6,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1570,
-     "qm": 5130.29,
+     "aktiv": 1573,
+     "qm": 5133.83,
      "neu": 16,
      "weg": 0,
      "runter": 0,
@@ -177677,9 +177759,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 136,
-     "qm": 3688.12,
-     "neu": 3,
+     "aktiv": 137,
+     "qm": 3695.94,
+     "neu": 4,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -186731,9 +186813,34 @@
    "2026-12-31",
    1,
    2
+  ],
+  "e4933ceb5ba028a1": [
+   "2026-12-31",
+   1,
+   2
+  ],
+  "de19b3a47c03f285": [
+   "2026-12-31",
+   1,
+   2
+  ],
+  "1ef4ca52385ad075": [
+   "2026-12-31",
+   0,
+   2
+  ],
+  "fed982d63adb6488": [
+   "2026-12-31",
+   2,
+   2
+  ],
+  "71c894337d74ea80": [
+   "2026-12-31",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T17:03+00:00",
+ "letzte_mail": "2026-12-31T17:34+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
