@@ -107386,7 +107386,7 @@
    "stadtteil_text": "Poppenbüttel",
    "strasse": null,
    "erstmals": "2026-12-06",
-   "zuletzt": "2026-12-06",
+   "zuletzt": "2026-12-31",
    "lat": 53.67008,
    "lon": 10.11915,
    "lage": "plz",
@@ -107430,7 +107430,7 @@
    "stadtteil_text": "Schnelsen",
    "strasse": null,
    "erstmals": "2026-12-06",
-   "zuletzt": "2026-12-06",
+   "zuletzt": "2026-12-31",
    "lat": 53.6418,
    "lon": 9.91784,
    "lage": "plz",
@@ -161006,6 +161006,95 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400769133": {
+   "id": "immoscout24:400769133",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400769133",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 997.0,
+   "flaeche": 139.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Wilhelmsburg",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.49229,
+   "lon": 9.99622,
+   "lage": "stadtteil",
+   "stadtteil": "Wilhelmsburg",
+   "bahn": {
+    "name": "Wilhelmsburg",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 17
+   },
+   "schule": {
+    "name": "Grundschule Kirchdorf",
+    "min": 14,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:39a2a42c-ee39-42a2-a093-fc6da113b751": {
+   "id": "immowelt:39a2a42c-ee39-42a2-a093-fc6da113b751",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/39a2a42c-ee39-42a2-a093-fc6da113b751",
+   "typ": "kauf",
+   "art": null,
+   "preis": 545000.0,
+   "flaeche": 90.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22359",
+   "stadtteil_text": "Volksdorf",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.6531,
+   "lon": 10.16369,
+   "lage": "plz",
+   "stadtteil": "Volksdorf",
+   "bahn": {
+    "name": "Volksdorf",
+    "linien": [
+     "U1"
+    ],
+    "min": 4
+   },
+   "schule": {
+    "name": "Schule Ahrensburger Weg",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -167325,7 +167414,7 @@
    "url": "https://www.immowelt.de/expose/2d719edd-c897-4fc5-b176-e7300188ac74"
   }
  },
- "aktualisiert": "2026-12-31T13:37+00:00",
+ "aktualisiert": "2026-12-31T14:03+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -176848,17 +176937,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 320,
+     "aktiv": 321,
      "qm": 16.0,
-     "neu": 1,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1561,
-     "qm": 5129.03,
-     "neu": 7,
+     "aktiv": 1562,
+     "qm": 5130.29,
+     "neu": 8,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -185869,9 +185958,29 @@
    "2026-12-31",
    1,
    2
+  ],
+  "52ff933a68da5e2d": [
+   "2026-12-31",
+   2,
+   2
+  ],
+  "e788aa23e2ba2d19": [
+   "2026-12-31",
+   0,
+   2
+  ],
+  "16576d9095cdc788": [
+   "2026-12-31",
+   1,
+   2
+  ],
+  "08670c0dd838ecd9": [
+   "2026-12-31",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T13:36+00:00",
+ "letzte_mail": "2026-12-31T14:03+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
