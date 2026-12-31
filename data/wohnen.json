@@ -160873,6 +160873,139 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:e5745e6e-669d-48e8-959c-40f9a2ff6ee3": {
+   "id": "immowelt:e5745e6e-669d-48e8-959c-40f9a2ff6ee3",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/e5745e6e-669d-48e8-959c-40f9a2ff6ee3",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 399000.0,
+   "flaeche": 85.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22417",
+   "stadtteil_text": "Langenhorn",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.66796,
+   "lon": 10.03561,
+   "lage": "plz",
+   "stadtteil": "Langenhorn",
+   "bahn": {
+    "name": "Langenhorn Nord",
+    "linien": [
+     "U1"
+    ],
+    "min": 23
+   },
+   "schule": {
+    "name": "Grundschule Am Heidberg",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:e5ca5ef0-f56b-49ea-9589-68cd2685f0ab": {
+   "id": "immowelt:e5ca5ef0-f56b-49ea-9589-68cd2685f0ab",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/e5ca5ef0-f56b-49ea-9589-68cd2685f0ab",
+   "typ": "kauf",
+   "art": null,
+   "preis": 539000.0,
+   "flaeche": 200.0,
+   "zimmer": 8.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "21037",
+   "stadtteil_text": "Kirchwerder",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.44666,
+   "lon": 10.14672,
+   "lage": "plz",
+   "stadtteil": "Kirchwerder",
+   "bahn": {
+    "name": "Allermöhe",
+    "linien": [
+     "S2",
+     "S7"
+    ],
+    "min": 80
+   },
+   "schule": {
+    "name": "Schule Fünfhausen-Warwisch",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:a0f9d2c0-3d11-4987-914c-77842a41dc2b": {
+   "id": "immowelt:a0f9d2c0-3d11-4987-914c-77842a41dc2b",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/a0f9d2c0-3d11-4987-914c-77842a41dc2b",
+   "typ": "kauf",
+   "art": null,
+   "preis": 899000.0,
+   "flaeche": 175.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22523",
+   "stadtteil_text": "Eidelstedt",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.61346,
+   "lon": 9.89871,
+   "lage": "plz",
+   "stadtteil": "Eidelstedt",
+   "bahn": {
+    "name": "Eidelstedt Zentrum",
+    "linien": [
+     "A1"
+    ],
+    "min": 6
+   },
+   "schule": {
+    "name": "Max-Traeger-Schule",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -167180,9 +167313,19 @@
    "grund": "Tauschwohnung",
    "tag": "2026-12-31",
    "url": "https://www.immowelt.de/expose/3cda5341-084e-4514-8135-7e33b001ea5d"
+  },
+  "immowelt:0ae72e97-63e8-46c0-ae3a-615eed093e99": {
+   "grund": "Tauschwohnung",
+   "tag": "2026-12-31",
+   "url": "https://www.immowelt.de/expose/0ae72e97-63e8-46c0-ae3a-615eed093e99"
+  },
+  "immowelt:2d719edd-c897-4fc5-b176-e7300188ac74": {
+   "grund": "Katalog-Neubau",
+   "tag": "2026-12-31",
+   "url": "https://www.immowelt.de/expose/2d719edd-c897-4fc5-b176-e7300188ac74"
   }
  },
- "aktualisiert": "2026-12-31T11:30+00:00",
+ "aktualisiert": "2026-12-31T12:00+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -176713,9 +176856,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1558,
-     "qm": 5130.29,
-     "neu": 4,
+     "aktiv": 1561,
+     "qm": 5129.03,
+     "neu": 7,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -185701,9 +185844,24 @@
    "2026-12-31",
    1,
    2
+  ],
+  "12372f73178e553e": [
+   "2026-12-31",
+   1,
+   2
+  ],
+  "244e5c58b0b90d85": [
+   "2026-12-31",
+   3,
+   2
+  ],
+  "73025fd577bdd4f5": [
+   "2026-12-31",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T11:30+00:00",
+ "letzte_mail": "2026-12-31T12:00+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
