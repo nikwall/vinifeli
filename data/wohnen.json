@@ -161448,6 +161448,182 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:01829879-6d55-4d7a-9d9b-2a25eee328a5": {
+   "id": "immowelt:01829879-6d55-4d7a-9d9b-2a25eee328a5",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/01829879-6d55-4d7a-9d9b-2a25eee328a5",
+   "typ": "kauf",
+   "art": null,
+   "preis": 469500.0,
+   "flaeche": 135.51,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": "97078",
+   "stadtteil_text": "Versbach",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 49.8265,
+   "lon": 9.96167,
+   "lage": "stadtteil",
+   "stadtteil": "Versbach",
+   "bahn": {
+    "name": "Robert Koch Straße / Uniklinikum Bereich B/C",
+    "linien": [
+     "Straba"
+    ],
+    "min": 45
+   },
+   "schule": {
+    "name": "Grundschule Versbach",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:67f93132-5d05-4bc3-9732-d49e48fd1da2": {
+   "id": "immowelt:67f93132-5d05-4bc3-9732-d49e48fd1da2",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/67f93132-5d05-4bc3-9732-d49e48fd1da2",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 279000.0,
+   "flaeche": 85.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": "97078",
+   "stadtteil_text": "Versbach",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 49.8265,
+   "lon": 9.96167,
+   "lage": "stadtteil",
+   "stadtteil": "Versbach",
+   "bahn": {
+    "name": "Robert Koch Straße / Uniklinikum Bereich B/C",
+    "linien": [
+     "Straba"
+    ],
+    "min": 45
+   },
+   "schule": {
+    "name": "Grundschule Versbach",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:d9a76db2-1bc5-4a2c-b59f-9c315eafa7fc": {
+   "id": "immowelt:d9a76db2-1bc5-4a2c-b59f-9c315eafa7fc",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/d9a76db2-1bc5-4a2c-b59f-9c315eafa7fc",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 839000.0,
+   "flaeche": 108.0,
+   "zimmer": 5.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22359",
+   "stadtteil_text": "Volksdorf",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.6531,
+   "lon": 10.16369,
+   "lage": "plz",
+   "stadtteil": "Volksdorf",
+   "bahn": {
+    "name": "Volksdorf",
+    "linien": [
+     "U1"
+    ],
+    "min": 4
+   },
+   "schule": {
+    "name": "Schule Ahrensburger Weg",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:038c1e1b-fc5d-41c1-932c-b0c5fe1b88bb": {
+   "id": "immowelt:038c1e1b-fc5d-41c1-932c-b0c5fe1b88bb",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/038c1e1b-fc5d-41c1-932c-b0c5fe1b88bb",
+   "typ": "kauf",
+   "art": null,
+   "preis": 375000.0,
+   "flaeche": 104.68,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22117",
+   "stadtteil_text": "Billstedt",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.54807,
+   "lon": 10.1356,
+   "lage": "plz",
+   "stadtteil": "Billstedt",
+   "bahn": {
+    "name": "Steinfurther Allee",
+    "linien": [
+     "U2"
+    ],
+    "min": 13
+   },
+   "schule": {
+    "name": "Schule Bonhoefferstraße",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -167772,7 +167948,7 @@
    "url": "https://www.immowelt.de/expose/17f7f0f8-d2a4-4f70-ba5e-db55a7b27aa9"
   }
  },
- "aktualisiert": "2026-12-31T16:03+00:00",
+ "aktualisiert": "2026-12-31T16:33+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -177303,9 +177479,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1566,
+     "aktiv": 1568,
      "qm": 5128.74,
-     "neu": 12,
+     "neu": 14,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -177339,9 +177515,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 74,
-     "qm": 3768.8,
-     "neu": 0,
+     "aktiv": 76,
+     "qm": 3723.91,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -177357,9 +177533,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 133,
-     "qm": 3720.93,
-     "neu": 0,
+     "aktiv": 135,
+     "qm": 3695.94,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -186376,9 +186552,34 @@
    "2026-12-31",
    3,
    2
+  ],
+  "3dca52a92239ab1c": [
+   "2026-12-31",
+   1,
+   2
+  ],
+  "127e83b22129da4f": [
+   "2026-12-31",
+   0,
+   2
+  ],
+  "3578244de70f70d4": [
+   "2026-12-31",
+   1,
+   2
+  ],
+  "c6f237736d1d4828": [
+   "2026-12-31",
+   2,
+   2
+  ],
+  "8239296589880aac": [
+   "2026-12-31",
+   0,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T16:02+00:00",
+ "letzte_mail": "2026-12-31T16:33+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
