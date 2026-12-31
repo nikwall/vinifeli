@@ -161183,6 +161183,51 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:f8083b75-7771-4d8e-8820-07a7a88eec01": {
+   "id": "immowelt:f8083b75-7771-4d8e-8820-07a7a88eec01",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/f8083b75-7771-4d8e-8820-07a7a88eec01",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 409000.0,
+   "flaeche": 106.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "21037",
+   "stadtteil_text": "Kirchwerder",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 53.44666,
+   "lon": 10.14672,
+   "lage": "plz",
+   "stadtteil": "Kirchwerder",
+   "bahn": {
+    "name": "Allermöhe",
+    "linien": [
+     "S2",
+     "S7"
+    ],
+    "min": 80
+   },
+   "schule": {
+    "name": "Schule Fünfhausen-Warwisch",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -167502,7 +167547,7 @@
    "url": "https://www.immowelt.de/expose/2d719edd-c897-4fc5-b176-e7300188ac74"
   }
  },
- "aktualisiert": "2026-12-31T14:32+00:00",
+ "aktualisiert": "2026-12-31T15:03+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -177033,9 +177078,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1564,
-     "qm": 5130.29,
-     "neu": 10,
+     "aktiv": 1565,
+     "qm": 5129.03,
+     "neu": 11,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -186076,9 +186121,19 @@
    "2026-12-31",
    1,
    2
+  ],
+  "d8036022e584e02a": [
+   "2026-12-31",
+   0,
+   2
+  ],
+  "8dfbdb7896c12efc": [
+   "2026-12-31",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T14:32+00:00",
+ "letzte_mail": "2026-12-31T15:03+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
