@@ -160785,6 +160785,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:9fcc62c5-5356-44f0-a218-d77c1f81caa0": {
+   "id": "immowelt:9fcc62c5-5356-44f0-a218-d77c1f81caa0",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/9fcc62c5-5356-44f0-a218-d77c1f81caa0",
+   "typ": "miete",
+   "art": null,
+   "preis": 1990.0,
+   "flaeche": 97.04,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": "97070",
+   "stadtteil_text": "Altstadt",
+   "strasse": null,
+   "erstmals": "2026-12-31",
+   "zuletzt": "2026-12-31",
+   "lat": 49.79277,
+   "lon": 9.93144,
+   "lage": "stadtteil",
+   "stadtteil": "Altstadt",
+   "bahn": {
+    "name": "Dom",
+    "linien": [
+     "Straba"
+    ],
+    "min": 3
+   },
+   "schule": {
+    "name": "Grundschule Stadtmitte",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -167077,9 +167121,19 @@
    "grund": "Tauschwohnung",
    "tag": "2026-12-31",
    "url": "https://www.immowelt.de/expose/b189e367-d094-4b65-8cb1-9783d8910d69"
+  },
+  "immowelt:a9543674-7d12-41f4-86eb-227cb8f2c91e": {
+   "grund": "Tauschwohnung",
+   "tag": "2026-12-31",
+   "url": "https://www.immowelt.de/expose/a9543674-7d12-41f4-86eb-227cb8f2c91e"
+  },
+  "immoscout24:400764446": {
+   "grund": "Tauschwohnung",
+   "tag": "2026-12-31",
+   "url": "https://www.immobilienscout24.de/expose/400764446"
   }
  },
- "aktualisiert": "2026-12-31T10:30+00:00",
+ "aktualisiert": "2026-12-31T11:01+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -176620,9 +176674,9 @@
    },
    "w_kern": {
     "miete": {
-     "aktiv": 25,
-     "qm": 14.17,
-     "neu": 1,
+     "aktiv": 26,
+     "qm": 14.23,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -176656,9 +176710,9 @@
    },
    "w_alle": {
     "miete": {
-     "aktiv": 49,
-     "qm": 13.59,
-     "neu": 1,
+     "aktiv": 50,
+     "qm": 13.61,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -185563,9 +185617,34 @@
    "2026-12-31",
    1,
    2
+  ],
+  "c8e40fb5c69e69ac": [
+   "2026-12-31",
+   1,
+   2
+  ],
+  "a5a612a84a9ce56f": [
+   "2026-12-31",
+   0,
+   2
+  ],
+  "1e422506c53c19e7": [
+   "2026-12-31",
+   1,
+   2
+  ],
+  "573e36890cca6e07": [
+   "2026-12-31",
+   0,
+   2
+  ],
+  "abb770b32086849e": [
+   "2026-12-31",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T10:30+00:00",
+ "letzte_mail": "2026-12-31T11:01+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
