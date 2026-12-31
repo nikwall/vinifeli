@@ -107155,7 +107155,7 @@
    "stadtteil_text": "Rothenburgsort",
    "strasse": null,
    "erstmals": "2026-12-06",
-   "zuletzt": "2026-12-06",
+   "zuletzt": "2026-12-31",
    "lat": 53.5267,
    "lon": 10.04584,
    "lage": "plz",
@@ -167325,7 +167325,7 @@
    "url": "https://www.immowelt.de/expose/2d719edd-c897-4fc5-b176-e7300188ac74"
   }
  },
- "aktualisiert": "2026-12-31T12:00+00:00",
+ "aktualisiert": "2026-12-31T13:00+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -185859,9 +185859,14 @@
    "2026-12-31",
    1,
    2
+  ],
+  "5557584eb6753425": [
+   "2026-12-31",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T12:00+00:00",
+ "letzte_mail": "2026-12-31T13:00+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
