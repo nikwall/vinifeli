@@ -162471,6 +162471,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:f6d46209-a4ce-4540-9471-50e3d8c30993": {
+   "id": "immowelt:f6d46209-a4ce-4540-9471-50e3d8c30993",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/f6d46209-a4ce-4540-9471-50e3d8c30993",
+   "typ": "miete",
+   "art": null,
+   "preis": 2350.0,
+   "flaeche": 91.96,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "20457",
+   "stadtteil_text": "Marienthal",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.53265,
+   "lon": 9.97846,
+   "lage": "plz",
+   "stadtteil": "Marienthal",
+   "bahn": {
+    "name": "Baumwall (Elbphilharmonie)",
+    "linien": [
+     "U3"
+    ],
+    "min": 21
+   },
+   "schule": {
+    "name": "Katharinenschule in der Hafencity",
+    "min": 24,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -168834,7 +168878,7 @@
    "url": "https://www.immowelt.de/expose/6c028fa7-9a14-4d7f-9ced-f191a77bc16a"
   }
  },
- "aktualisiert": "2027-01-01T11:12+00:00",
+ "aktualisiert": "2027-01-01T11:41+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -178539,9 +178583,9 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 328,
-     "qm": 15.91,
-     "neu": 2,
+     "aktiv": 329,
+     "qm": 15.92,
+     "neu": 3,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -187715,9 +187759,14 @@
    "2027-01-01",
    1,
    2
+  ],
+  "c32595a8ca2c9a73": [
+   "2027-01-01",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T11:12+00:00",
+ "letzte_mail": "2027-01-01T11:41+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
