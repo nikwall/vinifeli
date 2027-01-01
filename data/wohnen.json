@@ -162972,6 +162972,99 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:e93472df-c95b-4ebf-895b-fbfb436e59de": {
+   "id": "immowelt:e93472df-c95b-4ebf-895b-fbfb436e59de",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/e93472df-c95b-4ebf-895b-fbfb436e59de",
+   "typ": "kauf",
+   "art": null,
+   "preis": 980000.0,
+   "flaeche": 101.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22765",
+   "stadtteil_text": "Ottensen",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.55555,
+   "lon": 9.93497,
+   "lage": "plz",
+   "stadtteil": "Ottensen",
+   "bahn": {
+    "name": "Altona",
+    "linien": [
+     "S1",
+     "S2",
+     "S3",
+     "S5",
+     "S7"
+    ],
+    "min": 6
+   },
+   "schule": {
+    "name": "Bugenhagen-Schule Ottensen, Evangelische Grundschule an der Osterkirche",
+    "min": 3,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immowelt:d11fb3c3-edad-4a04-ab6c-5f6f9aea6dfe": {
+   "id": "immowelt:d11fb3c3-edad-4a04-ab6c-5f6f9aea6dfe",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/d11fb3c3-edad-4a04-ab6c-5f6f9aea6dfe",
+   "typ": "kauf",
+   "art": null,
+   "preis": 535000.0,
+   "flaeche": 104.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22177",
+   "stadtteil_text": "Bramfeld",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.60605,
+   "lon": 10.06755,
+   "lage": "plz",
+   "stadtteil": "Bramfeld",
+   "bahn": {
+    "name": "Wandsbek-Gartenstadt",
+    "linien": [
+     "U1",
+     "U3"
+    ],
+    "min": 26
+   },
+   "schule": {
+    "name": "Schule Fabriciusstraße",
+    "min": 2,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -169339,7 +169432,7 @@
    "url": "https://www.immowelt.de/expose/6c028fa7-9a14-4d7f-9ced-f191a77bc16a"
   }
  },
- "aktualisiert": "2027-01-01T14:12+00:00",
+ "aktualisiert": "2027-01-01T14:43+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -179052,9 +179145,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1562,
-     "qm": 5137.01,
-     "neu": 10,
+     "aktiv": 1564,
+     "qm": 5140.69,
+     "neu": 12,
      "weg": 0,
      "runter": 2,
      "hoch": 0
@@ -188290,9 +188383,19 @@
    "2027-01-01",
    2,
    2
+  ],
+  "5ea9f25a2e9aa114": [
+   "2027-01-01",
+   2,
+   2
+  ],
+  "5e9e6317dec6fd91": [
+   "2027-01-01",
+   0,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T14:12+00:00",
+ "letzte_mail": "2027-01-01T14:43+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
