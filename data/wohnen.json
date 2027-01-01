@@ -163243,6 +163243,142 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400810298": {
+   "id": "immoscout24:400810298",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400810298",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 440000.0,
+   "flaeche": 126.0,
+   "zimmer": 4.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": null,
+   "stadtteil_text": "Häcklingen",
+   "strasse": "Dorfsfeld 4",
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.21103,
+   "lon": 10.39427,
+   "lage": "adresse",
+   "stadtteil": "Häcklingen",
+   "bahn": {
+    "name": "Am Wischfeld",
+    "linien": [
+     "5071",
+     "5072",
+     "5073",
+     "5203"
+    ],
+    "min": 6,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "Grundschule Häcklingen",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:4cc6447d-1fa9-484d-8715-b8e3663a37f7": {
+   "id": "immowelt:4cc6447d-1fa9-484d-8715-b8e3663a37f7",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/4cc6447d-1fa9-484d-8715-b8e3663a37f7",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 850000.0,
+   "flaeche": 115.3,
+   "zimmer": 5.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22397",
+   "stadtteil_text": "Duvenstedt",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.70391,
+   "lon": 10.12512,
+   "lage": "plz",
+   "stadtteil": "Duvenstedt",
+   "bahn": {
+    "name": "Ohlstedt",
+    "linien": [
+     "U1"
+    ],
+    "min": 21
+   },
+   "schule": {
+    "name": "Schule am Walde",
+    "min": 17,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:c9dee0ab-d937-417e-a0d5-972c5183bece": {
+   "id": "immowelt:c9dee0ab-d937-417e-a0d5-972c5183bece",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/c9dee0ab-d937-417e-a0d5-972c5183bece",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 899000.0,
+   "flaeche": 112.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22397",
+   "stadtteil_text": "Lemsahl-Mellingstedt",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.70391,
+   "lon": 10.12512,
+   "lage": "plz",
+   "stadtteil": "Lemsahl-Mellingstedt",
+   "bahn": {
+    "name": "Ohlstedt",
+    "linien": [
+     "U1"
+    ],
+    "min": 21
+   },
+   "schule": {
+    "name": "Schule am Walde",
+    "min": 17,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -166206,6 +166342,10 @@
   "22133 Hamburg": [
    53.5501721,
    10.0013165
+  ],
+  "Dorfsfeld 4,  Lüneburg": [
+   53.2110328,
+   10.3942659
   ]
  },
  "verworfen": {
@@ -169610,7 +169750,7 @@
    "url": "https://www.immowelt.de/expose/6c028fa7-9a14-4d7f-9ced-f191a77bc16a"
   }
  },
- "aktualisiert": "2027-01-01T15:43+00:00",
+ "aktualisiert": "2027-01-01T16:13+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -179323,9 +179463,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1566,
-     "qm": 5140.69,
-     "neu": 14,
+     "aktiv": 1568,
+     "qm": 5144.23,
+     "neu": 16,
      "weg": 0,
      "runter": 2,
      "hoch": 0
@@ -179413,9 +179553,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 27,
-     "qm": 4900.0,
-     "neu": 0,
+     "aktiv": 28,
+     "qm": 4701.88,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -179431,9 +179571,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 101,
-     "qm": 3760.29,
-     "neu": 1,
+     "aktiv": 102,
+     "qm": 3734.31,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -188596,9 +188736,19 @@
    "2027-01-01",
    1,
    2
+  ],
+  "02398082c33c6297": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "79c6969b2900a345": [
+   "2027-01-01",
+   2,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T15:43+00:00",
+ "letzte_mail": "2027-01-01T16:13+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
