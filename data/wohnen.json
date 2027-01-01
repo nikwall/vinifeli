@@ -162832,6 +162832,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400769160": {
+   "id": "immoscout24:400769160",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400769160",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1200.0,
+   "flaeche": 105.0,
+   "zimmer": 4.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Eidelstedt",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.605,
+   "lon": 9.91611,
+   "lage": "stadtteil",
+   "stadtteil": "Eidelstedt",
+   "bahn": {
+    "name": "Eidelstedt Zentrum",
+    "linien": [
+     "A1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Schule Wegenkamp",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -169199,7 +169243,7 @@
    "url": "https://www.immowelt.de/expose/6c028fa7-9a14-4d7f-9ced-f191a77bc16a"
   }
  },
- "aktualisiert": "2027-01-01T13:12+00:00",
+ "aktualisiert": "2027-01-01T13:34+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -178904,9 +178948,9 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 332,
-     "qm": 15.91,
-     "neu": 5,
+     "aktiv": 333,
+     "qm": 15.89,
+     "neu": 6,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -188135,9 +188179,14 @@
    "2027-01-01",
    0,
    2
+  ],
+  "0ca074fc0618b7b2": [
+   "2027-01-01",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T13:12+00:00",
+ "letzte_mail": "2027-01-01T13:34+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
