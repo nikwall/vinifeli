@@ -163940,6 +163940,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:161159015": {
+   "id": "immoscout24:161159015",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/161159015",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1850.0,
+   "flaeche": 112.6,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Niendorf",
+   "strasse": "Berenberg-Gossler-Weg 11",
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.61879,
+   "lon": 9.94266,
+   "lage": "adresse",
+   "stadtteil": "Niendorf",
+   "bahn": {
+    "name": "Niendorf Markt",
+    "linien": [
+     "U2"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Grundschule Bindfeldweg",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -166911,6 +166955,10 @@
   "Repsoldstraße 50,  Hamburg": [
    53.5487144,
    10.013072
+  ],
+  "Berenberg-Gossler-Weg 11,  Hamburg": [
+   53.6187931,
+   9.9426592
   ]
  },
  "verworfen": {
@@ -170325,7 +170373,7 @@
    "url": "https://www.immowelt.de/expose/83380a88-3f2a-411b-9ef1-ad4b9d47cae5"
   }
  },
- "aktualisiert": "2027-01-01T18:14+00:00",
+ "aktualisiert": "2027-01-01T20:15+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -180030,9 +180078,9 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 337,
-     "qm": 15.89,
-     "neu": 10,
+     "aktiv": 338,
+     "qm": 15.91,
+     "neu": 11,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -189411,9 +189459,14 @@
    "2027-01-01",
    1,
    2
+  ],
+  "4a7e8bf525607a6c": [
+   "2027-01-01",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T18:14+00:00",
+ "letzte_mail": "2027-01-01T20:15+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
