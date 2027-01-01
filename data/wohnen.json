@@ -43500,7 +43500,9 @@
     "min": 17,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immowelt:2c516dca-e73f-40f1-be35-9f55714b5e6c": {
    "id": "immowelt:2c516dca-e73f-40f1-be35-9f55714b5e6c",
@@ -43635,7 +43637,9 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immowelt:14457528-7ebc-4be1-8fd2-5669201b65a5": {
    "id": "immowelt:14457528-7ebc-4be1-8fd2-5669201b65a5",
@@ -43680,7 +43684,9 @@
     "min": 15,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immowelt:75c9a29b-bb04-4b91-8839-ecade67e7353": {
    "id": "immowelt:75c9a29b-bb04-4b91-8839-ecade67e7353",
@@ -43726,7 +43732,9 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immowelt:f5cabced-d216-4b90-a011-b8d33c4697a2": {
    "id": "immowelt:f5cabced-d216-4b90-a011-b8d33c4697a2",
@@ -43818,7 +43826,9 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immoscout24:172675890": {
    "id": "immoscout24:172675890",
@@ -43910,7 +43920,9 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immoscout24:172676448": {
    "id": "immoscout24:172676448",
@@ -43955,7 +43967,9 @@
     "min": 11,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immowelt:20918698-7fc8-4bf6-847d-1ad982f60722": {
    "id": "immowelt:20918698-7fc8-4bf6-847d-1ad982f60722",
@@ -44047,7 +44061,9 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immowelt:0a41e748-41fb-4576-9242-21369767cce4": {
    "id": "immowelt:0a41e748-41fb-4576-9242-21369767cce4",
@@ -44092,7 +44108,9 @@
     "min": 23,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immoscout24:172681873": {
    "id": "immoscout24:172681873",
@@ -44183,7 +44201,9 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immowelt:45d38278-3158-4263-b620-ebec94b0a320": {
    "id": "immowelt:45d38278-3158-4263-b620-ebec94b0a320",
@@ -44227,7 +44247,9 @@
     "min": 1,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immowelt:d3253f56-d09c-4464-a46e-7c4ac1d63079": {
    "id": "immowelt:d3253f56-d09c-4464-a46e-7c4ac1d63079",
@@ -44272,7 +44294,9 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immowelt:9f5961a3-e371-4cdc-a0ee-a7016fa14ba1": {
    "id": "immowelt:9f5961a3-e371-4cdc-a0ee-a7016fa14ba1",
@@ -44318,7 +44342,9 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immoscout24:172684383": {
    "id": "immoscout24:172684383",
@@ -44549,7 +44575,9 @@
     "min": 15,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immowelt:a32e5eff-5079-4194-ae4e-fa43d894d764": {
    "id": "immowelt:a32e5eff-5079-4194-ae4e-fa43d894d764",
@@ -44593,7 +44621,9 @@
     "min": 15,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immowelt:badb7d1e-4e5e-4629-8671-aa24da1d4ceb": {
    "id": "immowelt:badb7d1e-4e5e-4629-8671-aa24da1d4ceb",
@@ -44637,7 +44667,9 @@
     "min": 14,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immowelt:d5d5b149-a095-4e98-a87e-a01ad1e132b8": {
    "id": "immowelt:d5d5b149-a095-4e98-a87e-a01ad1e132b8",
@@ -44681,7 +44713,9 @@
     "min": 17,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immowelt:68540e3d-fecb-4b59-a1d1-df348f289992": {
    "id": "immowelt:68540e3d-fecb-4b59-a1d1-df348f289992",
@@ -44772,7 +44806,9 @@
     "traeger": "staatlich"
    },
    "laerm": 0,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immowelt:3f79653c-5cf5-462c-8042-93f185466282": {
    "id": "immowelt:3f79653c-5cf5-462c-8042-93f185466282",
@@ -44816,7 +44852,9 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immoscout24:172688618": {
    "id": "immoscout24:172688618",
@@ -44860,7 +44898,9 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immoscout24:172694555": {
    "id": "immoscout24:172694555",
@@ -44982,7 +45022,9 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immoscout24:147531806": {
    "id": "immoscout24:147531806",
@@ -45123,7 +45165,9 @@
     "min": 13,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immoscout24:172696553": {
    "id": "immoscout24:172696553",
@@ -45167,7 +45211,9 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immoscout24:172696335": {
    "id": "immoscout24:172696335",
@@ -45211,7 +45257,9 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immoscout24:172699411": {
    "id": "immoscout24:172699411",
@@ -116548,7 +116596,9 @@
     "traeger": "staatlich"
    },
    "laerm": 65,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immowelt:a8c6fe9e-53cd-431c-846c-8a49c1d8722a": {
    "id": "immowelt:a8c6fe9e-53cd-431c-846c-8a49c1d8722a",
@@ -116636,7 +116686,9 @@
     "min": 10,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immoscout24:173448845": {
    "id": "immoscout24:173448845",
@@ -116922,7 +116974,9 @@
     "traeger": "staatlich"
    },
    "laerm": 65,
-   "aktiv": true
+   "aktiv": false,
+   "weg_am": "2027-01-01",
+   "weg_durch": "frist"
   },
   "immoscout24:173452534": {
    "id": "immoscout24:173452534",
@@ -162017,6 +162071,94 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400745821": {
+   "id": "immoscout24:400745821",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400745821",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1605.0,
+   "flaeche": 128.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Altstadt",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 49.79277,
+   "lon": 9.93144,
+   "lage": "stadtteil",
+   "stadtteil": "Altstadt",
+   "bahn": {
+    "name": "Dom",
+    "linien": [
+     "Straba"
+    ],
+    "min": 3
+   },
+   "schule": {
+    "name": "Grundschule Stadtmitte",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400782282": {
+   "id": "immoscout24:400782282",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400782282",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1181.0,
+   "flaeche": 86.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Barmbek-Nord",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.59889,
+   "lon": 10.0481,
+   "lage": "stadtteil",
+   "stadtteil": "Barmbek-Nord",
+   "bahn": {
+    "name": "Habichtstraße",
+    "linien": [
+     "U3"
+    ],
+    "min": 11
+   },
+   "schule": {
+    "name": "Schule Heinrich-Helbing-Straße",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -168364,7 +168506,7 @@
    "url": "https://www.immobilienscout24.de/expose/400778224"
   }
  },
- "aktualisiert": "2026-12-31T20:06+00:00",
+ "aktualisiert": "2027-01-01T01:37+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -178011,114 +178153,191 @@
      "hoch": 0
     }
    }
+  },
+  "2027-01-01": {
+   "scheideweg": {
+    "miete": {
+     "aktiv": 3,
+     "qm": 17.5,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 26,
+     "qm": 8576.02,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "eimsbuettel": {
+    "miete": {
+     "aktiv": 21,
+     "qm": 16.63,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 76,
+     "qm": 7408.96,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "alster": {
+    "miete": {
+     "aktiv": 19,
+     "qm": 17.69,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 54,
+     "qm": 8718.38,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "hamburg": {
+    "miete": {
+     "aktiv": 327,
+     "qm": 15.92,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 1552,
+     "qm": 5140.69,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_kern": {
+    "miete": {
+     "aktiv": 28,
+     "qm": 13.83,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 50,
+     "qm": 4386.25,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_familie": {
+    "miete": {
+     "aktiv": 23,
+     "qm": 12.97,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 77,
+     "qm": 3695.94,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "w_alle": {
+    "miete": {
+     "aktiv": 52,
+     "qm": 13.56,
+     "neu": 1,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 136,
+     "qm": 3688.12,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_kern": {
+    "miete": {
+     "aktiv": 3,
+     "qm": 9.17,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 22,
+     "qm": 4769.41,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_gruen": {
+    "miete": {
+     "aktiv": 6,
+     "qm": 14.36,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 27,
+     "qm": 4900.0,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   },
+   "l_alle": {
+    "miete": {
+     "aktiv": 15,
+     "qm": 12.29,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    },
+    "kauf": {
+     "aktiv": 100,
+     "qm": 3734.31,
+     "neu": 0,
+     "weg": 0,
+     "runter": 0,
+     "hoch": 0
+    }
+   }
   }
  },
  "mails": {
-  "e23477784fd259b8": [
-   "2026-12-01",
-   5,
-   2
-  ],
-  "908bf1356965e86c": [
-   "2026-12-01",
-   1,
-   2
-  ],
-  "2870f7b9855657b7": [
-   "2026-12-01",
-   2,
-   2
-  ],
-  "ef26aaa24983eb1c": [
-   "2026-12-01",
-   0,
-   2
-  ],
-  "871f036852cbc204": [
-   "2026-12-01",
-   1,
-   2
-  ],
-  "1580a204f5b91090": [
-   "2026-12-01",
-   0,
-   2
-  ],
-  "3afb4f3a7fcfb92f": [
-   "2026-12-01",
-   1,
-   2
-  ],
-  "ead5ca10b1dce5b5": [
-   "2026-12-01",
-   2,
-   2
-  ],
-  "8f8de0c08cd54336": [
-   "2026-12-01",
-   1,
-   2
-  ],
-  "ec4067693532e17b": [
-   "2026-12-01",
-   1,
-   2
-  ],
-  "b15caece951ed7ba": [
-   "2026-12-01",
-   1,
-   2
-  ],
-  "36300502e5681b90": [
-   "2026-12-01",
-   1,
-   2
-  ],
-  "fcaffe98c166be28": [
-   "2026-12-01",
-   1,
-   2
-  ],
-  "1cc3ccfa0003dfdd": [
-   "2026-12-01",
-   1,
-   2
-  ],
-  "1f3af9cf03fb28d7": [
-   "2026-12-01",
-   2,
-   2
-  ],
-  "75baed1be519d200": [
-   "2026-12-01",
-   1,
-   2
-  ],
-  "b3755f2a98d25600": [
-   "2026-12-01",
-   1,
-   2
-  ],
-  "1087d0ef479963bf": [
-   "2026-12-01",
-   1,
-   2
-  ],
-  "6ae403efab5d37f2": [
-   "2026-12-01",
-   2,
-   2
-  ],
-  "077026aba66e27a3": [
-   "2026-12-01",
-   0,
-   2
-  ],
-  "2c144ef4b7dcb34d": [
-   "2026-12-01",
-   1,
-   2
-  ],
   "fedced84d7aefaf0": [
    "2026-12-02",
    1,
@@ -187048,9 +187267,19 @@
    "2026-12-31",
    1,
    2
+  ],
+  "45e0afbd6cec1888": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "138ba2a1efba365e": [
+   "2027-01-01",
+   1,
+   2
   ]
  },
- "letzte_mail": "2026-12-31T20:05+00:00",
+ "letzte_mail": "2027-01-01T01:37+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
