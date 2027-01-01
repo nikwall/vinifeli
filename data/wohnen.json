@@ -85919,7 +85919,7 @@
    "stadtteil_text": "Wilstorf",
    "strasse": null,
    "erstmals": "2026-11-29",
-   "zuletzt": "2026-11-29",
+   "zuletzt": "2027-01-01",
    "lat": 53.44587,
    "lon": 9.98528,
    "lage": "stadtteil",
@@ -163065,6 +163065,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:d12d77f3-0c14-4cd1-9305-cc589389be5a": {
+   "id": "immowelt:d12d77f3-0c14-4cd1-9305-cc589389be5a",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/d12d77f3-0c14-4cd1-9305-cc589389be5a",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 529000.0,
+   "flaeche": 119.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22391",
+   "stadtteil_text": "Wellingsbüttel",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.64131,
+   "lon": 10.08033,
+   "lage": "plz",
+   "stadtteil": "Wellingsbüttel",
+   "bahn": {
+    "name": "Wellingsbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 3
+   },
+   "schule": {
+    "name": "Schule Strenge",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -169432,7 +169476,7 @@
    "url": "https://www.immowelt.de/expose/6c028fa7-9a14-4d7f-9ced-f191a77bc16a"
   }
  },
- "aktualisiert": "2027-01-01T14:43+00:00",
+ "aktualisiert": "2027-01-01T15:13+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -179145,9 +179189,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1564,
-     "qm": 5140.69,
-     "neu": 12,
+     "aktiv": 1565,
+     "qm": 5137.14,
+     "neu": 13,
      "weg": 0,
      "runter": 2,
      "hoch": 0
@@ -188393,9 +188437,19 @@
    "2027-01-01",
    0,
    2
+  ],
+  "81a067b4e3ca8203": [
+   "2027-01-01",
+   0,
+   2
+  ],
+  "60f341f50f61311a": [
+   "2027-01-01",
+   2,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T14:43+00:00",
+ "letzte_mail": "2027-01-01T15:13+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
