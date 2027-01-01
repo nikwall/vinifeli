@@ -163984,6 +163984,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400818747": {
+   "id": "immoscout24:400818747",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400818747",
+   "typ": "kauf",
+   "art": "Dachgeschoss",
+   "preis": 900000.0,
+   "flaeche": 114.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Eppendorf",
+   "strasse": "Winzeldorfer Weg 9",
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.59654,
+   "lon": 9.97973,
+   "lage": "adresse",
+   "stadtteil": "Eppendorf",
+   "bahn": {
+    "name": "Lattenkamp (Sporthalle)",
+    "linien": [
+     "U1"
+    ],
+    "min": 17
+   },
+   "schule": {
+    "name": "Marie-Beschütz-Schule",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -166959,6 +167003,10 @@
   "Berenberg-Gossler-Weg 11,  Hamburg": [
    53.6187931,
    9.9426592
+  ],
+  "Winzeldorfer Weg 9,  Hamburg": [
+   53.5965385,
+   9.9797251
   ]
  },
  "verworfen": {
@@ -170373,7 +170421,7 @@
    "url": "https://www.immowelt.de/expose/83380a88-3f2a-411b-9ef1-ad4b9d47cae5"
   }
  },
- "aktualisiert": "2027-01-01T20:15+00:00",
+ "aktualisiert": "2027-01-01T20:46+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -180050,9 +180098,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 76,
-     "qm": 7408.96,
-     "neu": 0,
+     "aktiv": 77,
+     "qm": 7473.09,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180068,9 +180116,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 54,
-     "qm": 8718.38,
-     "neu": 0,
+     "aktiv": 55,
+     "qm": 8625.0,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180086,9 +180134,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1574,
-     "qm": 5149.88,
-     "neu": 22,
+     "aktiv": 1575,
+     "qm": 5154.49,
+     "neu": 23,
      "weg": 0,
      "runter": 2,
      "hoch": 0
@@ -189464,9 +189512,14 @@
    "2027-01-01",
    1,
    2
+  ],
+  "523c379d26e40ae6": [
+   "2027-01-01",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T20:15+00:00",
+ "letzte_mail": "2027-01-01T20:45+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
