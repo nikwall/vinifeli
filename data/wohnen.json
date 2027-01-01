@@ -109133,7 +109133,7 @@
    "stadtteil_text": "Hamm",
    "strasse": null,
    "erstmals": "2026-12-07",
-   "zuletzt": "2026-12-07",
+   "zuletzt": "2027-01-01",
    "lat": 53.54944,
    "lon": 10.04883,
    "lage": "plz",
@@ -109151,9 +109151,7 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": false,
-   "weg_am": "2026-12-29",
-   "weg_durch": "frist"
+   "aktiv": true
   },
   "immoscout24:104596905": {
    "id": "immoscout24:104596905",
@@ -109226,7 +109224,7 @@
    "stadtteil_text": "Lokstedt",
    "strasse": null,
    "erstmals": "2026-12-07",
-   "zuletzt": "2026-12-07",
+   "zuletzt": "2027-01-01",
    "lat": 53.59667,
    "lon": 9.95855,
    "lage": "plz",
@@ -162790,6 +162788,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:9880754b-643f-4975-a9f8-e9ac29ff7c64": {
+   "id": "immowelt:9880754b-643f-4975-a9f8-e9ac29ff7c64",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/9880754b-643f-4975-a9f8-e9ac29ff7c64",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 825900.0,
+   "flaeche": 155.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22175",
+   "stadtteil_text": "Bramfeld",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.62594,
+   "lon": 10.09903,
+   "lage": "plz",
+   "stadtteil": "Bramfeld",
+   "bahn": {
+    "name": "Wellingsbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 33
+   },
+   "schule": {
+    "name": "Grundschule am Gut",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -169157,7 +169199,7 @@
    "url": "https://www.immowelt.de/expose/6c028fa7-9a14-4d7f-9ced-f191a77bc16a"
   }
  },
- "aktualisiert": "2027-01-01T12:41+00:00",
+ "aktualisiert": "2027-01-01T13:12+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -178862,17 +178904,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 331,
-     "qm": 15.92,
+     "aktiv": 332,
+     "qm": 15.91,
      "neu": 5,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1559,
-     "qm": 5136.89,
-     "neu": 7,
+     "aktiv": 1560,
+     "qm": 5137.01,
+     "neu": 8,
      "weg": 0,
      "runter": 1,
      "hoch": 0
@@ -188078,9 +188120,24 @@
    "2027-01-01",
    1,
    2
+  ],
+  "4f2d4572b6d73287": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "12e3ca995cb731d9": [
+   "2027-01-01",
+   2,
+   2
+  ],
+  "23795873e6b42955": [
+   "2027-01-01",
+   0,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T12:41+00:00",
+ "letzte_mail": "2027-01-01T13:12+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
