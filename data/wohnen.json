@@ -163512,6 +163512,392 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:95c90330-8623-4f6f-bc6c-479b14840a3c": {
+   "id": "immowelt:95c90330-8623-4f6f-bc6c-479b14840a3c",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/95c90330-8623-4f6f-bc6c-479b14840a3c",
+   "typ": "kauf",
+   "art": null,
+   "preis": 998000.0,
+   "flaeche": 230.5,
+   "zimmer": 9.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22391",
+   "stadtteil_text": "Poppenbüttel",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.64131,
+   "lon": 10.08033,
+   "lage": "plz",
+   "stadtteil": "Poppenbüttel",
+   "bahn": {
+    "name": "Wellingsbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 3
+   },
+   "schule": {
+    "name": "Schule Strenge",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:f6de9629-a603-404e-af34-8096cd369cb9": {
+   "id": "immowelt:f6de9629-a603-404e-af34-8096cd369cb9",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/f6de9629-a603-404e-af34-8096cd369cb9",
+   "typ": "kauf",
+   "art": null,
+   "preis": 569000.0,
+   "flaeche": 107.64,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22159",
+   "stadtteil_text": "Farmsen-Berne",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.61374,
+   "lon": 10.11875,
+   "lage": "plz",
+   "stadtteil": "Farmsen-Berne",
+   "bahn": {
+    "name": "Farmsen",
+    "linien": [
+     "U1"
+    ],
+    "min": 12
+   },
+   "schule": {
+    "name": "Erich Kästner Schule",
+    "min": 1,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:2eb359c3-b4f5-446a-ae5d-85d1c3a67902": {
+   "id": "immowelt:2eb359c3-b4f5-446a-ae5d-85d1c3a67902",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/2eb359c3-b4f5-446a-ae5d-85d1c3a67902",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 349000.0,
+   "flaeche": 108.67,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": "21337",
+   "stadtteil_text": "Lüne-Moorfeld",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.26902,
+   "lon": 10.42529,
+   "lage": "stadtteil",
+   "stadtteil": "Lüne-Moorfeld",
+   "bahn": {
+    "name": "Schwarzer Weg",
+    "linien": [
+     "5017",
+     "5027",
+     "5061",
+     "5900"
+    ],
+    "min": 5,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "Grundschule Lüne",
+    "min": 13,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400814020": {
+   "id": "immoscout24:400814020",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400814020",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 669999.0,
+   "flaeche": 104.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": true,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Hammerbrook",
+   "strasse": "Repsoldstraße 50",
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.54871,
+   "lon": 10.01307,
+   "lage": "adresse",
+   "stadtteil": "Hammerbrook",
+   "bahn": {
+    "name": "Hauptbahnhof Süd",
+    "linien": [
+     "U1",
+     "U3"
+    ],
+    "min": 7
+   },
+   "schule": {
+    "name": "Private Grundschule Brecht",
+    "min": 8,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400813568": {
+   "id": "immoscout24:400813568",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400813568",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 897.0,
+   "flaeche": 80.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Harburg (Ortsteil)",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "aktiv": true
+  },
+  "immowelt:89503446-f022-48e9-a9d9-63463a7ccb2c": {
+   "id": "immowelt:89503446-f022-48e9-a9d9-63463a7ccb2c",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/89503446-f022-48e9-a9d9-63463a7ccb2c",
+   "typ": "miete",
+   "art": "Penthouse",
+   "preis": 2049.0,
+   "flaeche": 81.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "20539",
+   "stadtteil_text": "Rothenburgsort",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.5267,
+   "lon": 10.04584,
+   "lage": "plz",
+   "stadtteil": "Rothenburgsort",
+   "bahn": {
+    "name": "Rothenburgsort",
+    "linien": [
+     "S2",
+     "S7"
+    ],
+    "min": 21
+   },
+   "schule": {
+    "name": "Fritz-Köhne-Schule",
+    "min": 18,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:216f83da-7b7d-4d30-a019-99e1737ef1a2": {
+   "id": "immowelt:216f83da-7b7d-4d30-a019-99e1737ef1a2",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/216f83da-7b7d-4d30-a019-99e1737ef1a2",
+   "typ": "kauf",
+   "art": null,
+   "preis": 795000.0,
+   "flaeche": 210.0,
+   "zimmer": 7.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": "97078",
+   "stadtteil_text": "Versbach",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 49.8265,
+   "lon": 9.96167,
+   "lage": "stadtteil",
+   "stadtteil": "Versbach",
+   "bahn": {
+    "name": "Robert Koch Straße / Uniklinikum Bereich B/C",
+    "linien": [
+     "Straba"
+    ],
+    "min": 45
+   },
+   "schule": {
+    "name": "Grundschule Versbach",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:79ade28d-3a19-4ebf-aa2d-1416d9f9bdc5": {
+   "id": "immowelt:79ade28d-3a19-4ebf-aa2d-1416d9f9bdc5",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/79ade28d-3a19-4ebf-aa2d-1416d9f9bdc5",
+   "typ": "kauf",
+   "art": "Stadthaus",
+   "preis": 880000.0,
+   "flaeche": 165.0,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22359",
+   "stadtteil_text": "Volksdorf",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.6531,
+   "lon": 10.16369,
+   "lage": "plz",
+   "stadtteil": "Volksdorf",
+   "bahn": {
+    "name": "Volksdorf",
+    "linien": [
+     "U1"
+    ],
+    "min": 4
+   },
+   "schule": {
+    "name": "Schule Ahrensburger Weg",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:cb1e3549-bebb-436e-8641-82e4fd8d81f3": {
+   "id": "immowelt:cb1e3549-bebb-436e-8641-82e4fd8d81f3",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/cb1e3549-bebb-436e-8641-82e4fd8d81f3",
+   "typ": "kauf",
+   "art": "Maisonette",
+   "preis": 895000.0,
+   "flaeche": 90.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22587",
+   "stadtteil_text": "Blankenese",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.56338,
+   "lon": 9.79905,
+   "lage": "plz",
+   "stadtteil": "Blankenese",
+   "bahn": {
+    "name": "Blankenese",
+    "linien": [
+     "S1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Gorch-Fock-Schule",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -166479,6 +166865,10 @@
   "Dorfsfeld 4,  Lüneburg": [
    53.2110328,
    10.3942659
+  ],
+  "Repsoldstraße 50,  Hamburg": [
+   53.5487144,
+   10.013072
   ]
  },
  "verworfen": {
@@ -169883,7 +170273,7 @@
    "url": "https://www.immowelt.de/expose/6c028fa7-9a14-4d7f-9ced-f191a77bc16a"
   }
  },
- "aktualisiert": "2027-01-01T17:14+00:00",
+ "aktualisiert": "2027-01-01T17:44+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -179588,17 +179978,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 335,
+     "aktiv": 337,
      "qm": 15.89,
-     "neu": 8,
+     "neu": 10,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1569,
-     "qm": 5144.23,
-     "neu": 17,
+     "aktiv": 1574,
+     "qm": 5149.88,
+     "neu": 22,
      "weg": 0,
      "runter": 2,
      "hoch": 0
@@ -179632,9 +180022,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 78,
-     "qm": 3688.12,
-     "neu": 1,
+     "aktiv": 79,
+     "qm": 3695.94,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -179650,9 +180040,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 139,
-     "qm": 3625.61,
-     "neu": 3,
+     "aktiv": 140,
+     "qm": 3652.95,
+     "neu": 4,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -179668,9 +180058,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 22,
-     "qm": 4769.41,
-     "neu": 0,
+     "aktiv": 23,
+     "qm": 4563.83,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -179704,9 +180094,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 102,
-     "qm": 3734.31,
-     "neu": 2,
+     "aktiv": 103,
+     "qm": 3708.33,
+     "neu": 3,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -188909,9 +189299,49 @@
    "2027-01-01",
    0,
    2
+  ],
+  "00d676bdbc862bfe": [
+   "2027-01-01",
+   2,
+   2
+  ],
+  "d9bc7618c08e3765": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "9bdabfcb56d0b2a1": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "6004602f88bfc448": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "9532de1a86475565": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "577feb39dd3ae7dc": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "33a7821896f97fb0": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "fd22dd328c6d0724": [
+   "2027-01-01",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T17:14+00:00",
+ "letzte_mail": "2027-01-01T17:43+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
