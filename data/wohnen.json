@@ -162293,6 +162293,52 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:2da5642f-3315-4ace-94e6-80eecac24259": {
+   "id": "immowelt:2da5642f-3315-4ace-94e6-80eecac24259",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/2da5642f-3315-4ace-94e6-80eecac24259",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 398000.0,
+   "flaeche": 135.5,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "21039",
+   "stadtteil_text": "Altengamme",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.45408,
+   "lon": 10.26715,
+   "lage": "plz",
+   "stadtteil": "Altengamme",
+   "bahn": {
+    "name": "Bergedorf",
+    "linien": [
+     "RE1",
+     "S2",
+     "S7"
+    ],
+    "min": 92
+   },
+   "schule": {
+    "name": "Schule Altengamme-Deich",
+    "min": 46,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -168645,7 +168691,7 @@
    "url": "https://www.immowelt.de/expose/9ad08675-74ae-4631-99d9-5d0e0a43d08c"
   }
  },
- "aktualisiert": "2027-01-01T08:40+00:00",
+ "aktualisiert": "2027-01-01T09:10+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -178358,9 +178404,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1554,
-     "qm": 5137.01,
-     "neu": 2,
+     "aktiv": 1555,
+     "qm": 5136.89,
+     "neu": 3,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -187456,9 +187502,19 @@
    "2027-01-01",
    0,
    2
+  ],
+  "9a1aab8061707403": [
+   "2027-01-01",
+   0,
+   2
+  ],
+  "39b804d240fdafca": [
+   "2027-01-01",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T08:10+00:00",
+ "letzte_mail": "2027-01-01T09:10+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
