@@ -156049,7 +156049,7 @@
    "stadtteil_text": "Schnelsen",
    "strasse": "Rellinger weg 8c",
    "erstmals": "2026-12-29",
-   "zuletzt": "2026-12-29",
+   "zuletzt": "2027-01-01",
    "lat": 53.62499,
    "lon": 9.88945,
    "lage": "adresse",
@@ -162245,6 +162245,51 @@
    "schule": {
     "name": "Stadtteilschule Fischbek-Falkenberg",
     "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400786890": {
+   "id": "immoscout24:400786890",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400786890",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 585000.0,
+   "flaeche": 120.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Lohbrügge",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.50769,
+   "lon": 10.17542,
+   "lage": "stadtteil",
+   "stadtteil": "Lohbrügge",
+   "bahn": {
+    "name": "Allermöhe",
+    "linien": [
+     "S2",
+     "S7"
+    ],
+    "min": 36
+   },
+   "schule": {
+    "name": "Grundschule Heidhorst",
+    "min": 17,
     "traeger": "staatlich"
    },
    "aktiv": true
@@ -168600,7 +168645,7 @@
    "url": "https://www.immowelt.de/expose/9ad08675-74ae-4631-99d9-5d0e0a43d08c"
   }
  },
- "aktualisiert": "2027-01-01T07:40+00:00",
+ "aktualisiert": "2027-01-01T08:10+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -178313,9 +178358,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1553,
-     "qm": 5137.14,
-     "neu": 1,
+     "aktiv": 1554,
+     "qm": 5137.01,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -187401,9 +187446,14 @@
    "2027-01-01",
    1,
    2
+  ],
+  "e5cb5e4565745aee": [
+   "2027-01-01",
+   2,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T07:40+00:00",
+ "letzte_mail": "2027-01-01T08:10+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
