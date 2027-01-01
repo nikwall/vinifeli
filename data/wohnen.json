@@ -163467,6 +163467,51 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:ecd358b2-9558-4e58-ab6b-6be014007508": {
+   "id": "immowelt:ecd358b2-9558-4e58-ab6b-6be014007508",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/ecd358b2-9558-4e58-ab6b-6be014007508",
+   "typ": "kauf",
+   "art": null,
+   "preis": 559000.0,
+   "flaeche": 95.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22307",
+   "stadtteil_text": "Barmbek-Nord",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.59859,
+   "lon": 10.04422,
+   "lage": "plz",
+   "stadtteil": "Barmbek-Nord",
+   "bahn": {
+    "name": "Alte Wöhr (Stadtpark)",
+    "linien": [
+     "S1",
+     "S5"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Schule Genslerstraße",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -169838,7 +169883,7 @@
    "url": "https://www.immowelt.de/expose/6c028fa7-9a14-4d7f-9ced-f191a77bc16a"
   }
  },
- "aktualisiert": "2027-01-01T16:43+00:00",
+ "aktualisiert": "2027-01-01T17:14+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -179551,9 +179596,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1568,
+     "aktiv": 1569,
      "qm": 5144.23,
-     "neu": 16,
+     "neu": 17,
      "weg": 0,
      "runter": 2,
      "hoch": 0
@@ -188849,9 +188894,24 @@
    "2027-01-01",
    0,
    2
+  ],
+  "d4be2448ab9cf2d7": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "877759be58ad8bf1": [
+   "2027-01-01",
+   0,
+   2
+  ],
+  "ce227065fa4c9a08": [
+   "2027-01-01",
+   0,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T16:43+00:00",
+ "letzte_mail": "2027-01-01T17:14+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
