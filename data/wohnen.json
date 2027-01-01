@@ -162159,6 +162159,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:6ca1f982-1d66-4c3f-acfb-de7c3a2e48f5": {
+   "id": "immowelt:6ca1f982-1d66-4c3f-acfb-de7c3a2e48f5",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/6ca1f982-1d66-4c3f-acfb-de7c3a2e48f5",
+   "typ": "kauf",
+   "art": null,
+   "preis": 990000.0,
+   "flaeche": 222.0,
+   "zimmer": 7.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22395",
+   "stadtteil_text": "Poppenbüttel",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.67008,
+   "lon": 10.11915,
+   "lage": "plz",
+   "stadtteil": "Poppenbüttel",
+   "bahn": {
+    "name": "Hoisbüttel",
+    "linien": [
+     "U1"
+    ],
+    "min": 34
+   },
+   "schule": {
+    "name": "Schule Bergstedt",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -168506,7 +168550,7 @@
    "url": "https://www.immobilienscout24.de/expose/400778224"
   }
  },
- "aktualisiert": "2027-01-01T05:09+00:00",
+ "aktualisiert": "2027-01-01T05:39+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -178219,9 +178263,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1552,
-     "qm": 5140.69,
-     "neu": 0,
+     "aktiv": 1553,
+     "qm": 5137.14,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -187282,9 +187326,14 @@
    "2027-01-01",
    1,
    2
+  ],
+  "ce7c6db8fc4b7106": [
+   "2027-01-01",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T05:09+00:00",
+ "letzte_mail": "2027-01-01T05:39+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
