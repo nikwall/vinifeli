@@ -163109,6 +163109,140 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:73141145": {
+   "id": "immoscout24:73141145",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/73141145",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 880.0,
+   "flaeche": 80.16,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": true,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Neugraben-Fischbek",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.47396,
+   "lon": 9.84265,
+   "lage": "stadtteil",
+   "stadtteil": "Neugraben-Fischbek",
+   "bahn": {
+    "name": "Neugraben",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Grundschule Alte Weiden",
+    "min": 4,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:d95d0bd2-5344-4c09-8811-dfee7f00dd1a": {
+   "id": "immowelt:d95d0bd2-5344-4c09-8811-dfee7f00dd1a",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/d95d0bd2-5344-4c09-8811-dfee7f00dd1a",
+   "typ": "miete",
+   "art": null,
+   "preis": 1699.0,
+   "flaeche": 83.4,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "20539",
+   "stadtteil_text": "Rothenburgsort",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.5267,
+   "lon": 10.04584,
+   "lage": "plz",
+   "stadtteil": "Rothenburgsort",
+   "bahn": {
+    "name": "Rothenburgsort",
+    "linien": [
+     "S2",
+     "S7"
+    ],
+    "min": 21
+   },
+   "schule": {
+    "name": "Fritz-Köhne-Schule",
+    "min": 18,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:df396d15-0b75-40c2-b634-9c7349f79857": {
+   "id": "immowelt:df396d15-0b75-40c2-b634-9c7349f79857",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/df396d15-0b75-40c2-b634-9c7349f79857",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 739000.0,
+   "flaeche": 140.0,
+   "zimmer": 5.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22457",
+   "stadtteil_text": "Schnelsen",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.6418,
+   "lon": 9.91784,
+   "lage": "plz",
+   "stadtteil": "Schnelsen",
+   "bahn": {
+    "name": "Burgwedel",
+    "linien": [
+     "A1"
+    ],
+    "min": 14
+   },
+   "schule": {
+    "name": "Schule Anna-Susanna-Stieg",
+    "min": 2,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -169476,7 +169610,7 @@
    "url": "https://www.immowelt.de/expose/6c028fa7-9a14-4d7f-9ced-f191a77bc16a"
   }
  },
- "aktualisiert": "2027-01-01T15:13+00:00",
+ "aktualisiert": "2027-01-01T15:43+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -179181,17 +179315,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 333,
+     "aktiv": 335,
      "qm": 15.89,
-     "neu": 6,
+     "neu": 8,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1565,
-     "qm": 5137.14,
-     "neu": 13,
+     "aktiv": 1566,
+     "qm": 5140.69,
+     "neu": 14,
      "weg": 0,
      "runter": 2,
      "hoch": 0
@@ -188447,9 +188581,24 @@
    "2027-01-01",
    2,
    2
+  ],
+  "13f724e907b3c58f": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "5318f31620d48380": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "7aa6be3844f39ead": [
+   "2027-01-01",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T15:13+00:00",
+ "letzte_mail": "2027-01-01T15:43+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
