@@ -108492,7 +108492,7 @@
    "stadtteil_text": "Rahlstedt",
    "strasse": null,
    "erstmals": "2026-12-07",
-   "zuletzt": "2026-12-07",
+   "zuletzt": "2027-01-01",
    "lat": 53.59018,
    "lon": 10.16636,
    "lage": "plz",
@@ -108536,7 +108536,7 @@
    "stadtteil_text": "Sasel",
    "strasse": null,
    "erstmals": "2026-12-07",
-   "zuletzt": "2026-12-07",
+   "zuletzt": "2027-01-01",
    "lat": 53.64719,
    "lon": 10.11819,
    "lage": "plz",
@@ -162427,6 +162427,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:d6b2c90a-9c61-4070-b11d-7454988934b4": {
+   "id": "immowelt:d6b2c90a-9c61-4070-b11d-7454988934b4",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/d6b2c90a-9c61-4070-b11d-7454988934b4",
+   "typ": "kauf",
+   "art": null,
+   "preis": 599000.0,
+   "flaeche": 182.0,
+   "zimmer": 10.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": "97074",
+   "stadtteil_text": "Frauenland",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 49.78264,
+   "lon": 9.97179,
+   "lage": "stadtteil",
+   "stadtteil": "Frauenland",
+   "bahn": {
+    "name": "Würzburg Süd",
+    "linien": [
+     "Bahn"
+    ],
+    "min": 34
+   },
+   "schule": {
+    "name": "Goethe-Kepler-Grundschule",
+    "min": 24,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -168790,7 +168834,7 @@
    "url": "https://www.immowelt.de/expose/6c028fa7-9a14-4d7f-9ced-f191a77bc16a"
   }
  },
- "aktualisiert": "2027-01-01T10:41+00:00",
+ "aktualisiert": "2027-01-01T11:12+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -178521,9 +178565,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 50,
-     "qm": 4386.25,
-     "neu": 0,
+     "aktiv": 51,
+     "qm": 4308.82,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -178539,9 +178583,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 77,
-     "qm": 3695.94,
-     "neu": 0,
+     "aktiv": 78,
+     "qm": 3688.12,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -178557,9 +178601,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 136,
-     "qm": 3688.12,
-     "neu": 0,
+     "aktiv": 137,
+     "qm": 3680.3,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -187656,9 +187700,24 @@
    "2027-01-01",
    1,
    2
+  ],
+  "c1c1f84d6c2d4616": [
+   "2027-01-01",
+   2,
+   2
+  ],
+  "73be3d9e1df1dffc": [
+   "2027-01-01",
+   0,
+   2
+  ],
+  "396924b234477497": [
+   "2027-01-01",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T10:41+00:00",
+ "letzte_mail": "2027-01-01T11:12+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
