@@ -32232,7 +32232,7 @@
    "stadtteil_text": "Häcklingen",
    "strasse": null,
    "erstmals": "2026-11-12",
-   "zuletzt": "2026-11-12",
+   "zuletzt": "2027-01-01",
    "lat": 53.2089,
    "lon": 10.39571,
    "lage": "stadtteil",
@@ -32253,9 +32253,7 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": false,
-   "weg_am": "2026-12-28",
-   "weg_durch": "frist"
+   "aktiv": true
   },
   "immowelt:bc570319-c23c-4372-a05e-eb2aa3087a25": {
    "id": "immowelt:bc570319-c23c-4372-a05e-eb2aa3087a25",
@@ -163898,6 +163896,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:ff1869d3-1601-4aea-b87c-95e264c8921b": {
+   "id": "immowelt:ff1869d3-1601-4aea-b87c-95e264c8921b",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/ff1869d3-1601-4aea-b87c-95e264c8921b",
+   "typ": "kauf",
+   "art": null,
+   "preis": 569000.0,
+   "flaeche": 169.18,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": "97070",
+   "stadtteil_text": "Altstadt",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 49.79277,
+   "lon": 9.93144,
+   "lage": "stadtteil",
+   "stadtteil": "Altstadt",
+   "bahn": {
+    "name": "Dom",
+    "linien": [
+     "Straba"
+    ],
+    "min": 3
+   },
+   "schule": {
+    "name": "Grundschule Stadtmitte",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -170271,9 +170313,19 @@
    "grund": "Katalog-Neubau",
    "tag": "2027-01-01",
    "url": "https://www.immowelt.de/expose/6c028fa7-9a14-4d7f-9ced-f191a77bc16a"
+  },
+  "immowelt:47dcf6dc-96fd-46b2-a3bd-a7ffc2b466da": {
+   "grund": "Tauschwohnung",
+   "tag": "2027-01-01",
+   "url": "https://www.immowelt.de/expose/47dcf6dc-96fd-46b2-a3bd-a7ffc2b466da"
+  },
+  "immowelt:83380a88-3f2a-411b-9ef1-ad4b9d47cae5": {
+   "grund": "nur Warmmiete genannt",
+   "tag": "2027-01-01",
+   "url": "https://www.immowelt.de/expose/83380a88-3f2a-411b-9ef1-ad4b9d47cae5"
   }
  },
- "aktualisiert": "2027-01-01T17:44+00:00",
+ "aktualisiert": "2027-01-01T18:14+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -180004,9 +180056,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 51,
+     "aktiv": 52,
      "qm": 4308.82,
-     "neu": 1,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180040,9 +180092,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 140,
-     "qm": 3652.95,
-     "neu": 4,
+     "aktiv": 141,
+     "qm": 3625.61,
+     "neu": 5,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180076,8 +180128,8 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 28,
-     "qm": 4701.88,
+     "aktiv": 29,
+     "qm": 4503.76,
      "neu": 1,
      "weg": 0,
      "runter": 0,
@@ -180094,8 +180146,8 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 103,
-     "qm": 3708.33,
+     "aktiv": 104,
+     "qm": 3734.31,
      "neu": 3,
      "weg": 0,
      "runter": 0,
@@ -189339,9 +189391,29 @@
    "2027-01-01",
    1,
    2
+  ],
+  "cedac875f5854214": [
+   "2027-01-01",
+   0,
+   2
+  ],
+  "84285dd6b4c5cbb2": [
+   "2027-01-01",
+   2,
+   2
+  ],
+  "b688adcebc45a1aa": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "972d1033cea8d7a3": [
+   "2027-01-01",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T17:43+00:00",
+ "letzte_mail": "2027-01-01T18:14+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
