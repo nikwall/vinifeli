@@ -109064,7 +109064,7 @@
    "url": "https://www.immowelt.de/expose/a2f58d87-3ee0-4666-927a-19ad38b8962d",
    "typ": "kauf",
    "art": null,
-   "preis": 985000.0,
+   "preis": 895000.0,
    "flaeche": 146.0,
    "zimmer": 4.0,
    "etage": null,
@@ -109083,7 +109083,7 @@
    "stadtteil_text": "Othmarschen",
    "strasse": null,
    "erstmals": "2026-12-07",
-   "zuletzt": "2026-12-07",
+   "zuletzt": "2027-01-01",
    "lat": 53.5519,
    "lon": 9.91417,
    "lage": "plz",
@@ -109100,7 +109100,13 @@
     "min": 8,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": true,
+   "preis_verlauf": [
+    [
+     "2027-01-01",
+     985000.0
+    ]
+   ]
   },
   "immowelt:e3699c27-64b7-45ee-ac2d-329da0480958": {
    "id": "immowelt:e3699c27-64b7-45ee-ac2d-329da0480958",
@@ -169151,7 +169157,7 @@
    "url": "https://www.immowelt.de/expose/6c028fa7-9a14-4d7f-9ced-f191a77bc16a"
   }
  },
- "aktualisiert": "2027-01-01T12:12+00:00",
+ "aktualisiert": "2027-01-01T12:41+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -178868,7 +178874,7 @@
      "qm": 5136.89,
      "neu": 7,
      "weg": 0,
-     "runter": 0,
+     "runter": 1,
      "hoch": 0
     }
    },
@@ -188067,9 +188073,14 @@
    "2027-01-01",
    1,
    2
+  ],
+  "2c216220e0ac28e3": [
+   "2027-01-01",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T12:12+00:00",
+ "letzte_mail": "2027-01-01T12:41+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
