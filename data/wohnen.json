@@ -108360,7 +108360,7 @@
    "stadtteil_text": "Rahlstedt",
    "strasse": null,
    "erstmals": "2026-12-07",
-   "zuletzt": "2026-12-07",
+   "zuletzt": "2027-01-01",
    "lat": 53.55017,
    "lon": 10.00132,
    "lage": "plz",
@@ -108404,7 +108404,7 @@
    "stadtteil_text": "Sasel",
    "strasse": null,
    "erstmals": "2026-12-07",
-   "zuletzt": "2026-12-07",
+   "zuletzt": "2027-01-01",
    "lat": 53.64719,
    "lon": 10.11819,
    "lage": "plz",
@@ -162339,6 +162339,94 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400801900": {
+   "id": "immoscout24:400801900",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400801900",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 450.0,
+   "flaeche": 100.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": null,
+   "stadtteil_text": "Altstadt",
+   "strasse": "Theaterstrasse 6 Würzburg 6",
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 49.79277,
+   "lon": 9.93144,
+   "lage": "stadtteil",
+   "stadtteil": "Altstadt",
+   "bahn": {
+    "name": "Dom",
+    "linien": [
+     "Straba"
+    ],
+    "min": 3
+   },
+   "schule": {
+    "name": "Grundschule Stadtmitte",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:89c747c9-9be3-495e-8ffb-836b644b0ef1": {
+   "id": "immowelt:89c747c9-9be3-495e-8ffb-836b644b0ef1",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/89c747c9-9be3-495e-8ffb-836b644b0ef1",
+   "typ": "kauf",
+   "art": null,
+   "preis": 856900.0,
+   "flaeche": 135.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22145",
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.55017,
+   "lon": 10.00132,
+   "lage": "plz",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Mönckebergstraße",
+    "linien": [
+     "U3"
+    ],
+    "min": 2
+   },
+   "schule": {
+    "name": "Heinrich-Wolgast-Schule",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -165297,7 +165385,8 @@
   "Wilsonstraße 61,  Hamburg": [
    53.5824282,
    10.1330109
-  ]
+  ],
+  "Theaterstrasse 6 Würzburg 6,  Würzburg": null
  },
  "verworfen": {
   "immowelt:7dc0be68-dfc2-4c98-93b8-4240f09a909a": {
@@ -168694,9 +168783,14 @@
    "grund": "Tauschwohnung",
    "tag": "2027-01-01",
    "url": "https://www.immobilienscout24.de/expose/400796147"
+  },
+  "immowelt:6c028fa7-9a14-4d7f-9ced-f191a77bc16a": {
+   "grund": "Katalog-Neubau",
+   "tag": "2027-01-01",
+   "url": "https://www.immowelt.de/expose/6c028fa7-9a14-4d7f-9ced-f191a77bc16a"
   }
  },
- "aktualisiert": "2027-01-01T10:17+00:00",
+ "aktualisiert": "2027-01-01T10:41+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -178409,9 +178503,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1555,
-     "qm": 5136.89,
-     "neu": 3,
+     "aktiv": 1556,
+     "qm": 5137.01,
+     "neu": 4,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -178419,9 +178513,9 @@
    },
    "w_kern": {
     "miete": {
-     "aktiv": 28,
-     "qm": 13.83,
-     "neu": 1,
+     "aktiv": 29,
+     "qm": 13.5,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -178455,9 +178549,9 @@
    },
    "w_alle": {
     "miete": {
-     "aktiv": 52,
-     "qm": 13.56,
-     "neu": 1,
+     "aktiv": 53,
+     "qm": 13.54,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -187532,9 +187626,39 @@
    "2027-01-01",
    1,
    2
+  ],
+  "327cc90e7a1ad06f": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "f62877b0c880c5f1": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "d1771d9239e12012": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "2445b33ee6bd2cdc": [
+   "2027-01-01",
+   0,
+   2
+  ],
+  "3b54fef1bee11c38": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "45cf61c2aa758e51": [
+   "2027-01-01",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T10:17+00:00",
+ "letzte_mail": "2027-01-01T10:41+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
