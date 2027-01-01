@@ -153623,7 +153623,7 @@
    "stadtteil_text": "Sankt Pauli",
    "strasse": "Erichstraße 19b",
    "erstmals": "2026-12-28",
-   "zuletzt": "2026-12-28",
+   "zuletzt": "2027-01-01",
    "lat": 53.5474,
    "lon": 9.96181,
    "lage": "adresse",
@@ -168506,7 +168506,7 @@
    "url": "https://www.immobilienscout24.de/expose/400778224"
   }
  },
- "aktualisiert": "2027-01-01T01:37+00:00",
+ "aktualisiert": "2027-01-01T05:09+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -187277,9 +187277,14 @@
    "2027-01-01",
    1,
    2
+  ],
+  "454bee35ecf092c8": [
+   "2027-01-01",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T01:37+00:00",
+ "letzte_mail": "2027-01-01T05:09+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
