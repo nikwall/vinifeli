@@ -162203,6 +162203,51 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:26dygxwwxga3": {
+   "id": "immowelt:26dygxwwxga3",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/26dygxwwxga3",
+   "typ": "miete",
+   "art": null,
+   "preis": 2500.0,
+   "flaeche": 170.0,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "21149",
+   "stadtteil_text": "Neugraben-Fischbek",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.46045,
+   "lon": 9.85766,
+   "lage": "plz",
+   "stadtteil": "Neugraben-Fischbek",
+   "bahn": {
+    "name": "Neugraben",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 25
+   },
+   "schule": {
+    "name": "Stadtteilschule Fischbek-Falkenberg",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -168550,7 +168595,7 @@
    "url": "https://www.immobilienscout24.de/expose/400778224"
   }
  },
- "aktualisiert": "2027-01-01T05:39+00:00",
+ "aktualisiert": "2027-01-01T06:10+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -178255,9 +178300,9 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 327,
-     "qm": 15.92,
-     "neu": 1,
+     "aktiv": 328,
+     "qm": 15.91,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -187331,9 +187376,19 @@
    "2027-01-01",
    1,
    2
+  ],
+  "cab5020582c72f59": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "8c06dca88ac5889e": [
+   "2027-01-01",
+   0,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T05:39+00:00",
+ "letzte_mail": "2027-01-01T06:10+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
