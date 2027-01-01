@@ -108944,7 +108944,7 @@
    "stadtteil_text": "Neu Hagen",
    "strasse": null,
    "erstmals": "2026-12-07",
-   "zuletzt": "2026-12-07",
+   "zuletzt": "2027-01-01",
    "lat": 53.24659,
    "lon": 10.46833,
    "lage": "stadtteil",
@@ -108991,7 +108991,7 @@
    "stadtteil_text": "Ebensberg",
    "strasse": null,
    "erstmals": "2026-12-07",
-   "zuletzt": "2026-12-07",
+   "zuletzt": "2027-01-01",
    "lat": 53.26594,
    "lon": 10.45696,
    "lage": "stadtteil",
@@ -162515,6 +162515,275 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:b4a836f5-6974-4582-9ec8-d4f710c28992": {
+   "id": "immowelt:b4a836f5-6974-4582-9ec8-d4f710c28992",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/b4a836f5-6974-4582-9ec8-d4f710c28992",
+   "typ": "kauf",
+   "art": null,
+   "preis": 595000.0,
+   "flaeche": 89.37,
+   "zimmer": 3.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "20535",
+   "stadtteil_text": "Hamm",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.55912,
+   "lon": 10.05011,
+   "lage": "plz",
+   "stadtteil": "Hamm",
+   "bahn": {
+    "name": "Hammer Kirche",
+    "linien": [
+     "U2",
+     "U4"
+    ],
+    "min": 9
+   },
+   "schule": {
+    "name": "Katholische Schule Hammer Kirche",
+    "min": 7,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immowelt:76d868fa-3c8a-47c7-8b8e-c88ee549c2d1": {
+   "id": "immowelt:76d868fa-3c8a-47c7-8b8e-c88ee549c2d1",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/76d868fa-3c8a-47c7-8b8e-c88ee549c2d1",
+   "typ": "miete",
+   "art": "Maisonette",
+   "preis": 1900.0,
+   "flaeche": 95.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "20099",
+   "stadtteil_text": "St. Georg",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.55754,
+   "lon": 10.01175,
+   "lage": "plz",
+   "stadtteil": "St. Georg",
+   "bahn": {
+    "name": "Lohmühlenstraße",
+    "linien": [
+     "U1"
+    ],
+    "min": 8
+   },
+   "schule": {
+    "name": "Heinrich-Wolgast-Schule",
+    "min": 2,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:750253ca-477d-4537-aefe-4d2db32d41a3": {
+   "id": "immowelt:750253ca-477d-4537-aefe-4d2db32d41a3",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/750253ca-477d-4537-aefe-4d2db32d41a3",
+   "typ": "kauf",
+   "art": null,
+   "preis": 599000.0,
+   "flaeche": 138.0,
+   "zimmer": 6.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": "21337",
+   "stadtteil_text": "Kaltenmoor",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.23698,
+   "lon": 10.44294,
+   "lage": "stadtteil",
+   "stadtteil": "Kaltenmoor",
+   "bahn": {
+    "name": "Wilhelm-Leuschner-Straße",
+    "linien": [
+     "5001",
+     "5011",
+     "5061",
+     "5361"
+    ],
+    "min": 2,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "Grundschule Im Roten Feld",
+    "min": 38,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:33906add-e6cd-4bb0-89d8-eb62173d966d": {
+   "id": "immowelt:33906add-e6cd-4bb0-89d8-eb62173d966d",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/33906add-e6cd-4bb0-89d8-eb62173d966d",
+   "typ": "kauf",
+   "art": null,
+   "preis": 579000.0,
+   "flaeche": 160.72,
+   "zimmer": 6.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": true,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22133",
+   "stadtteil_text": "Moorfleet",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.55017,
+   "lon": 10.00132,
+   "lage": "plz",
+   "stadtteil": "Moorfleet",
+   "bahn": {
+    "name": "Mönckebergstraße",
+    "linien": [
+     "U3"
+    ],
+    "min": 2
+   },
+   "schule": {
+    "name": "Heinrich-Wolgast-Schule",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:f5bd5d6f-3b04-45c5-b06a-8f46dacda586": {
+   "id": "immowelt:f5bd5d6f-3b04-45c5-b06a-8f46dacda586",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/f5bd5d6f-3b04-45c5-b06a-8f46dacda586",
+   "typ": "kauf",
+   "art": null,
+   "preis": 799000.0,
+   "flaeche": 163.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22393",
+   "stadtteil_text": "Sasel",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.64719,
+   "lon": 10.11819,
+   "lage": "plz",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 28
+   },
+   "schule": {
+    "name": "Schule Redder",
+    "min": 12,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:e88dcbe1-15b7-40c6-a5ba-1f0e0d70953a": {
+   "id": "immowelt:e88dcbe1-15b7-40c6-a5ba-1f0e0d70953a",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/e88dcbe1-15b7-40c6-a5ba-1f0e0d70953a",
+   "typ": "miete",
+   "art": null,
+   "preis": 1241.0,
+   "flaeche": 83.72,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22045",
+   "stadtteil_text": "Jenfeld",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.58302,
+   "lon": 10.12871,
+   "lage": "plz",
+   "stadtteil": "Jenfeld",
+   "bahn": {
+    "name": "Trabrennbahn",
+    "linien": [
+     "U1"
+    ],
+    "min": 39
+   },
+   "schule": {
+    "name": "Grundschule Tonndorf",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -165474,7 +165743,11 @@
    53.5824282,
    10.1330109
   ],
-  "Theaterstrasse 6 Würzburg 6,  Würzburg": null
+  "Theaterstrasse 6 Würzburg 6,  Würzburg": null,
+  "22133 Hamburg": [
+   53.5501721,
+   10.0013165
+  ]
  },
  "verworfen": {
   "immowelt:7dc0be68-dfc2-4c98-93b8-4240f09a909a": {
@@ -168878,7 +169151,7 @@
    "url": "https://www.immowelt.de/expose/6c028fa7-9a14-4d7f-9ced-f191a77bc16a"
   }
  },
- "aktualisiert": "2027-01-01T11:41+00:00",
+ "aktualisiert": "2027-01-01T12:12+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -178565,9 +178838,9 @@
    },
    "alster": {
     "miete": {
-     "aktiv": 19,
-     "qm": 17.69,
-     "neu": 0,
+     "aktiv": 20,
+     "qm": 18.21,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -178583,17 +178856,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 329,
+     "aktiv": 331,
      "qm": 15.92,
-     "neu": 3,
+     "neu": 5,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1556,
-     "qm": 5137.01,
-     "neu": 4,
+     "aktiv": 1559,
+     "qm": 5136.89,
+     "neu": 7,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -178699,9 +178972,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 100,
-     "qm": 3734.31,
-     "neu": 0,
+     "aktiv": 101,
+     "qm": 3760.29,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -187764,9 +188037,39 @@
    "2027-01-01",
    1,
    2
+  ],
+  "d897b2109d7019b5": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "9d76e427b2114cfb": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "bad5a9cbcfcaeab5": [
+   "2027-01-01",
+   2,
+   2
+  ],
+  "7c294d3dc123735e": [
+   "2027-01-01",
+   2,
+   2
+  ],
+  "5b2f2d31aba53b19": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "170d6910dcde7444": [
+   "2027-01-01",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T11:41+00:00",
+ "letzte_mail": "2027-01-01T12:12+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
