@@ -77444,7 +77444,7 @@
    "url": "https://www.immowelt.de/expose/d7b72069-f946-414e-ba72-566069433f0f",
    "typ": "kauf",
    "art": "Haus",
-   "preis": 749000.0,
+   "preis": 669000.0,
    "flaeche": 125.0,
    "zimmer": 5.5,
    "etage": null,
@@ -77463,7 +77463,7 @@
    "stadtteil_text": "Iserbrook",
    "strasse": null,
    "erstmals": "2026-11-26",
-   "zuletzt": "2026-11-26",
+   "zuletzt": "2027-01-01",
    "lat": 53.5831,
    "lon": 9.80716,
    "lage": "plz",
@@ -77480,7 +77480,13 @@
     "min": 7,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": true,
+   "preis_verlauf": [
+    [
+     "2027-01-01",
+     749000.0
+    ]
+   ]
   },
   "immoscout24:173051170": {
    "id": "immoscout24:173051170",
@@ -162876,6 +162882,96 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:cd940136-46c1-470d-aebd-47c3de6ebb08": {
+   "id": "immowelt:cd940136-46c1-470d-aebd-47c3de6ebb08",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/cd940136-46c1-470d-aebd-47c3de6ebb08",
+   "typ": "kauf",
+   "art": null,
+   "preis": 990000.0,
+   "flaeche": 219.0,
+   "zimmer": 7.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22417",
+   "stadtteil_text": "Langenhorn",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.66796,
+   "lon": 10.03561,
+   "lage": "plz",
+   "stadtteil": "Langenhorn",
+   "bahn": {
+    "name": "Langenhorn Nord",
+    "linien": [
+     "U1"
+    ],
+    "min": 23
+   },
+   "schule": {
+    "name": "Grundschule Am Heidberg",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:7bee4723-a8cc-4b2b-9c54-52ff4128df34": {
+   "id": "immowelt:7bee4723-a8cc-4b2b-9c54-52ff4128df34",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/7bee4723-a8cc-4b2b-9c54-52ff4128df34",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 599000.0,
+   "flaeche": 100.63,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22547",
+   "stadtteil_text": "Lurup",
+   "strasse": null,
+   "erstmals": "2027-01-01",
+   "zuletzt": "2027-01-01",
+   "lat": 53.59865,
+   "lon": 9.87769,
+   "lage": "plz",
+   "stadtteil": "Lurup",
+   "bahn": {
+    "name": "Elbgaustraße",
+    "linien": [
+     "S2",
+     "S3",
+     "S5"
+    ],
+    "min": 19
+   },
+   "schule": {
+    "name": "Fridtjof-Nansen-Schule",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -169243,7 +169339,7 @@
    "url": "https://www.immowelt.de/expose/6c028fa7-9a14-4d7f-9ced-f191a77bc16a"
   }
  },
- "aktualisiert": "2027-01-01T13:34+00:00",
+ "aktualisiert": "2027-01-01T14:12+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -178956,11 +179052,11 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1560,
+     "aktiv": 1562,
      "qm": 5137.01,
-     "neu": 8,
+     "neu": 10,
      "weg": 0,
-     "runter": 1,
+     "runter": 2,
      "hoch": 0
     }
    },
@@ -188184,9 +188280,19 @@
    "2027-01-01",
    1,
    2
+  ],
+  "3e9a82299f84b28b": [
+   "2027-01-01",
+   1,
+   2
+  ],
+  "c59dbc39d53a28a2": [
+   "2027-01-01",
+   2,
+   2
   ]
  },
- "letzte_mail": "2027-01-01T13:34+00:00",
+ "letzte_mail": "2027-01-01T14:12+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
