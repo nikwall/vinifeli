@@ -164438,6 +164438,51 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400807268": {
+   "id": "immoscout24:400807268",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400807268",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1200.0,
+   "flaeche": 80.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": null,
+   "stadtteil_text": "Rotes Feld",
+   "strasse": "Wilschenbrucher Weg 56",
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.24212,
+   "lon": 10.41179,
+   "lage": "adresse",
+   "stadtteil": "Rotes Feld",
+   "bahn": {
+    "name": "Feldstraße (Uni)",
+    "linien": [
+     "X51"
+    ],
+    "min": 2,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "St.-Ursula-Grundschule",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -167417,6 +167462,10 @@
   "Winzeldorfer Weg 9,  Hamburg": [
    53.5965385,
    9.9797251
+  ],
+  "Wilschenbrucher Weg 56,  Lüneburg": [
+   53.2421197,
+   10.4117903
   ]
  },
  "verworfen": {
@@ -170836,7 +170885,7 @@
    "url": "https://www.immowelt.de/expose/8fcc4dd8-bd0f-4df9-ac17-1ec75df76a2f"
   }
  },
- "aktualisiert": "2027-01-02T07:48+00:00",
+ "aktualisiert": "2027-01-02T08:50+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -180795,9 +180844,9 @@
    },
    "l_kern": {
     "miete": {
-     "aktiv": 3,
-     "qm": 9.17,
-     "neu": 0,
+     "aktiv": 4,
+     "qm": 12.08,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180813,9 +180862,9 @@
    },
    "l_gruen": {
     "miete": {
-     "aktiv": 5,
-     "qm": 10.27,
-     "neu": 0,
+     "aktiv": 6,
+     "qm": 12.63,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180831,9 +180880,9 @@
    },
    "l_alle": {
     "miete": {
-     "aktiv": 13,
-     "qm": 10.86,
-     "neu": 0,
+     "aktiv": 14,
+     "qm": 11.57,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -189909,9 +189958,14 @@
    "2027-01-02",
    1,
    2
+  ],
+  "09aaac79ad39913b": [
+   "2027-01-02",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-02T07:48+00:00",
+ "letzte_mail": "2027-01-02T08:50+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
