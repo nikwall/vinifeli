@@ -47841,7 +47841,7 @@
    "url": "https://www.immowelt.de/expose/555e3161-b90a-4019-971f-efb0810e2135",
    "typ": "kauf",
    "art": "Maisonette",
-   "preis": 695500.0,
+   "preis": 680000.0,
    "flaeche": 146.0,
    "zimmer": 5.0,
    "etage": null,
@@ -47860,7 +47860,7 @@
    "stadtteil_text": "Wohldorf-Ohlstedt",
    "strasse": null,
    "erstmals": "2026-11-17",
-   "zuletzt": "2026-11-17",
+   "zuletzt": "2027-01-02",
    "lat": 53.70391,
    "lon": 10.12512,
    "lage": "plz",
@@ -47877,9 +47877,13 @@
     "min": 17,
     "traeger": "staatlich"
    },
-   "aktiv": false,
-   "weg_am": "2027-01-02",
-   "weg_durch": "frist"
+   "aktiv": true,
+   "preis_verlauf": [
+    [
+     "2027-01-02",
+     695500.0
+    ]
+   ]
   },
   "immowelt:dcca1b7c-97bc-4fd2-86f4-a3d423db065d": {
    "id": "immowelt:dcca1b7c-97bc-4fd2-86f4-a3d423db065d",
@@ -112530,7 +112534,7 @@
    "stadtteil_text": "Jenfeld",
    "strasse": null,
    "erstmals": "2026-12-08",
-   "zuletzt": "2026-12-08",
+   "zuletzt": "2027-01-02",
    "lat": 53.58302,
    "lon": 10.12871,
    "lage": "plz",
@@ -112547,9 +112551,7 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": false,
-   "weg_am": "2026-12-30",
-   "weg_durch": "frist"
+   "aktiv": true
   },
   "immowelt:22ef82ae-3990-40df-98d0-010e8ab49181": {
    "id": "immowelt:22ef82ae-3990-40df-98d0-010e8ab49181",
@@ -112569,14 +112571,14 @@
    "kapitalanlage": false,
    "balkon": null,
    "terrasse": null,
-   "garten": null,
+   "garten": true,
    "ausschluss": null,
    "ort": "Hamburg",
    "plz": "21075",
    "stadtteil_text": "Eißendorf",
    "strasse": null,
    "erstmals": "2026-12-08",
-   "zuletzt": "2026-12-08",
+   "zuletzt": "2027-01-02",
    "lat": 53.46152,
    "lon": 9.93336,
    "lage": "plz",
@@ -165234,6 +165236,94 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:3bb26c6b-9ca2-4fe1-9b4a-27660d4ead90": {
+   "id": "immowelt:3bb26c6b-9ca2-4fe1-9b4a-27660d4ead90",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/3bb26c6b-9ca2-4fe1-9b4a-27660d4ead90",
+   "typ": "kauf",
+   "art": null,
+   "preis": 715050.0,
+   "flaeche": 146.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22397",
+   "stadtteil_text": "Wohldorf-Ohlstedt",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.70391,
+   "lon": 10.12512,
+   "lage": "plz",
+   "stadtteil": "Wohldorf-Ohlstedt",
+   "bahn": {
+    "name": "Ohlstedt",
+    "linien": [
+     "U1"
+    ],
+    "min": 21
+   },
+   "schule": {
+    "name": "Schule am Walde",
+    "min": 17,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:1e5e6776-8f80-4e4d-835b-69efdf601382": {
+   "id": "immowelt:1e5e6776-8f80-4e4d-835b-69efdf601382",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/1e5e6776-8f80-4e4d-835b-69efdf601382",
+   "typ": "miete",
+   "art": null,
+   "preis": 1899.0,
+   "flaeche": 116.0,
+   "zimmer": 3.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22395",
+   "stadtteil_text": "Sasel",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.67008,
+   "lon": 10.11915,
+   "lage": "plz",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Hoisbüttel",
+    "linien": [
+     "U1"
+    ],
+    "min": 34
+   },
+   "schule": {
+    "name": "Schule Bergstedt",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -171641,7 +171731,7 @@
    "url": "https://www.immowelt.de/expose/01bfd6e9-a325-408c-8e7f-6d9fc5409fe9"
   }
  },
- "aktualisiert": "2027-01-02T11:51+00:00",
+ "aktualisiert": "2027-01-02T12:06+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -181528,19 +181618,19 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 310,
+     "aktiv": 312,
      "qm": 15.83,
-     "neu": 4,
+     "neu": 5,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1525,
-     "qm": 5154.66,
-     "neu": 17,
+     "aktiv": 1527,
+     "qm": 5154.49,
+     "neu": 18,
      "weg": 0,
-     "runter": 1,
+     "runter": 2,
      "hoch": 0
     }
    },
@@ -190804,9 +190894,19 @@
    "2027-01-02",
    1,
    2
+  ],
+  "26e0842c89d09327": [
+   "2027-01-02",
+   3,
+   2
+  ],
+  "c390fb476f2614e1": [
+   "2027-01-02",
+   2,
+   2
   ]
  },
- "letzte_mail": "2027-01-02T11:51+00:00",
+ "letzte_mail": "2027-01-02T12:05+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
