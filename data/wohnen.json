@@ -164393,6 +164393,51 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:9d56b91e-deba-4eee-92a1-2bd2121c5d74": {
+   "id": "immowelt:9d56b91e-deba-4eee-92a1-2bd2121c5d74",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/9d56b91e-deba-4eee-92a1-2bd2121c5d74",
+   "typ": "kauf",
+   "art": "Dachgeschoss",
+   "preis": 900000.0,
+   "flaeche": 114.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "20251",
+   "stadtteil_text": "Eppendorf",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.59151,
+   "lon": 9.97977,
+   "lage": "plz",
+   "stadtteil": "Eppendorf",
+   "bahn": {
+    "name": "Kellinghusenstraße",
+    "linien": [
+     "U1",
+     "U3"
+    ],
+    "min": 13
+   },
+   "schule": {
+    "name": "Grundschule St. Nikolai",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -170786,7 +170831,7 @@
    "url": "https://www.immowelt.de/expose/83380a88-3f2a-411b-9ef1-ad4b9d47cae5"
   }
  },
- "aktualisiert": "2027-01-02T01:57+00:00",
+ "aktualisiert": "2027-01-02T06:19+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -180645,9 +180690,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 70,
-     "qm": 7609.28,
-     "neu": 0,
+     "aktiv": 71,
+     "qm": 7713.18,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180663,9 +180708,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 52,
-     "qm": 8718.38,
-     "neu": 0,
+     "aktiv": 53,
+     "qm": 8625.0,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180681,9 +180726,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1507,
-     "qm": 5135.71,
-     "neu": 0,
+     "aktiv": 1508,
+     "qm": 5136.3,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -189844,9 +189889,19 @@
    "2027-01-02",
    3,
    2
+  ],
+  "4b79f710242d6c77": [
+   "2027-01-02",
+   0,
+   2
+  ],
+  "1091484814727694": [
+   "2027-01-02",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-02T01:57+00:00",
+ "letzte_mail": "2027-01-02T06:18+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
