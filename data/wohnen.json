@@ -57038,7 +57038,7 @@
    "stadtteil_text": "Duvenstedt",
    "strasse": null,
    "erstmals": "2026-11-19",
-   "zuletzt": "2026-11-19",
+   "zuletzt": "2027-01-02",
    "lat": 53.70391,
    "lon": 10.12512,
    "lage": "plz",
@@ -164657,6 +164657,98 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:5bb4d269-413d-4e84-8524-163a7bd7c0c4": {
+   "id": "immowelt:5bb4d269-413d-4e84-8524-163a7bd7c0c4",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/5bb4d269-413d-4e84-8524-163a7bd7c0c4",
+   "typ": "kauf",
+   "art": null,
+   "preis": 795000.0,
+   "flaeche": 106.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22767",
+   "stadtteil_text": "Altona-Altstadt",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.55025,
+   "lon": 9.94704,
+   "lage": "plz",
+   "stadtteil": "Altona-Altstadt",
+   "bahn": {
+    "name": "Königstraße",
+    "linien": [
+     "S1",
+     "S2",
+     "S3",
+     "S5",
+     "S7"
+    ],
+    "min": 5
+   },
+   "schule": {
+    "name": "Ganztagsschule an der Elbe",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400819167": {
+   "id": "immoscout24:400819167",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400819167",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 731.0,
+   "flaeche": 86.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Billstedt",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.5489,
+   "lon": 10.12262,
+   "lage": "stadtteil",
+   "stadtteil": "Billstedt",
+   "bahn": {
+    "name": "Merkenstraße",
+    "linien": [
+     "U2"
+    ],
+    "min": 19
+   },
+   "schule": {
+    "name": "Grundschule Archenholzstraße",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -171057,9 +171149,14 @@
    "grund": "Katalog-Neubau",
    "tag": "2027-01-02",
    "url": "https://www.immowelt.de/expose/8fcc4dd8-bd0f-4df9-ac17-1ec75df76a2f"
+  },
+  "immowelt:01bfd6e9-a325-408c-8e7f-6d9fc5409fe9": {
+   "grund": "Tauschwohnung",
+   "tag": "2027-01-02",
+   "url": "https://www.immowelt.de/expose/01bfd6e9-a325-408c-8e7f-6d9fc5409fe9"
   }
  },
- "aktualisiert": "2027-01-02T10:20+00:00",
+ "aktualisiert": "2027-01-02T10:50+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -180946,17 +181043,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 308,
-     "qm": 15.85,
-     "neu": 3,
+     "aktiv": 309,
+     "qm": 15.83,
+     "neu": 4,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1513,
-     "qm": 5137.14,
-     "neu": 5,
+     "aktiv": 1514,
+     "qm": 5140.69,
+     "neu": 6,
      "weg": 0,
      "runter": 1,
      "hoch": 0
@@ -190167,9 +190264,24 @@
    "2027-01-02",
    1,
    2
+  ],
+  "6df044e4e83869f2": [
+   "2027-01-02",
+   1,
+   2
+  ],
+  "663984aa245ec784": [
+   "2027-01-02",
+   2,
+   2
+  ],
+  "fddeab33fa9986cd": [
+   "2027-01-02",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-02T10:20+00:00",
+ "letzte_mail": "2027-01-02T10:50+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
