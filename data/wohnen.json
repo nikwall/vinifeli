@@ -166257,6 +166257,94 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:ede95c71-c2c6-4406-8c04-a06599afac28": {
+   "id": "immowelt:ede95c71-c2c6-4406-8c04-a06599afac28",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/ede95c71-c2c6-4406-8c04-a06599afac28",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 410000.0,
+   "flaeche": 113.03,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22149",
+   "stadtteil_text": "Rahlstedt",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.59018,
+   "lon": 10.16636,
+   "lage": "plz",
+   "stadtteil": "Rahlstedt",
+   "bahn": {
+    "name": "Farmsen",
+    "linien": [
+     "U1"
+    ],
+    "min": 60
+   },
+   "schule": {
+    "name": "Grund- und Stadtteilschule Altrahlstedt",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400846913": {
+   "id": "immoscout24:400846913",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400846913",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 485000.0,
+   "flaeche": 100.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Finkenwerder",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.53088,
+   "lon": 9.85852,
+   "lage": "stadtteil",
+   "stadtteil": "Finkenwerder",
+   "bahn": {
+    "name": "Klein Flottbek (Botanischer Garten)",
+    "linien": [
+     "S1"
+    ],
+    "min": 50
+   },
+   "schule": {
+    "name": "Westerschule Finkenwerder",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -172685,7 +172773,7 @@
    "url": "https://www.immowelt.de/expose/004cd8e1-8bbb-404f-807b-1386515dbab4"
   }
  },
- "aktualisiert": "2027-01-02T14:54+00:00",
+ "aktualisiert": "2027-01-02T15:24+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -182580,9 +182668,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1539,
+     "aktiv": 1541,
      "qm": 5154.66,
-     "neu": 30,
+     "neu": 32,
      "weg": 0,
      "runter": 2,
      "hoch": 0
@@ -191938,9 +192026,19 @@
    "2027-01-02",
    2,
    2
+  ],
+  "17982a8feea2f5f2": [
+   "2027-01-02",
+   1,
+   2
+  ],
+  "47932e7cb9dd1c67": [
+   "2027-01-02",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-02T14:52+00:00",
+ "letzte_mail": "2027-01-02T15:24+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
