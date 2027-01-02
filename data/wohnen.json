@@ -112439,7 +112439,7 @@
    "stadtteil_text": "Jenfeld",
    "strasse": null,
    "erstmals": "2026-12-08",
-   "zuletzt": "2026-12-08",
+   "zuletzt": "2027-01-02",
    "lat": 53.58302,
    "lon": 10.12871,
    "lage": "plz",
@@ -112456,9 +112456,7 @@
     "min": 6,
     "traeger": "staatlich"
    },
-   "aktiv": false,
-   "weg_am": "2026-12-30",
-   "weg_durch": "frist"
+   "aktiv": true
   },
   "immowelt:kf4df28d4b20f": {
    "id": "immowelt:kf4df28d4b20f",
@@ -165192,6 +165190,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:55193e52-cae4-4980-8bb9-99e84743bc26": {
+   "id": "immowelt:55193e52-cae4-4980-8bb9-99e84743bc26",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/55193e52-cae4-4980-8bb9-99e84743bc26",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 640000.0,
+   "flaeche": 117.0,
+   "zimmer": 3.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22393",
+   "stadtteil_text": "Sasel",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.64719,
+   "lon": 10.11819,
+   "lage": "plz",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 28
+   },
+   "schule": {
+    "name": "Schule Redder",
+    "min": 12,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -171599,7 +171641,7 @@
    "url": "https://www.immowelt.de/expose/01bfd6e9-a325-408c-8e7f-6d9fc5409fe9"
   }
  },
- "aktualisiert": "2027-01-02T11:24+00:00",
+ "aktualisiert": "2027-01-02T11:51+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -181486,7 +181528,7 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 309,
+     "aktiv": 310,
      "qm": 15.83,
      "neu": 4,
      "weg": 0,
@@ -181494,9 +181536,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1524,
-     "qm": 5154.57,
-     "neu": 16,
+     "aktiv": 1525,
+     "qm": 5154.66,
+     "neu": 17,
      "weg": 0,
      "runter": 1,
      "hoch": 0
@@ -190747,9 +190789,24 @@
    "2027-01-02",
    1,
    2
+  ],
+  "4c788a53f170009a": [
+   "2027-01-02",
+   0,
+   2
+  ],
+  "ee1dc02d19d55786": [
+   "2027-01-02",
+   1,
+   2
+  ],
+  "fcd6826ed5d2a482": [
+   "2027-01-02",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-02T11:24+00:00",
+ "letzte_mail": "2027-01-02T11:51+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
