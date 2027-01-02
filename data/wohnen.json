@@ -164749,6 +164749,449 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400837376": {
+   "id": "immoscout24:400837376",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400837376",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 539448.0,
+   "flaeche": 94.64,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": true,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Ottensen",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.55507,
+   "lon": 9.91982,
+   "lage": "stadtteil",
+   "stadtteil": "Ottensen",
+   "bahn": {
+    "name": "Ottensen",
+    "linien": [
+     "S1"
+    ],
+    "min": 11
+   },
+   "schule": {
+    "name": "Max-Brauer-Schule",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400813187": {
+   "id": "immoscout24:400813187",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400813187",
+   "typ": "kauf",
+   "art": "Stadthaus",
+   "preis": 680000.0,
+   "flaeche": 127.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Wilhelmsburg",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.49229,
+   "lon": 9.99622,
+   "lage": "stadtteil",
+   "stadtteil": "Wilhelmsburg",
+   "bahn": {
+    "name": "Wilhelmsburg",
+    "linien": [
+     "S3",
+     "S5"
+    ],
+    "min": 17
+   },
+   "schule": {
+    "name": "Grundschule Kirchdorf",
+    "min": 14,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400643423": {
+   "id": "immoscout24:400643423",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400643423",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 689000.0,
+   "flaeche": 120.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": true,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Langenhorn",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.6633,
+   "lon": 10.0083,
+   "lage": "stadtteil",
+   "stadtteil": "Langenhorn",
+   "bahn": {
+    "name": "Langenhorn Nord",
+    "linien": [
+     "U1"
+    ],
+    "min": 11
+   },
+   "schule": {
+    "name": "Schule Neubergerweg",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400836348": {
+   "id": "immoscout24:400836348",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400836348",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 875000.0,
+   "flaeche": 145.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Wohldorf-Ohlstedt",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.7019,
+   "lon": 10.1306,
+   "lage": "stadtteil",
+   "stadtteil": "Wohldorf-Ohlstedt",
+   "bahn": {
+    "name": "Ohlstedt",
+    "linien": [
+     "U1"
+    ],
+    "min": 15
+   },
+   "schule": {
+    "name": "Schule am Walde",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400836841": {
+   "id": "immoscout24:400836841",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400836841",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 975000.0,
+   "flaeche": 155.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Wohldorf-Ohlstedt",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.7019,
+   "lon": 10.1306,
+   "lage": "stadtteil",
+   "stadtteil": "Wohldorf-Ohlstedt",
+   "bahn": {
+    "name": "Ohlstedt",
+    "linien": [
+     "U1"
+    ],
+    "min": 15
+   },
+   "schule": {
+    "name": "Schule am Walde",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400836323": {
+   "id": "immoscout24:400836323",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400836323",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 799000.0,
+   "flaeche": 120.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Volksdorf",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.64856,
+   "lon": 10.16475,
+   "lage": "stadtteil",
+   "stadtteil": "Volksdorf",
+   "bahn": {
+    "name": "Volksdorf",
+    "linien": [
+     "U1"
+    ],
+    "min": 5
+   },
+   "schule": {
+    "name": "Schule Ahrensburger Weg",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400836740": {
+   "id": "immoscout24:400836740",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400836740",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 799000.0,
+   "flaeche": 120.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Volksdorf",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.64856,
+   "lon": 10.16475,
+   "lage": "stadtteil",
+   "stadtteil": "Volksdorf",
+   "bahn": {
+    "name": "Volksdorf",
+    "linien": [
+     "U1"
+    ],
+    "min": 5
+   },
+   "schule": {
+    "name": "Schule Ahrensburger Weg",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400836620": {
+   "id": "immoscout24:400836620",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400836620",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 679000.0,
+   "flaeche": 119.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Wohldorf-Ohlstedt",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.7019,
+   "lon": 10.1306,
+   "lage": "stadtteil",
+   "stadtteil": "Wohldorf-Ohlstedt",
+   "bahn": {
+    "name": "Ohlstedt",
+    "linien": [
+     "U1"
+    ],
+    "min": 15
+   },
+   "schule": {
+    "name": "Schule am Walde",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:49cd7b05-f516-4701-8997-292ef44c5b07": {
+   "id": "immowelt:49cd7b05-f516-4701-8997-292ef44c5b07",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/49cd7b05-f516-4701-8997-292ef44c5b07",
+   "typ": "kauf",
+   "art": "Dachgeschoss",
+   "preis": 499000.0,
+   "flaeche": 91.0,
+   "zimmer": 3.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22041",
+   "stadtteil_text": "Wandsbek",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.57547,
+   "lon": 10.07881,
+   "lage": "plz",
+   "stadtteil": "Wandsbek",
+   "bahn": {
+    "name": "Wandsbek Markt",
+    "linien": [
+     "U1"
+    ],
+    "min": 15
+   },
+   "schule": {
+    "name": "Katholische Schule St. Joseph - Wandsbek",
+    "min": 4,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immowelt:abd18a84-3f55-44f7-8afc-b62ad3ce5794": {
+   "id": "immowelt:abd18a84-3f55-44f7-8afc-b62ad3ce5794",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/abd18a84-3f55-44f7-8afc-b62ad3ce5794",
+   "typ": "kauf",
+   "art": null,
+   "preis": 648000.0,
+   "flaeche": 139.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22547",
+   "stadtteil_text": "Lurup",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.59865,
+   "lon": 9.87769,
+   "lage": "plz",
+   "stadtteil": "Lurup",
+   "bahn": {
+    "name": "Elbgaustraße",
+    "linien": [
+     "S2",
+     "S3",
+     "S5"
+    ],
+    "min": 19
+   },
+   "schule": {
+    "name": "Fridtjof-Nansen-Schule",
+    "min": 9,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -169932,7 +170375,7 @@
   },
   "immowelt:26hp9bseqyaf": {
    "grund": "unvollständig",
-   "tag": "2026-12-08",
+   "tag": "2027-01-02",
    "url": "https://www.immowelt.de/expose/26hp9bseqyaf"
   },
   "immoscout24:173413663": {
@@ -170507,7 +170950,7 @@
   },
   "immowelt:26231mkb5gtx": {
    "grund": "unvollständig",
-   "tag": "2026-12-23",
+   "tag": "2027-01-02",
    "url": "https://www.immowelt.de/expose/26231mkb5gtx"
   },
   "immoscout24:400261143": {
@@ -171156,7 +171599,7 @@
    "url": "https://www.immowelt.de/expose/01bfd6e9-a325-408c-8e7f-6d9fc5409fe9"
   }
  },
- "aktualisiert": "2027-01-02T10:50+00:00",
+ "aktualisiert": "2027-01-02T11:24+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -181051,9 +181494,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1514,
-     "qm": 5140.69,
-     "neu": 6,
+     "aktiv": 1524,
+     "qm": 5154.57,
+     "neu": 16,
      "weg": 0,
      "runter": 1,
      "hoch": 0
@@ -190279,9 +190722,34 @@
    "2027-01-02",
    1,
    2
+  ],
+  "a7ab494e2eb2a015": [
+   "2027-01-02",
+   1,
+   2
+  ],
+  "7ff12c18832f68b8": [
+   "2027-01-02",
+   0,
+   2
+  ],
+  "c705db08a147c191": [
+   "2027-01-02",
+   7,
+   2
+  ],
+  "dbfdbcd89404e4f5": [
+   "2027-01-02",
+   3,
+   2
+  ],
+  "35ccb7cee6a04351": [
+   "2027-01-02",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-02T10:50+00:00",
+ "letzte_mail": "2027-01-02T11:24+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
