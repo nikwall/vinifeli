@@ -165324,6 +165324,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:cf6d5bc5-9e5e-4045-ab15-94467dada717": {
+   "id": "immowelt:cf6d5bc5-9e5e-4045-ab15-94467dada717",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/cf6d5bc5-9e5e-4045-ab15-94467dada717",
+   "typ": "miete",
+   "art": null,
+   "preis": 1798.0,
+   "flaeche": 124.49,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Würzburg",
+   "plz": "97084",
+   "stadtteil_text": "Heidingsfeld",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 49.75215,
+   "lon": 9.95898,
+   "lage": "stadtteil",
+   "stadtteil": "Heidingsfeld",
+   "bahn": {
+    "name": "Berner Straße",
+    "linien": [
+     "Straba"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Grundschule Würzburg-Heuchelhof",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -171731,7 +171775,7 @@
    "url": "https://www.immowelt.de/expose/01bfd6e9-a325-408c-8e7f-6d9fc5409fe9"
   }
  },
- "aktualisiert": "2027-01-02T12:06+00:00",
+ "aktualisiert": "2027-01-02T12:21+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -181672,9 +181716,9 @@
    },
    "w_alle": {
     "miete": {
-     "aktiv": 49,
-     "qm": 13.54,
-     "neu": 0,
+     "aktiv": 50,
+     "qm": 13.56,
+     "neu": 1,
      "weg": 0,
      "runter": 1,
      "hoch": 0
@@ -190904,9 +190948,19 @@
    "2027-01-02",
    2,
    2
+  ],
+  "aecfc7f0d48bccdd": [
+   "2027-01-02",
+   1,
+   2
+  ],
+  "be497d1271f24d77": [
+   "2027-01-02",
+   0,
+   2
   ]
  },
- "letzte_mail": "2027-01-02T12:05+00:00",
+ "letzte_mail": "2027-01-02T12:21+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
