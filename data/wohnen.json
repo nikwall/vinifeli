@@ -165990,6 +165990,273 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:125683009": {
+   "id": "immoscout24:125683009",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/125683009",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1800.0,
+   "flaeche": 100.4,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Barmbek-Süd",
+   "strasse": "Erika-Mann-Bogen 8",
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.57753,
+   "lon": 10.04921,
+   "lage": "adresse",
+   "stadtteil": "Barmbek-Süd",
+   "bahn": {
+    "name": "Friedrichsberg",
+    "linien": [
+     "S1",
+     "S5"
+    ],
+    "min": 9
+   },
+   "schule": {
+    "name": "Adolph-Schönfelder-Schule",
+    "min": 2,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400845828": {
+   "id": "immoscout24:400845828",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400845828",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2400.0,
+   "flaeche": 124.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Harvestehude",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.57543,
+   "lon": 9.98044,
+   "lage": "stadtteil",
+   "stadtteil": "Harvestehude",
+   "bahn": {
+    "name": "Hoheluftbrücke",
+    "linien": [
+     "U3"
+    ],
+    "min": 6
+   },
+   "schule": {
+    "name": "Katholische Schule Hochallee",
+    "min": 7,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immoscout24:166310452": {
+   "id": "immoscout24:166310452",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/166310452",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 2100.0,
+   "flaeche": 80.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Othmarschen",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.55506,
+   "lon": 9.88786,
+   "lage": "stadtteil",
+   "stadtteil": "Othmarschen",
+   "bahn": {
+    "name": "Othmarschen",
+    "linien": [
+     "S1"
+    ],
+    "min": 8
+   },
+   "schule": {
+    "name": "Schule Klein Flottbeker Weg",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400843846": {
+   "id": "immoscout24:400843846",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400843846",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 1800.0,
+   "flaeche": 98.4,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Marienthal",
+   "strasse": "Bornkamp",
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.58159,
+   "lon": 9.84154,
+   "lage": "strasse",
+   "stadtteil": "Osdorf",
+   "bahn": {
+    "name": "Iserbrook",
+    "linien": [
+     "S1"
+    ],
+    "min": 31
+   },
+   "schule": {
+    "name": "Schule Kroonhorst",
+    "min": 14,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400846480": {
+   "id": "immoscout24:400846480",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400846480",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 864.0,
+   "flaeche": 100.0,
+   "zimmer": 5.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Horn",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.55406,
+   "lon": 10.08892,
+   "lage": "stadtteil",
+   "stadtteil": "Horn",
+   "bahn": {
+    "name": "Horner Rennbahn",
+    "linien": [
+     "U2",
+     "U4"
+    ],
+    "min": 5
+   },
+   "schule": {
+    "name": "Schule Speckenreye",
+    "min": 7,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:189c6e43-956c-411a-90ca-08434a0e92dd": {
+   "id": "immowelt:189c6e43-956c-411a-90ca-08434a0e92dd",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/189c6e43-956c-411a-90ca-08434a0e92dd",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 780000.0,
+   "flaeche": 231.0,
+   "zimmer": 8.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "21035",
+   "stadtteil_text": "Bergedorf",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.48715,
+   "lon": 10.15113,
+   "lage": "plz",
+   "stadtteil": "Bergedorf",
+   "bahn": {
+    "name": "Allermöhe",
+    "linien": [
+     "S2",
+     "S7"
+    ],
+    "min": 10
+   },
+   "schule": {
+    "name": "Clara-Grunwald-Schule",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -168981,6 +169248,14 @@
   "Fabriciusstraße 300,  Hamburg": [
    53.6183072,
    10.074023
+  ],
+  "Erika-Mann-Bogen 8,  Hamburg": [
+   53.5775295,
+   10.0492078
+  ],
+  "Bornkamp,  Hamburg": [
+   53.581588,
+   9.8415356
   ]
  },
  "verworfen": {
@@ -172403,9 +172678,14 @@
    "grund": "Tauschwohnung",
    "tag": "2027-01-02",
    "url": "https://www.immowelt.de/expose/01bfd6e9-a325-408c-8e7f-6d9fc5409fe9"
+  },
+  "immowelt:004cd8e1-8bbb-404f-807b-1386515dbab4": {
+   "grund": "Katalog-Neubau",
+   "tag": "2027-01-02",
+   "url": "https://www.immowelt.de/expose/004cd8e1-8bbb-404f-807b-1386515dbab4"
   }
  },
- "aktualisiert": "2027-01-02T14:22+00:00",
+ "aktualisiert": "2027-01-02T14:54+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -182238,9 +182518,9 @@
   "2027-01-02": {
    "scheideweg": {
     "miete": {
-     "aktiv": 3,
-     "qm": 17.5,
-     "neu": 0,
+     "aktiv": 4,
+     "qm": 17.59,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -182256,9 +182536,9 @@
    },
    "eimsbuettel": {
     "miete": {
-     "aktiv": 20,
-     "qm": 16.65,
-     "neu": 0,
+     "aktiv": 21,
+     "qm": 16.67,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -182274,9 +182554,9 @@
    },
    "alster": {
     "miete": {
-     "aktiv": 17,
-     "qm": 18.72,
-     "neu": 0,
+     "aktiv": 18,
+     "qm": 19.04,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -182292,17 +182572,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 315,
-     "qm": 15.83,
-     "neu": 7,
+     "aktiv": 320,
+     "qm": 15.85,
+     "neu": 12,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1538,
-     "qm": 5155.45,
-     "neu": 29,
+     "aktiv": 1539,
+     "qm": 5154.66,
+     "neu": 30,
      "weg": 0,
      "runter": 2,
      "hoch": 0
@@ -191643,9 +191923,24 @@
    "2027-01-02",
    1,
    2
+  ],
+  "a2314efae7cf8001": [
+   "2027-01-02",
+   0,
+   2
+  ],
+  "056660a44c39e14e": [
+   "2027-01-02",
+   5,
+   2
+  ],
+  "560048907c55532f": [
+   "2027-01-02",
+   2,
+   2
   ]
  },
- "letzte_mail": "2027-01-02T14:21+00:00",
+ "letzte_mail": "2027-01-02T14:52+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
