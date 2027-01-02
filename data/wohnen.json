@@ -165858,6 +165858,94 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:4cc31b78-bd01-4b07-b44c-742718adb262": {
+   "id": "immowelt:4cc31b78-bd01-4b07-b44c-742718adb262",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/4cc31b78-bd01-4b07-b44c-742718adb262",
+   "typ": "kauf",
+   "art": null,
+   "preis": 795500.0,
+   "flaeche": 118.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22393",
+   "stadtteil_text": "Sasel",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.64719,
+   "lon": 10.11819,
+   "lage": "plz",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 28
+   },
+   "schule": {
+    "name": "Schule Redder",
+    "min": 12,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:1eebd24a-3d8d-410c-a5ee-7ff007ac5a7c": {
+   "id": "immowelt:1eebd24a-3d8d-410c-a5ee-7ff007ac5a7c",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/1eebd24a-3d8d-410c-a5ee-7ff007ac5a7c",
+   "typ": "kauf",
+   "art": null,
+   "preis": 725000.0,
+   "flaeche": 104.61,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "20099",
+   "stadtteil_text": "St. Georg",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.55754,
+   "lon": 10.01175,
+   "lage": "plz",
+   "stadtteil": "St. Georg",
+   "bahn": {
+    "name": "Lohmühlenstraße",
+    "linien": [
+     "U1"
+    ],
+    "min": 8
+   },
+   "schule": {
+    "name": "Heinrich-Wolgast-Schule",
+    "min": 2,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -172273,7 +172361,7 @@
    "url": "https://www.immowelt.de/expose/01bfd6e9-a325-408c-8e7f-6d9fc5409fe9"
   }
  },
- "aktualisiert": "2027-01-02T13:23+00:00",
+ "aktualisiert": "2027-01-02T13:52+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -182150,9 +182238,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 53,
-     "qm": 8625.0,
-     "neu": 1,
+     "aktiv": 54,
+     "qm": 8601.29,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -182168,9 +182256,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1535,
-     "qm": 5154.66,
-     "neu": 26,
+     "aktiv": 1537,
+     "qm": 5156.25,
+     "neu": 28,
      "weg": 0,
      "runter": 2,
      "hoch": 0
@@ -191496,9 +191584,14 @@
    "2027-01-02",
    0,
    2
+  ],
+  "ce8192e15d3eee9d": [
+   "2027-01-02",
+   2,
+   2
   ]
  },
- "letzte_mail": "2027-01-02T13:21+00:00",
+ "letzte_mail": "2027-01-02T13:52+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
