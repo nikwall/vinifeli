@@ -170829,9 +170829,14 @@
    "grund": "nur Warmmiete genannt",
    "tag": "2027-01-01",
    "url": "https://www.immowelt.de/expose/83380a88-3f2a-411b-9ef1-ad4b9d47cae5"
+  },
+  "immowelt:8fcc4dd8-bd0f-4df9-ac17-1ec75df76a2f": {
+   "grund": "Katalog-Neubau",
+   "tag": "2027-01-02",
+   "url": "https://www.immowelt.de/expose/8fcc4dd8-bd0f-4df9-ac17-1ec75df76a2f"
   }
  },
- "aktualisiert": "2027-01-02T06:19+00:00",
+ "aktualisiert": "2027-01-02T07:48+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -189899,9 +189904,14 @@
    "2027-01-02",
    1,
    2
+  ],
+  "b2f34f8f79ea1077": [
+   "2027-01-02",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-02T06:18+00:00",
+ "letzte_mail": "2027-01-02T07:48+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
