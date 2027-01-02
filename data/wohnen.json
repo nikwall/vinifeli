@@ -165368,6 +165368,141 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:09b988c4-7839-4e0a-a80b-1e0bf9d7fa9c": {
+   "id": "immowelt:09b988c4-7839-4e0a-a80b-1e0bf9d7fa9c",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/09b988c4-7839-4e0a-a80b-1e0bf9d7fa9c",
+   "typ": "miete",
+   "art": "Maisonette",
+   "preis": 1399.0,
+   "flaeche": 92.67,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22393",
+   "stadtteil_text": "Sasel",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.64719,
+   "lon": 10.11819,
+   "lage": "plz",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 28
+   },
+   "schule": {
+    "name": "Schule Redder",
+    "min": 12,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400842804": {
+   "id": "immoscout24:400842804",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400842804",
+   "typ": "miete",
+   "art": "Wohnung",
+   "preis": 864.0,
+   "flaeche": 85.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Barmbek-Süd",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.57989,
+   "lon": 10.04325,
+   "lage": "stadtteil",
+   "stadtteil": "Barmbek-Süd",
+   "bahn": {
+    "name": "Dehnhaide",
+    "linien": [
+     "U3"
+    ],
+    "min": 3
+   },
+   "schule": {
+    "name": "Adolph-Schönfelder-Schule",
+    "min": 6,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:2f148f79-8a08-4705-9343-e1b67fc8d953": {
+   "id": "immowelt:2f148f79-8a08-4705-9343-e1b67fc8d953",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/2f148f79-8a08-4705-9343-e1b67fc8d953",
+   "typ": "kauf",
+   "art": "Penthouse",
+   "preis": 699000.0,
+   "flaeche": 102.15,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Lüneburg",
+   "plz": "21335",
+   "stadtteil_text": "Bockelsberg",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.22215,
+   "lon": 10.40339,
+   "lage": "stadtteil",
+   "stadtteil": "Bockelsberg",
+   "bahn": {
+    "name": "Gaußstraße",
+    "linien": [
+     "5001",
+     "5072",
+     "5074"
+    ],
+    "min": 1,
+    "art": "bus"
+   },
+   "schule": {
+    "name": "Grundschule Hasenburger Berg",
+    "min": 21,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -171775,7 +171910,7 @@
    "url": "https://www.immowelt.de/expose/01bfd6e9-a325-408c-8e7f-6d9fc5409fe9"
   }
  },
- "aktualisiert": "2027-01-02T12:21+00:00",
+ "aktualisiert": "2027-01-02T12:51+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -181662,9 +181797,9 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 312,
-     "qm": 15.83,
-     "neu": 5,
+     "aktiv": 314,
+     "qm": 15.75,
+     "neu": 7,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -181760,9 +181895,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 27,
-     "qm": 4244.68,
-     "neu": 0,
+     "aktiv": 28,
+     "qm": 4572.34,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -181778,9 +181913,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 98,
-     "qm": 3680.08,
-     "neu": 0,
+     "aktiv": 99,
+     "qm": 3688.89,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -190958,9 +191093,24 @@
    "2027-01-02",
    0,
    2
+  ],
+  "6b59be9df5c1d579": [
+   "2027-01-02",
+   1,
+   2
+  ],
+  "ce1050c0e8a4d3aa": [
+   "2027-01-02",
+   1,
+   2
+  ],
+  "79bfbfb2345767b5": [
+   "2027-01-02",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-02T12:21+00:00",
+ "letzte_mail": "2027-01-02T12:51+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
