@@ -149091,7 +149091,7 @@
    "url": "https://www.immobilienscout24.de/expose/400494862",
    "typ": "miete",
    "art": "Wohnung",
-   "preis": 800.0,
+   "preis": 750.0,
    "flaeche": 83.0,
    "zimmer": 3.0,
    "etage": null,
@@ -149110,7 +149110,7 @@
    "stadtteil_text": "Altstadt",
    "strasse": null,
    "erstmals": "2026-12-25",
-   "zuletzt": "2026-12-25",
+   "zuletzt": "2027-01-02",
    "lat": 49.79277,
    "lon": 9.93144,
    "lage": "stadtteil",
@@ -149127,7 +149127,13 @@
     "min": 5,
     "traeger": "staatlich"
    },
-   "aktiv": true
+   "aktiv": true,
+   "preis_verlauf": [
+    [
+     "2027-01-02",
+     800.0
+    ]
+   ]
   },
   "immowelt:58f49667-7cb1-4c0d-bc2d-4fcb82c2c63c": {
    "id": "immowelt:58f49667-7cb1-4c0d-bc2d-4fcb82c2c63c",
@@ -164483,6 +164489,126 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400836260": {
+   "id": "immoscout24:400836260",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400836260",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 527800.0,
+   "flaeche": 81.2,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Eimsbüttel (Ortsteil)",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "aktiv": true
+  },
+  "immoscout24:400836640": {
+   "id": "immoscout24:400836640",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400836640",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 699000.0,
+   "flaeche": 125.0,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Wohldorf-Ohlstedt",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.7019,
+   "lon": 10.1306,
+   "lage": "stadtteil",
+   "stadtteil": "Wohldorf-Ohlstedt",
+   "bahn": {
+    "name": "Ohlstedt",
+    "linien": [
+     "U1"
+    ],
+    "min": 15
+   },
+   "schule": {
+    "name": "Schule am Walde",
+    "min": 10,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:73cc4787-0de7-47fe-88b1-1aa13e57743f": {
+   "id": "immowelt:73cc4787-0de7-47fe-88b1-1aa13e57743f",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/73cc4787-0de7-47fe-88b1-1aa13e57743f",
+   "typ": "kauf",
+   "art": null,
+   "preis": 484200.0,
+   "flaeche": 80.7,
+   "zimmer": 3.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22769",
+   "stadtteil_text": "Eimsbüttel",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.56622,
+   "lon": 9.9459,
+   "lage": "plz",
+   "stadtteil": "Eimsbüttel",
+   "bahn": {
+    "name": "Holstenstraße",
+    "linien": [
+     "S1",
+     "S2",
+     "S3",
+     "S5",
+     "S7"
+    ],
+    "min": 8
+   },
+   "schule": {
+    "name": "Grundschule Arnkielstraße",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -170885,7 +171011,7 @@
    "url": "https://www.immowelt.de/expose/8fcc4dd8-bd0f-4df9-ac17-1ec75df76a2f"
   }
  },
- "aktualisiert": "2027-01-02T08:50+00:00",
+ "aktualisiert": "2027-01-02T09:21+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -180726,9 +180852,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 25,
-     "qm": 8546.26,
-     "neu": 0,
+     "aktiv": 26,
+     "qm": 8460.63,
+     "neu": 1,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180744,9 +180870,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 71,
-     "qm": 7713.18,
-     "neu": 1,
+     "aktiv": 72,
+     "qm": 7609.28,
+     "neu": 2,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180780,9 +180906,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1508,
-     "qm": 5136.3,
-     "neu": 1,
+     "aktiv": 1511,
+     "qm": 5137.14,
+     "neu": 4,
      "weg": 0,
      "runter": 0,
      "hoch": 0
@@ -180794,7 +180920,7 @@
      "qm": 13.15,
      "neu": 0,
      "weg": 0,
-     "runter": 0,
+     "runter": 1,
      "hoch": 0
     },
     "kauf": {
@@ -180830,7 +180956,7 @@
      "qm": 13.54,
      "neu": 0,
      "weg": 0,
-     "runter": 0,
+     "runter": 1,
      "hoch": 0
     },
     "kauf": {
@@ -189963,9 +190089,29 @@
    "2027-01-02",
    1,
    2
+  ],
+  "8188e3df695972bc": [
+   "2027-01-02",
+   1,
+   2
+  ],
+  "f17d8b14d7d378e1": [
+   "2027-01-02",
+   1,
+   2
+  ],
+  "898790c1611f6261": [
+   "2027-01-02",
+   1,
+   2
+  ],
+  "470cd211484eff55": [
+   "2027-01-02",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-02T08:50+00:00",
+ "letzte_mail": "2027-01-02T09:21+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
