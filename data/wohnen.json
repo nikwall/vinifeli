@@ -164613,6 +164613,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:bd90949c-4e56-447b-b632-ef1dc9252c27": {
+   "id": "immowelt:bd90949c-4e56-447b-b632-ef1dc9252c27",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/bd90949c-4e56-447b-b632-ef1dc9252c27",
+   "typ": "kauf",
+   "art": null,
+   "preis": 539448.0,
+   "flaeche": 94.64,
+   "zimmer": 3.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": true,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22763",
+   "stadtteil_text": "Ottensen",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.5519,
+   "lon": 9.91417,
+   "lage": "plz",
+   "stadtteil": "Ottensen",
+   "bahn": {
+    "name": "Bahrenfeld",
+    "linien": [
+     "S1"
+    ],
+    "min": 15
+   },
+   "schule": {
+    "name": "Schule Trenknerweg",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -171015,7 +171059,7 @@
    "url": "https://www.immowelt.de/expose/8fcc4dd8-bd0f-4df9-ac17-1ec75df76a2f"
   }
  },
- "aktualisiert": "2027-01-02T09:50+00:00",
+ "aktualisiert": "2027-01-02T10:20+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -180910,9 +180954,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1512,
-     "qm": 5137.01,
-     "neu": 4,
+     "aktiv": 1513,
+     "qm": 5137.14,
+     "neu": 5,
      "weg": 0,
      "runter": 1,
      "hoch": 0
@@ -190118,9 +190162,14 @@
    "2027-01-02",
    1,
    2
+  ],
+  "0cc61645759cadbb": [
+   "2027-01-02",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-02T09:49+00:00",
+ "letzte_mail": "2027-01-02T10:20+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
