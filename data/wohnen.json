@@ -113029,7 +113029,7 @@
    "stadtteil_text": "Lurup",
    "strasse": null,
    "erstmals": "2026-12-08",
-   "zuletzt": "2026-12-08",
+   "zuletzt": "2027-01-02",
    "lat": 53.59865,
    "lon": 9.87769,
    "lage": "plz",
@@ -113048,9 +113048,7 @@
     "min": 9,
     "traeger": "staatlich"
    },
-   "aktiv": false,
-   "weg_am": "2026-12-30",
-   "weg_durch": "frist"
+   "aktiv": true
   },
   "immowelt:9b72b3c9-eb7c-437c-918c-991c88ed7795": {
    "id": "immowelt:9b72b3c9-eb7c-437c-918c-991c88ed7795",
@@ -165503,6 +165501,363 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immoscout24:400841507": {
+   "id": "immoscout24:400841507",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400841507",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 775000.0,
+   "flaeche": 103.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Groß Borstel",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.6086,
+   "lon": 9.98694,
+   "lage": "stadtteil",
+   "stadtteil": "Groß Borstel",
+   "bahn": {
+    "name": "Lattenkamp (Sporthalle)",
+    "linien": [
+     "U1"
+    ],
+    "min": 18
+   },
+   "schule": {
+    "name": "Moderne Schule Hamburg (Grundschule)",
+    "min": 10,
+    "traeger": "frei"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400839770": {
+   "id": "immoscout24:400839770",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400839770",
+   "typ": "kauf",
+   "art": "Wohnung",
+   "preis": 640000.0,
+   "flaeche": 117.0,
+   "zimmer": 3.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": true,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Sasel",
+   "strasse": "Saseler Chaussee 240",
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.65813,
+   "lon": 10.11273,
+   "lage": "adresse",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 23
+   },
+   "schule": {
+    "name": "Schule Redder",
+    "min": 13,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400839929": {
+   "id": "immoscout24:400839929",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400839929",
+   "typ": "kauf",
+   "art": "Dachgeschoss",
+   "preis": 499000.0,
+   "flaeche": 91.0,
+   "zimmer": 3.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": true,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Wandsbek (Ortsteil)",
+   "strasse": "Bandwirkerstraße 36",
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.57675,
+   "lon": 10.06448,
+   "lage": "adresse",
+   "stadtteil": "Wandsbek",
+   "bahn": {
+    "name": "Friedrichsberg",
+    "linien": [
+     "S1",
+     "S5"
+    ],
+    "min": 8
+   },
+   "schule": {
+    "name": "Schule Bandwirkerstraße",
+    "min": 3,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400840102": {
+   "id": "immoscout24:400840102",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400840102",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 679000.0,
+   "flaeche": 114.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Sasel",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.6522,
+   "lon": 10.1169,
+   "lage": "stadtteil",
+   "stadtteil": "Sasel",
+   "bahn": {
+    "name": "Poppenbüttel",
+    "linien": [
+     "S1"
+    ],
+    "min": 25
+   },
+   "schule": {
+    "name": "Schule Redder",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400839697": {
+   "id": "immoscout24:400839697",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400839697",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 618000.0,
+   "flaeche": 119.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Lurup",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.59295,
+   "lon": 9.87456,
+   "lage": "stadtteil",
+   "stadtteil": "Lurup",
+   "bahn": {
+    "name": "Elbgaustraße",
+    "linien": [
+     "S2",
+     "S3",
+     "S5"
+    ],
+    "min": 27
+   },
+   "schule": {
+    "name": "Grundschule Luruper Hauptstraße",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400839518": {
+   "id": "immoscout24:400839518",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400839518",
+   "typ": "kauf",
+   "art": "Haus",
+   "preis": 648000.0,
+   "flaeche": 139.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": true,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Lurup",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.59295,
+   "lon": 9.87456,
+   "lage": "stadtteil",
+   "stadtteil": "Lurup",
+   "bahn": {
+    "name": "Elbgaustraße",
+    "linien": [
+     "S2",
+     "S3",
+     "S5"
+    ],
+    "min": 27
+   },
+   "schule": {
+    "name": "Grundschule Luruper Hauptstraße",
+    "min": 5,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immoscout24:400839694": {
+   "id": "immoscout24:400839694",
+   "quelle": "immoscout24",
+   "url": "https://www.immobilienscout24.de/expose/400839694",
+   "typ": "kauf",
+   "art": "Stadthaus",
+   "preis": 880000.0,
+   "flaeche": 152.0,
+   "zimmer": 5.5,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": null,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": null,
+   "stadtteil_text": "Bramfeld",
+   "strasse": "Fabriciusstraße 300",
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.61831,
+   "lon": 10.07402,
+   "lage": "adresse",
+   "stadtteil": "Bramfeld",
+   "bahn": {
+    "name": "Hoheneichen",
+    "linien": [
+     "S1"
+    ],
+    "min": 32
+   },
+   "schule": {
+    "name": "Schule am See",
+    "min": 20,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
+  },
+  "immowelt:ffb5397a-f0fe-48c3-beaf-4f40954d503d": {
+   "id": "immowelt:ffb5397a-f0fe-48c3-beaf-4f40954d503d",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/ffb5397a-f0fe-48c3-beaf-4f40954d503d",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 599900.0,
+   "flaeche": 125.0,
+   "zimmer": 5.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22455",
+   "stadtteil_text": "Niendorf",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.64077,
+   "lon": 9.9514,
+   "lage": "plz",
+   "stadtteil": "Niendorf",
+   "bahn": {
+    "name": "Niendorf Nord",
+    "linien": [
+     "U2"
+    ],
+    "min": 1
+   },
+   "schule": {
+    "name": "Schule Moorflagen",
+    "min": 8,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -168486,6 +168841,14 @@
   "Wilschenbrucher Weg 56,  Lüneburg": [
    53.2421197,
    10.4117903
+  ],
+  "Saseler Chaussee 240,  Hamburg": [
+   53.6581274,
+   10.112734
+  ],
+  "Fabriciusstraße 300,  Hamburg": [
+   53.6183072,
+   10.074023
   ]
  },
  "verworfen": {
@@ -171910,7 +172273,7 @@
    "url": "https://www.immowelt.de/expose/01bfd6e9-a325-408c-8e7f-6d9fc5409fe9"
   }
  },
- "aktualisiert": "2027-01-02T12:51+00:00",
+ "aktualisiert": "2027-01-02T13:23+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -181797,17 +182160,17 @@
    },
    "hamburg": {
     "miete": {
-     "aktiv": 314,
-     "qm": 15.75,
+     "aktiv": 315,
+     "qm": 15.83,
      "neu": 7,
      "weg": 0,
      "runter": 0,
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1527,
-     "qm": 5154.49,
-     "neu": 18,
+     "aktiv": 1535,
+     "qm": 5154.66,
+     "neu": 26,
      "weg": 0,
      "runter": 2,
      "hoch": 0
@@ -191108,9 +191471,34 @@
    "2027-01-02",
    1,
    2
+  ],
+  "7af0f4abf083d226": [
+   "2027-01-02",
+   3,
+   2
+  ],
+  "791f414f0d8919ad": [
+   "2027-01-02",
+   1,
+   2
+  ],
+  "3a64fb34bf78078b": [
+   "2027-01-02",
+   4,
+   2
+  ],
+  "9a20d8192a9fd55d": [
+   "2027-01-02",
+   1,
+   2
+  ],
+  "22a0d63652deb977": [
+   "2027-01-02",
+   0,
+   2
   ]
  },
- "letzte_mail": "2027-01-02T12:51+00:00",
+ "letzte_mail": "2027-01-02T13:21+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
