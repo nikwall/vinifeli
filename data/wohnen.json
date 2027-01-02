@@ -113119,7 +113119,7 @@
    "stadtteil_text": "Bramfeld",
    "strasse": null,
    "erstmals": "2026-12-08",
-   "zuletzt": "2026-12-08",
+   "zuletzt": "2027-01-02",
    "lat": 53.62594,
    "lon": 10.09903,
    "lage": "plz",
@@ -165946,6 +165946,50 @@
     "traeger": "staatlich"
    },
    "aktiv": true
+  },
+  "immowelt:a13bc979-1dbe-4add-9786-4f8b8d6f8c33": {
+   "id": "immowelt:a13bc979-1dbe-4add-9786-4f8b8d6f8c33",
+   "quelle": "immowelt",
+   "url": "https://www.immowelt.de/expose/a13bc979-1dbe-4add-9786-4f8b8d6f8c33",
+   "typ": "kauf",
+   "art": "Doppelhaus",
+   "preis": 599000.0,
+   "flaeche": 118.0,
+   "zimmer": 4.0,
+   "etage": null,
+   "frei_ab": null,
+   "energie": null,
+   "privat": false,
+   "provisionsfrei": false,
+   "neubau": false,
+   "kapitalanlage": false,
+   "balkon": null,
+   "terrasse": null,
+   "garten": true,
+   "ausschluss": null,
+   "ort": "Hamburg",
+   "plz": "22395",
+   "stadtteil_text": "Bergstedt",
+   "strasse": null,
+   "erstmals": "2027-01-02",
+   "zuletzt": "2027-01-02",
+   "lat": 53.67008,
+   "lon": 10.11915,
+   "lage": "plz",
+   "stadtteil": "Bergstedt",
+   "bahn": {
+    "name": "Hoisbüttel",
+    "linien": [
+     "U1"
+    ],
+    "min": 34
+   },
+   "schule": {
+    "name": "Schule Bergstedt",
+    "min": 15,
+    "traeger": "staatlich"
+   },
+   "aktiv": true
   }
  },
  "geocache": {
@@ -172361,7 +172405,7 @@
    "url": "https://www.immowelt.de/expose/01bfd6e9-a325-408c-8e7f-6d9fc5409fe9"
   }
  },
- "aktualisiert": "2027-01-02T13:52+00:00",
+ "aktualisiert": "2027-01-02T14:22+00:00",
  "verlauf": {
   "2026-11-09": {
    "scheideweg": {
@@ -182256,9 +182300,9 @@
      "hoch": 0
     },
     "kauf": {
-     "aktiv": 1537,
-     "qm": 5156.25,
-     "neu": 28,
+     "aktiv": 1538,
+     "qm": 5155.45,
+     "neu": 29,
      "weg": 0,
      "runter": 2,
      "hoch": 0
@@ -191589,9 +191633,19 @@
    "2027-01-02",
    2,
    2
+  ],
+  "637b3d8df5d7e7aa": [
+   "2027-01-02",
+   1,
+   2
+  ],
+  "994f07eba2d46b45": [
+   "2027-01-02",
+   1,
+   2
   ]
  },
- "letzte_mail": "2027-01-02T13:52+00:00",
+ "letzte_mail": "2027-01-02T14:21+00:00",
  "meldungen": {
   "weg": {},
   "da": {},
